@@ -2,6 +2,8 @@
 
 Barred vs unbarred spiral galaxies from GALEX near-UV images. The project started during an internship at the Space Astronomy Group, URSC-ISRO (Oct–Nov 2025) and was rebuilt in December 2026 with a cleaner sample, a bigger training set and an honest evaluation.
 
+It compares two independent sources of bar labels, **GALEX Atlas** (catalogue types from RC3) **versus Galaxy Zoo DESI** (volunteer votes), on the same kind of image: every galaxy, from both sources, is seen only through its **GALEX near-UV** image, cut out and processed by one pipeline.
+
 ![Final sample: strong bar, weak bar and no bar galaxies in GALEX near-UV](figures/gallery_final_sample.png)
 
 *GALEX near-UV images have a single brightness channel; the violet is false colour for display. The models see only brightness.*
@@ -113,19 +115,60 @@ python tools\build_notebooks.py --run    # the four v3 notebooks
 
 The RC3 catalogue (VizieR VII/155) is read from `GALAXYBARS_DATA/rc3.tsv`. A full run takes about an hour on a laptop CPU.
 
-## Repository
+## Repository structure
 
 ```
-galaxybars/          package: catalogue, image fetching, preprocessing, features, embeddings, selection, evaluation
-tools/               SkyView check, rerun of the original pipeline, README figures, notebook builder
-data/catalog/        GALEX Atlas table, Galaxy Zoo sample, selection log (quality_v3.csv)
-reports/             evaluation tables
-figures/             README figures
-notebooks/v3/        the four v3 notebooks (data, preprocessing, features and embeddings, evaluation)
-notebooks/           the original 2025 internship notebooks (baseline, unchanged)
-results/             the original 2025 results and galaxy grids
-PROGRESS_v2.md       working notes: every check, finding and decision
+├── galaxybars/                        the v3 pipeline as a Python package
+│   ├── config.py                      paths and constants (data folder from GALAXYBARS_DATA)
+│   ├── catalog.py                     GALEX Atlas table, bar class from the morphological type, split
+│   ├── gz.py                          Galaxy Zoo DESI sample: volunteer votes, sizes, fetching
+│   ├── hips.py                        GALEX NUV cutouts from the CDS hips2fits service
+│   ├── download.py, images.py         SkyView download and SkyView-identical resampling (used for the checks)
+│   ├── preprocess.py                  background, galaxy detection, crop, re-centring, linear and asinh stretch
+│   ├── quality.py                     catalogue selection rules (edge-on, interacting pairs, irregular, S0)
+│   ├── visibility.py                  image measurements for the noise and companion rules
+│   ├── prepare_v3.py                  v3 preprocessing: rules, crops, features, re-split, Zoobot embeddings
+│   ├── features.py                    22 deprojected bar measurements (Fourier A1–A4, phase, ellipticity profile)
+│   ├── features_v1.py                 the original 2025 features (baseline)
+│   ├── embed.py                       Zoobot ConvNeXt-nano embeddings, 8 rotations and flips averaged
+│   ├── evaluate_v3.py                 v3 evaluation: weights, thresholds, cross-validation, bootstrap intervals
+│   └── prepare.py, evaluate.py, select_features.py   v2 steps on the SkyView images (kept for the record)
+│
+├── notebooks/
+│   ├── v3/                            the v3 walk-through, outputs saved
+│   │   ├── v3_01_data.ipynb           catalogues, image source, check against SkyView
+│   │   ├── v3_02_preprocessing.ipynb  raw image to cutout, stretch, selection rules, split
+│   │   ├── v3_03_features_embeddings.ipynb   bar measurements and Zoobot embeddings
+│   │   └── v3_04_evaluation.ipynb     results, ROC curves, galaxy-type check, gallery
+│   ├── 00_download_galex_images.ipynb … 08_confusionmatriximages.ipynb
+│   │                                  the original 2025 internship notebooks (baseline, unchanged)
+│
+├── data/catalog/
+│   ├── galex_atlas.csv                GALEX Atlas table from MAST (1,034 galaxies)
+│   ├── galaxies.csv                   Atlas galaxies with bar class and the v2 split
+│   ├── gz_galaxies.csv                Galaxy Zoo DESI sample (1,215 galaxies) with vote fractions
+│   └── quality_v3.csv                 every galaxy: kept or dropped, the reason, final split
+│
+├── reports/
+│   ├── eval_v3_clean.md / .json       final v3 results (all models, training sets and tasks)
+│   ├── check_hips.json                hips2fits vs SkyView comparison
+│   └── eval_*, features_*             earlier v2 / v3 runs and feature-selection reports
+│
+├── figures/                           README figures (gallery, pipeline, dropped examples, results)
+├── tools/
+│   ├── check_hips.py                  fetch Atlas images from hips2fits and compare with SkyView
+│   ├── make_figures.py                README figures
+│   ├── build_notebooks.py             writes and runs the four v3 notebooks
+│   └── original_rerun/                rerun of the original 2025 pipeline and the label audit
+│
+├── results/                           the original 2025 results: RF V1–V5 and SVM galaxy grids, cropping examples
+├── PROGRESS_v2.md                     working notes: every check, finding and decision
+├── requirements.txt
+└── LICENSE
 ```
+
+Images, cutouts and embeddings are not stored in the repository (size). They are rebuilt by the commands above into the
+folder given by `GALAXYBARS_DATA`.
 
 ## The original 2025 version (baseline)
 
