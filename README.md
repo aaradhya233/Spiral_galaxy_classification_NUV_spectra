@@ -1,6 +1,6 @@
 # Can a galactic bar be seen in ultraviolet light?
 
-Barred vs unbarred spiral galaxies from GALEX near-UV images. The project started during an internship at the Space Astronomy Group, URSC-ISRO (Oct–Nov 2025) and was rebuilt in December 2026 with a cleaner sample, a bigger training set and an honest evaluation.
+Barred vs unbarred spiral galaxies from GALEX near-UV images. The project started during an internship and was rebuilt in December 2026 with a cleaner sample, a bigger training set and an honest evaluation.
 
 It compares two independent sources of bar labels, **GALEX Atlas** (catalogue types from RC3) **versus Galaxy Zoo DESI** (volunteer votes), on the same kind of image: every galaxy, from both sources, is seen only through its **GALEX near-UV** image, cut out and processed by one pipeline.
 
@@ -17,16 +17,6 @@ It compares two independent sources of bar labels, **GALEX Atlas** (catalogue ty
 - **Limit:** most Galaxy Zoo galaxies are only a few arcseconds across, close to GALEX's 5″ resolution. Their bars are hard to detect in the UV (AUC 0.54 on the Galaxy Zoo test set).
 
 ![Results](figures/results_auc.png)
-
-## What changed since the 2025 version
-
-The original pipeline reproduces from the public images (70.9% test accuracy vs 70.1% published). Re-checking it showed that the 70% was optimistic:
-
-1. **Labels.** 154 of the 261 "unbarred" galaxies had no bar information in their catalogue type at all (types like Sb, Scd). The classifier mostly learned galaxy type: on galaxies with explicit SA / SAB / SB types its features score AUC 0.51.
-2. **Test set used for choices.** Five model versions and the decision threshold were compared on the same 117 test galaxies.
-3. **Image stretch.** The 1st–99th percentile normalisation flattened the brightest 1% of pixels, which is about 8% of the central bar region.
-
-The rebuild fixes these and adds a second, independent label source.
 
 ## Pipeline
 
