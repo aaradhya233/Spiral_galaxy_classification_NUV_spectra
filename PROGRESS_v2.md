@@ -165,6 +165,17 @@ Findings: cleaning raised Atlas CV AUC for Zoobot from ~0.65 to 0.74-0.76; Galax
 GALEX 5" FWHM) give near-chance bar detection in NUV (GZ test 0.51-0.58 for bar), yet a model trained ONLY on GZ
 labels scores 0.80 on the Atlas test -> the signal transfers across label sources. Caveat: Zoobot pretrained on GZ.
 
+## Final degradation check (2026-12-18): nothing to fix
+Followed 240 galaxies through every pixel step. Fine: float32 throughout (no 8-bit step), resize to 224 keeps the
+bar features (Spearman native crop vs final 1.00 Atlas / 0.96 GZ median), Zoobot input 0% saturated.
+Two possible losses tested on actual classifications (final Zoobot model, out-of-fold train + test):
+1. Wide-field Atlas galaxies (fetched at up to 9.8"/px instead of 1.5"): AUC 0.705 (n=56) vs 0.702 normal (n=252)
+   -> no effect on separation; their higher error rate (29% vs 18%) is the class mix (39% vs 19% unbarred).
+2. Clipping negative noise to 0 (adds 5.8% false light to faint GZ galaxies): bar-feature model AUC 0.545 faintest
+   third vs 0.541 brightest third -> no effect; Zoobot does not use these features.
+Decision: no change, no rerun. GZ bar-angle features (phase_spread, phase_const_len, A4_at_bar) are unreliable on
+16-30 px galaxies either way (Spearman -0.27 to 0.15 native vs resized).
+
 ## Next steps (after v3)
 1. README with honest numbers (V5 test-set threshold, galaxy-type finding, NUV bar limit, Zoobot transfer); CLI;
    move notebooks to legacy/.
