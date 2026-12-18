@@ -13,6 +13,100 @@
    on re-downloaded SkyView images reproduces it (median diff 0, 97% of values within 1%).
 8. Bar_Ansae_Test only samples horizontal/vertical directions; m=2 Fourier mixes bar with disc inclination.
 
+## Results 2026-12-18
+User decisions (MCQ): stratified split + test locked; clean labels only (SA/SAB/SB, 534); test Zoobot embeddings
+and new v2 bar features (not combined); one package + CLI, notebooks kept as baseline in legacy/.
+
+Original pipeline rerun end to end (tools/original_rerun/repro_original.py crop norm feat v5; needs seaborn):
+test acc 70.9% (published 70.1%) with the test-tuned threshold 0.46; its own 7-fold CV on train: 65.3%, AUC 0.709.
+
+Honest evaluation, clean labels, same split (galaxybars/evaluate.py -> reports/eval_clean_labels.json).
+Test is 74% barred, so "always barred" scores 74% accuracy: read balanced accuracy and AUC.
+| model | CV AUC (train, 5x5) | test AUC | test acc | test bal. acc |
+| v5_rf (original features + V5 forest, thr 0.5) | 0.533 +/- 0.061 | 0.514 | 0.626 | 0.505 |
+| v2_rf (new deprojected bar features) | 0.642 +/- 0.063 | 0.532 | 0.654 | 0.547 |
+| zoobot_lr (Zoobot embeddings + logistic reg.) | 0.645 +/- 0.078 | 0.697 | 0.636 | 0.649 |
+
+KEY FINDING: the original score comes from galaxy TYPE, not bars. With V5 features (CV AUC, 300-tree forest):
+original labels on the original 583: 0.694; barred vs the 154 no-bar-code galaxies (Scd, Sb, S0, Sab...): 0.791;
+barred vs catalogue-unbarred SA galaxies: 0.551 (near chance). In NUV, bar vs no-bar is genuinely hard
+(literature: bars are hard to see in UV; Gil de Paz: GALEX images show no bars in nearby galaxies).
+
+Feature pruning (galaxybars/select_features.py, train only: |rho|>0.9 duplicates, then permutation AUC drop > 0.005
+in >= 60% of 25 CV folds; reports/features_v1.json, features_v2.json):
+- v1 (original 19): only Central_Asymmetry_90 passes; slim set is worse (0.509 vs 0.532) -> no real bar signal in V5 features.
+- v2 (new 22 -> 8): e_drop, e_max_inner, A3_mean, A2_contrast, phase_spread, A1_mean, phase_const_len, A4_at_bar
+  (all bar-physics features). CV AUC 0.640 -> 0.669. BUT test once: AUC 0.505 (95% CI 0.37-0.63), bal.acc 0.54.
+  Test has only 28 unbarred galaxies, so test CIs are very wide; CV on 427 is the steadier number.
+
+## Plan v3: bigger label set + optical track (user decisions 2026-12-18, MCQ)
+Original version (notebooks, V5) stays untouched as the baseline.
+- Labels: Galaxy Zoo DESI GZD-8 REAL volunteer votes (~96k, Zenodo record 8360385, _core catalogue), not
+  Zoobot-predicted fractions (would be circular with Zoobot embeddings). Cuts: confident bar votes, nearby/large
+  (bar must be > ~2x GALEX blur, ~5" FWHM), face-on discs (not edge-on), GALEX NUV coverage.
+- Two tracks, SAME galaxies:
+  * NUV track = current pipeline (same SkyView-style 300x300 1.5"/px cutout -> crop -> 224 -> normalise), bigger train set.
+    Check: cutout source must match SkyView pixels on the Atlas galaxies before use (hips2fits GALEX GR6/7 NUV is fast;
+    verify vs skyview_nuv). Same QC as the Atlas images (centre detection, radius, failed crops flagged).
+  * Optical track = DESI Legacy Surveys g,r,z cutouts of the same field, optical-only model.
+    Optical features (all chosen): isophote ellipse-fit profile (e peak >= 0.25, PA stable, e drop + PA twist at bar end,
+    bar length; Aguerri 2009 / Menendez-Delmestre 2007 criteria), Fourier A2 + phase, g-r colour bar region vs disc,
+    bulge-to-disc light + bar length / PSF ratio.
+- Exams (both tracks, same galaxies): (1) the locked 107-galaxy Atlas test set, (2) held-out 20% of the GZ set,
+  stratified strong/weak/none. GZ galaxies within 10" of any Atlas test galaxy are removed from training.
+- Strong-vs-none run (select_features/evaluate strong_vs_none) was STOPPED when C: hit 0 MB; rerun it.
+- Blocker: C: full (0 MB; pagefile only 4 GB). User chose: restart Claude Code with CLAUDE_CODE_TMPDIR on D:.
+  Also set TMP/TEMP and JOBLIB_TEMP_FOLDER to D:\ai-video-tools\tmp for python runs.
+
+## Strong-bar vs no-bar rerun (2026-12-18, SkyView images, reports/eval_strong_vs_none.json)
+train 322 / test 81. CV AUC | test AUC [95% CI]: v5_rf 0.58 | 0.51 [0.38-0.63]; v2_rf 0.72 | 0.54 [0.40-0.67];
+v2_slim_rf 0.73 | 0.47 [0.33-0.61]; zoobot_lr 0.72 | 0.69 [0.57-0.80]. Same picture as the bar task.
+
+## v3 done (2026-12-18): NUV only, Galaxy Zoo labels (optical track postponed by the user)
+Scope set by the user: UV track only, stop if > 2-3 h. Took ~1.25 h.
+- Image source: hips2fits CDS/P/GALEXGR6_7/NUV, same 300x300 1.5"/px TAN grid, ~2 s/image (SkyView ~60 s).
+  Check on all 690 Atlas galaxies (tools/check_hips.py, reports/check_hips.json): flux ratio 0.99-1.04, most features
+  Spearman 0.85-0.97 vs SkyView, crop radius within 10% for 72% -> NOT pixel-identical, so in v3 the Atlas galaxies are
+  ALSO taken from hips2fits: train and test go through one source and one pipeline.
+- Normalisation fix (preprocess.make_cutout_v3): the original 1-99% stretch flattened the brightest 1% of pixels =
+  median 8% (p90 10%) of the central bar zone. v3: background-subtracted, divided by peak, no top clip (v2 features);
+  asinh stretch for Zoobot; linear (not cubic) upsampling. v1 features stay on the original stretch as the baseline.
+- Labels (galaxybars/gz.py, data/catalog/gz_galaxies.csv): GZD-8 volunteer votes (core + extended, 105k), >= 10 bar votes,
+  face-on (edge-on "no" >= 0.8), strong >= 0.5 / weak >= 0.5 / none >= 0.8 -> 4239 confident. Vote IDs carry the
+  "8000_" release prefix; joined to external_catalog on brick_obj + position < 1".
+  GZ DESI galaxies are SMALL: median est_petro_th50 2.5" vs GALEX FWHM ~5" (Atlas galaxies are arcminutes).
+  Size >= 3" leaves 1215 (245 strong / 392 weak / 578 none); 0 within 1' of an Atlas galaxy; 117 have no GALEX NUV,
+  1 blank -> 1097 used (train 880 at >=3", 279 at >=4").
+- Evaluation (galaxybars/evaluate_v3.py -> reports/eval_v3.md/json): 5x2 CV on train for threshold, RF 500 trees,
+  two fixed exams: Atlas test (107 / 81) and GZ hold-out (~217 / ~133). AUC [95% bootstrap CI]:
+
+| task | train set | v5_rf Atlas | v2_rf Atlas | zoobot_lr Atlas | zoobot_lr GZ test |
+|---|---|---|---|---|---|
+| bar | atlas (427) | 0.59 [0.46-0.73] | 0.57 [0.45-0.69] | 0.65 [0.55-0.75] | 0.59 |
+| bar | gz3 (880) | 0.45 | 0.53 | 0.67 [0.54-0.76] | 0.57 |
+| bar | atlas+gz3 (1307) | 0.55 | 0.62 [0.50-0.74] | 0.68 [0.58-0.77] | 0.61 |
+| strong_vs_none | atlas (322) | 0.57 | 0.53 | 0.66 [0.53-0.78] | 0.61 |
+| strong_vs_none | gz3 (594) | 0.58 | 0.44 | 0.70 [0.58-0.80] | 0.59 |
+| strong_vs_none | atlas+gz3 (916) | 0.51 | 0.55 | 0.67 [0.55-0.79] | 0.66 |
+
+  Findings:
+  1. Hand-made features (original V5 and new bar physics) carry no reliable bar signal in NUV: trained on GZ their CV AUC
+     is ~0.50, and every Atlas test AUC has a CI that includes 0.5.
+  2. Zoobot embeddings give a modest but CONSISTENT signal: Atlas test AUC 0.62-0.70 for every training set, including a
+     model trained ONLY on Galaxy Zoo volunteer labels (different label source, much smaller galaxies) -> it transfers.
+  3. More data did not clearly raise the Atlas score (CIs overlap); the bottleneck is GALEX resolution, not sample size.
+  4. Thresholds picked on mixed Atlas+GZ training do not transfer (bal.acc 0.46 on Atlas for bar): class balance differs
+     between the sets; read AUC.
+  5. Caveat: Zoobot was pretrained on GZ DESI volunteer answers (optical), so its GZ-test number may be optimistic;
+     the Atlas test is the fair exam.
+
+## Next steps (after v3)
+1. README with honest numbers (V5 test-set threshold, galaxy-type finding, NUV bar limit, Zoobot transfer); CLI;
+   move notebooks to legacy/.
+2. App (Tufte paper style): galaxy -> raw UV image, crop, ring profile, Zoobot verdict + confidence, catalogue type.
+3. Optical (DESI) track later, if the user wants it.
+4. Ask the user before pushing v2-clean-pipeline to GitHub.
+
 ## Data
 - Catalogue: MAST GALEX Atlas export -> data/catalog/galex_atlas.csv (1034 galaxies). Types like "dE7,N" are unquoted; catalog.read_atlas fixes it.
 - Images: SkyView "GALEX Near UV" 300x300 (same as original; pixels identical to the original downloads).

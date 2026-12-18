@@ -1,0 +1,133 @@
+{
+  "n": 690,
+  "status": {
+    "ok": 690
+  },
+  "radius_rel_diff_median": 0.03333333333333344,
+  "radius_within_10pct": 0.7159420289855073,
+  "features": {
+    "v1_Bar_Bulge_Ratio_Focused": {
+      "spearman": NaN
+    },
+    "v1_Bar_Fourier_Strength_Focused": {
+      "spearman": 0.937
+    },
+    "v1_Central_Asymmetry_180": {
+      "spearman": 0.819
+    },
+    "v1_Central_Asymmetry_90": {
+      "spearman": 0.939
+    },
+    "v1_Nuclear_Concentration_Ratio": {
+      "spearman": 0.805
+    },
+    "v1_Spiral_Symmetry_Score": {
+      "spearman": 0.878
+    },
+    "v1_Bar_Ansae_Test": {
+      "spearman": 0.838
+    },
+    "v1_Edge_On_Indicator": {
+      "spearman": NaN
+    },
+    "v1_Concentration": {
+      "spearman": 0.852
+    },
+    "v1_R50": {
+      "spearman": 0.937
+    },
+    "v1_R90": {
+      "spearman": 0.543
+    },
+    "v1_Gini": {
+      "spearman": 0.965
+    },
+    "v1_Ellipticity": {
+      "spearman": NaN
+    },
+    "v1_Mean_Intensity": {
+      "spearman": 0.955
+    },
+    "v1_Std_Intensity": {
+      "spearman": 0.933
+    },
+    "v1_Skewness": {
+      "spearman": 0.926
+    },
+    "v1_Kurtosis": {
+      "spearman": 0.928
+    },
+    "v1_Radial_Profile_Ratio": {
+      "spearman": 0.873
+    },
+    "v1_Effective_Radius": {
+      "spearman": 0.937
+    },
+    "v2_outer_q": {
+      "spearman": 0.911
+    },
+    "v2_edge_on": {
+      "spearman": 1.0
+    },
+    "v2_A2_max": {
+      "spearman": 0.923
+    },
+    "v2_r_A2max": {
+      "spearman": 0.771
+    },
+    "v2_A2_mean_inner": {
+      "spearman": 0.94
+    },
+    "v2_A2_outer": {
+      "spearman": 0.768
+    },
+    "v2_A2_contrast": {
+      "spearman": 0.855
+    },
+    "v2_A4_at_bar": {
+      "spearman": 0.817
+    },
+    "v2_phase_const_len": {
+      "spearman": 0.853
+    },
+    "v2_phase_spread": {
+      "spearman": 0.826
+    },
+    "v2_e_max_inner": {
+      "spearman": 0.951
+    },
+    "v2_e_outer": {
+      "spearman": 0.905
+    },
+    "v2_e_drop": {
+      "spearman": 0.888
+    },
+    "v2_pa_twist": {
+      "spearman": 0.794
+    },
+    "v2_A1_mean": {
+      "spearman": 0.896
+    },
+    "v2_A3_mean": {
+      "spearman": 0.871
+    },
+    "v2_concentration": {
+      "spearman": 0.879
+    },
+    "v2_gini": {
+      "spearman": 0.965
+    },
+    "v2_m20": {
+      "spearman": 0.885
+    },
+    "v2_asym180": {
+      "spearman": 0.89
+    },
+    "v2_r50_frac": {
+      "spearman": 0.937
+    },
+    "v2_r90_frac": {
+      "spearman": 0.931
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "kind": "v2",
+  "all": [
+    "v2_outer_q",
+    "v2_edge_on",
+    "v2_A2_max",
+    "v2_r_A2max",
+    "v2_A2_mean_inner",
+    "v2_A2_outer",
+    "v2_A2_contrast",
+    "v2_A4_at_bar",
+    "v2_phase_const_len",
+    "v2_phase_spread",
+    "v2_e_max_inner",
+    "v2_e_outer",
+    "v2_e_drop",
+    "v2_pa_twist",
+    "v2_A1_mean",
+    "v2_A3_mean",
+    "v2_concentration",
+    "v2_gini",
+    "v2_m20",
+    "v2_asym180",
+    "v2_r50_frac",
+    "v2_r90_frac"
+  ],
+  "duplicates": {
+    "v2_A2_mean_inner": "v2_e_max_inner",
+    "v2_A2_max": "v2_e_max_inner"
+  },
+  "importance": [
+    {
+      "feature": "v2_e_max_inner",
+      "auc_drop": 0.022055600649350655,
+      "positive_folds": 0.88,
+      "keep": true
+    },
+    {
+      "feature": "v2_A2_contrast",
+      "auc_drop": 0.012005456349206349,
+      "positive_folds": 0.72,
+      "keep": true
+    },
+    {
+      "feature": "v2_e_drop",
+      "auc_drop": 0.03136742424242425,
+      "positive_folds": 0.96,
+      "keep": true
+    },
+    {
+      "feature": "v2_A3_mean",
+      "auc_drop": 0.014999458874458877,
+      "positive_folds": 0.84,
+      "keep": true
+    },
+    {
+      "feature": "v2_phase_spread",
+      "auc_drop": 0.011776109307359318,
+      "positive_folds": 0.8,
+      "keep": true
+    },
+    {
+      "feature": "v2_phase_const_len",
+      "auc_drop": 0.008581394300144304,
+      "positive_folds": 0.76,
+      "keep": true
+    },
+    {
+      "feature": "v2_A4_at_bar",
+      "auc_drop": 0.008576884920634924,
+      "positive_folds": 0.84,
+      "keep": true
+    },
+    {
+      "feature": "v2_e_outer",
+      "auc_drop": -0.00225536616161615,
+      "positive_folds": 0.28,
+      "keep": false
+    },
+    {
+      "feature": "v2_A1_mean",
+      "auc_drop": 0.011192189754689759,
+      "positive_folds": 0.76,
+      "keep": true
+    },
+    {
+      "feature": "v2_asym180",
+      "auc_drop": -0.0008385191197691141,
+      "positive_folds": 0.48,
+      "keep": false
+    },
+    {
+      "feature": "v2_outer_q",
+      "auc_drop": -0.004710407647907641,
+      "positive_folds": 0.28,
+      "keep": false
+    },
+    {
+      "feature": "v2_r90_frac",
+      "auc_drop": 0.003419507575757573,
+      "positive_folds": 0.56,
+      "keep": false
+    },
+    {
+      "feature": "v2_m20",
+      "auc_drop": -0.0024548611111111064,
+      "positive_folds": 0.48,
+      "keep": false
+    },
+    {
+      "feature": "v2_A2_outer",
+      "auc_drop": -0.0027491432178932194,
+      "positive_folds": 0.4,
+      "keep": false
+    },
+    {
+      "feature": "v2_pa_twist",
+      "auc_drop": -0.0019486381673881655,
+      "positive_folds": 0.48,
+      "keep": false
+    },
+    {
+      "feature": "v2_r_A2max",
+      "auc_drop": -0.002085678210678206,
+      "positive_folds": 0.56,
+      "keep": false
+    },
+    {
+      "feature": "v2_concentration",
+      "auc_drop": -0.003673430735930735,
+      "positive_folds": 0.36,
+      "keep": false
+    },
+    {
+      "feature": "v2_gini",
+      "auc_drop": 0.0031378066378066403,
+      "positive_folds": 0.64,
+      "keep": false
+    },
+    {
+      "feature": "v2_edge_on",
+      "auc_drop": 2.8860028860009377e-06,
+      "positive_folds": 0.04,
+      "keep": false
+    },
+    {
+      "feature": "v2_r50_frac",
+      "auc_drop": -0.004222943722943718,
+      "positive_folds": 0.4,
+      "keep": false
+    }
+  ],
+  "slim": [
+    "v2_e_max_inner",
+    "v2_A2_contrast",
+    "v2_e_drop",
+    "v2_A3_mean",
+    "v2_phase_spread",
+    "v2_phase_const_len",
+    "v2_A4_at_bar",
+    "v2_A1_mean"
+  ],
+  "cv_auc_all": [
+    0.6402935606060606,
+    0.012087913130688141
+  ],
+  "cv_auc_slim": [
+    0.6687702922077922,
+    0.012801387097981889
+  ],
+  "accepted": true
+}

@@ -70,6 +70,33 @@ def make_cutout(img, size=config.CUTOUT_SIZE):
     return normalise(resized).astype(np.float32), r, crop
 
 
+def make_cutout_v3(img, size=config.CUTOUT_SIZE):
+    """v3: same centre/radius/crop as make_cutout, but no 1st-99th percentile clip.
+
+    The original stretch flattens the brightest 1% of pixels (median 8% of the central bar zone on the
+    Atlas set), i.e. the bar core. Here:
+      linear: (img - background) / peak, negatives (noise) set to 0, nothing clipped at the top -> features
+      asinh : asinh((img - background) / (3 * noise)) / its peak -> Zoobot embeddings (keeps core + faint disc)
+    Upsampling uses linear interpolation (cubic can overshoot and invent ring structure).
+    Returns (linear, asinh, radius_px, crop_px).
+    """
+    img = np.nan_to_num(img.astype(np.float32), nan=0.0)
+    bg, noise = background(img)
+    r = galaxy_radius(img, bg, noise)
+    crop = int(r * 2 * 1.4)
+    crop += crop % 2
+    crop = min(crop, min(img.shape))
+    cy, cx = img.shape[0] // 2, img.shape[1] // 2
+    half = crop // 2
+    cut = img[cy - half: cy - half + crop, cx - half: cx - half + crop] - bg
+    interp = cv2.INTER_AREA if cut.shape[0] > size else cv2.INTER_LINEAR
+    resized = np.clip(cv2.resize(cut, (size, size), interpolation=interp), 0, None)
+    linear = resized / (resized.max() + 1e-12)
+    st = np.arcsinh(resized / (3 * max(noise, 1e-6)))
+    asinh = st / (st.max() + 1e-12)
+    return linear.astype(np.float32), asinh.astype(np.float32), r, crop
+
+
 def load_raw(path):
     with fits.open(path) as h:
         return h[0].data.astype(np.float32)

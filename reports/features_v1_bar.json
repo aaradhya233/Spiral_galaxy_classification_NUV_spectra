@@ -1,0 +1,139 @@
+{
+  "kind": "v1",
+  "all": [
+    "v1_Bar_Bulge_Ratio_Focused",
+    "v1_Bar_Fourier_Strength_Focused",
+    "v1_Central_Asymmetry_180",
+    "v1_Central_Asymmetry_90",
+    "v1_Nuclear_Concentration_Ratio",
+    "v1_Spiral_Symmetry_Score",
+    "v1_Bar_Ansae_Test",
+    "v1_Edge_On_Indicator",
+    "v1_Concentration",
+    "v1_R50",
+    "v1_R90",
+    "v1_Gini",
+    "v1_Ellipticity",
+    "v1_Mean_Intensity",
+    "v1_Std_Intensity",
+    "v1_Skewness",
+    "v1_Kurtosis",
+    "v1_Radial_Profile_Ratio",
+    "v1_Effective_Radius"
+  ],
+  "duplicates": {
+    "v1_Kurtosis": "v1_Skewness",
+    "v1_R50": "v1_Radial_Profile_Ratio",
+    "v1_Effective_Radius": "v1_Radial_Profile_Ratio"
+  },
+  "importance": [
+    {
+      "feature": "v1_Bar_Ansae_Test",
+      "auc_drop": -0.0022033279220779202,
+      "positive_folds": 0.52,
+      "keep": false
+    },
+    {
+      "feature": "v1_Bar_Fourier_Strength_Focused",
+      "auc_drop": -0.0006272546897546816,
+      "positive_folds": 0.52,
+      "keep": false
+    },
+    {
+      "feature": "v1_Central_Asymmetry_90",
+      "auc_drop": 0.017072961760461768,
+      "positive_folds": 0.8,
+      "keep": true
+    },
+    {
+      "feature": "v1_Central_Asymmetry_180",
+      "auc_drop": 0.0036809613997114046,
+      "positive_folds": 0.56,
+      "keep": false
+    },
+    {
+      "feature": "v1_Nuclear_Concentration_Ratio",
+      "auc_drop": -0.005252435064935068,
+      "positive_folds": 0.4,
+      "keep": false
+    },
+    {
+      "feature": "v1_Spiral_Symmetry_Score",
+      "auc_drop": -0.009215007215007204,
+      "positive_folds": 0.36,
+      "keep": false
+    },
+    {
+      "feature": "v1_R90",
+      "auc_drop": 0.004087752525252535,
+      "positive_folds": 0.72,
+      "keep": false
+    },
+    {
+      "feature": "v1_Skewness",
+      "auc_drop": -0.007391774891774891,
+      "positive_folds": 0.2,
+      "keep": false
+    },
+    {
+      "feature": "v1_Mean_Intensity",
+      "auc_drop": -0.0030432900432900405,
+      "positive_folds": 0.52,
+      "keep": false
+    },
+    {
+      "feature": "v1_Radial_Profile_Ratio",
+      "auc_drop": 0.0034331709956710046,
+      "positive_folds": 0.56,
+      "keep": false
+    },
+    {
+      "feature": "v1_Std_Intensity",
+      "auc_drop": -0.015979662698412694,
+      "positive_folds": 0.16,
+      "keep": false
+    },
+    {
+      "feature": "v1_Gini",
+      "auc_drop": -0.00018745490620490572,
+      "positive_folds": 0.64,
+      "keep": false
+    },
+    {
+      "feature": "v1_Concentration",
+      "auc_drop": -0.007407196969696963,
+      "positive_folds": 0.4,
+      "keep": false
+    },
+    {
+      "feature": "v1_Bar_Bulge_Ratio_Focused",
+      "auc_drop": 0.0,
+      "positive_folds": 0.0,
+      "keep": false
+    },
+    {
+      "feature": "v1_Edge_On_Indicator",
+      "auc_drop": 0.0,
+      "positive_folds": 0.0,
+      "keep": false
+    },
+    {
+      "feature": "v1_Ellipticity",
+      "auc_drop": 0.0,
+      "positive_folds": 0.0,
+      "keep": false
+    }
+  ],
+  "slim": [
+    "v1_Central_Asymmetry_90"
+  ],
+  "cv_auc_all": [
+    0.5322661886724387,
+    0.011335719471479443
+  ],
+  "cv_auc_slim": [
+    0.5091299152236651,
+    0.010773478565338132
+  ],
+  "accepted": false
+}
