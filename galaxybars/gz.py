@@ -1,20 +1,19 @@
-"""v3 NUV track: a bigger training set labelled by Galaxy Zoo DESI volunteers (GZD-8 votes).
+"""Galaxy Zoo DESI sample (volunteer bar votes) and GALEX NUV image fetching for both samples.
 
-Labels come from REAL volunteer votes (Walmsley et al. 2023, Zenodo 8360385, core + extended
-GZD-8 catalogues), never from Zoobot predictions. Selection:
+Labels come from real volunteer votes (Walmsley et al. 2023, Zenodo 8360385, core + extended GZD-8 catalogues),
+never from Zoobot predictions. Selection:
   - >= MIN_BAR_VOTES answers to the bar question, not flagged as artefact
   - face-on disc: disk-edge-on "no" fraction >= 0.8
   - confident label: strong bar fraction >= 0.5 -> strong; weak >= 0.5 -> weak; no bar >= 0.8 -> none
     (everything in between is left out)
-  - large enough for GALEX (~5" FWHM): SIZE_COL >= MIN_SIZE_ARCSEC
-  - not within ATLAS_EXCLUDE_ARCSEC of any GALEX Atlas galaxy (the Atlas set stays an independent exam)
+  - half-light radius >= MIN_SIZE_ARCSEC
+  - not within ATLAS_EXCLUDE_ARCSEC of any GALEX Atlas galaxy (the two samples stay independent)
   - GALEX NUV coverage (decided when fetching: hips2fits returns an empty image otherwise)
-Split: 80/20 stratified by family (strong/weak/none), seed 42.
 
 Usage:
-  python -m galaxybars.gz select    -> data/catalog/gz_galaxies.csv
-  python -m galaxybars.gz fetch     -> GALAXYBARS_DATA/hips_nuv_gz/*.fits
-  python -m galaxybars.gz prepare   -> cutouts + features for GZ and for the Atlas set (hips images)
+  python -m galaxybars.gz select       -> data/catalog/gz_galaxies.csv
+  python -m galaxybars.gz fetch        -> GALAXYBARS_DATA/hips_nuv_gz/*.fits
+  python -m galaxybars.gz fetch_atlas  -> GALAXYBARS_DATA/hips_nuv_atlas/*.fits
 """
 import sys
 
@@ -24,9 +23,8 @@ from astropy import units as u
 from astropy.coordinates import SkyCoord
 from sklearn.model_selection import train_test_split
 
-from . import config, features, features_v1, hips
-from .catalog import load_galaxies
-from .preprocess import cutout_v3, load_raw, make_cutout
+from . import config, hips
+from .catalog import file_stem, load_galaxies
 
 GZ_DIR = config.DATA / "gz_desi"
 GZ_CSV = config.ROOT / "data" / "catalog" / "gz_galaxies.csv"
@@ -35,7 +33,7 @@ HIPS_ATLAS = config.DATA / "hips_nuv_atlas"
 
 MIN_BAR_VOTES = 10
 SIZE_COL = "est_petro_th50"  # half-light radius, arcsec (available for every galaxy)
-MIN_SIZE_ARCSEC = 3.0  # GZ DESI galaxies are small: median 2.5", GALEX FWHM ~5"
+MIN_SIZE_ARCSEC = 3.0  # Galaxy Zoo DESI galaxies are small: median 2.5", GALEX FWHM 5.3"
 ATLAS_EXCLUDE_ARCSEC = 60.0
 MAX_PER_CLASS = None  # cap to keep download time bounded
 
@@ -100,52 +98,13 @@ def fetch():
     return status
 
 
-def radius_bounds(th50_arcsec):
-    """Crop-radius limits in pixels from the optical half-light radius: 2-5x, at least 8 px."""
-    th = th50_arcsec / 1.5
-    lo = max(8, int(round(2 * th)))
-    return lo, max(lo, int(round(5 * th)))
-
-
-def _cutouts_and_features(names, paths, out_stem, sizes=None):
-    """v1 (original features) on the original 1-99% stretch + crop = baseline; v2 bar features on the
-    fixed v3 cutout (unclipped, re-centred, size-bounded); asinh cutouts saved for Zoobot."""
-    rows, imgs, keep = [], [], []
-    sizes = [None] * len(names) if sizes is None else list(sizes)
-    for n, p, size in zip(names, paths, sizes):
-        if not p.exists():
-            continue
-        try:
-            raw = load_raw(p)
-            old, _, _ = make_cutout(raw)
-            bounds = radius_bounds(size) if size is not None and np.isfinite(size) else None
-            lin, ash, r, c, snr = cutout_v3(raw, r_bounds=bounds)
-            if (lin > 0).sum() < 50:  # nothing above background: galaxy not detected in NUV
-                print("blank cutout (no NUV detection)", n)
-                continue
-            v1 = {f"v1_{k}": float(v) for k, v in features_v1.extract_from_array(old).items()}
-            v2 = {f"v2_{k}": float(v) for k, v in features.extract(lin).items()}
-        except Exception as e:  # failed centre detection etc.: flag, don't crash
-            print("crop/feature failed", n, e)
-            continue
-        rows.append({"name": n, "radius_px": float(r), "crop_px": int(c), "snr": snr, **v1, **v2})
-        imgs.append(ash)
-        keep.append(n)
-    df = pd.DataFrame(rows)
-    df.to_csv(config.DATA / f"features_{out_stem}.csv", index=False)
-    np.savez_compressed(config.DATA / f"cutouts_{out_stem}.npz", names=np.array(keep, dtype=object),
-                        images=np.stack(imgs).astype(np.float32))
-    print(f"{out_stem}: {len(df)} galaxies -> features_{out_stem}.csv")
-    return df
-
-
-def prepare():
-    from .catalog import file_stem
-    d = pd.read_csv(GZ_CSV)
-    _cutouts_and_features(d["name"], [HIPS_GZ / f"{n}.fits" for n in d["name"]], "hips_gz", d[SIZE_COL])
+def fetch_atlas():
+    """GALEX NUV cutouts (300 x 300, 1.5"/px) of every Atlas galaxy at its catalogue position."""
     a = load_galaxies()
-    _cutouts_and_features(a["name"], [HIPS_ATLAS / f"{file_stem(n)}.fits" for n in a["name"]], "hips_atlas_clean")
+    c = SkyCoord(a["ra"].values, a["dec"].values, unit=("hourangle", "deg"))
+    rows = [(file_stem(n), ra, dec) for n, ra, dec in zip(a["name"], c.ra.deg, c.dec.deg)]
+    print(pd.Series(hips.fetch_many(rows, HIPS_ATLAS, workers=8)).value_counts().to_string())
 
 
 if __name__ == "__main__":
-    {"select": select, "fetch": fetch, "prepare": prepare}[sys.argv[1]]()
+    {"select": select, "fetch": fetch, "fetch_atlas": fetch_atlas}[sys.argv[1]]()

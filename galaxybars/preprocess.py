@@ -1,9 +1,12 @@
-"""Galaxy detection, cropping and normalisation (algorithm of 04_cropped + 03_preprocess, tidied).
+"""From a raw GALEX NUV image to a centred 224 x 224 galaxy cutout.
 
-1. background + noise from sigma-clipped image corners
-2. find the bright connected region nearest the centre -> galaxy radius (90th percentile of its pixels)
-3. square cutout of 2.8 x radius around the centre, resized to 224x224
-4. min-max normalise between the 1st and 99th percentile
+1. background and noise from sigma-clipped image corners
+2. the galaxy: the bright connected region nearest the centre -> radius (90th percentile of its pixels),
+   bounded by the catalogue size when one is known (stops the detector from picking a neighbour)
+3. re-centred on the galaxy's light (bar measurements are made around the cutout centre)
+4. square crop of 2.8 x radius, resized to 224 x 224
+5. two stretches: linear (background-subtracted, divided by the peak, nothing clipped at the top) for the bar
+   measurements, and asinh for Zoobot (keeps the bright core and the faint disc)
 """
 import cv2
 import numpy as np
@@ -22,8 +25,8 @@ def background(img):
     return median, std
 
 
-def galaxy_radius(img, bg, noise, min_r=30):
-    """Radius in pixels of the central object (same scoring as the original notebook)."""
+def galaxy_radius(img, bg, noise, min_r=8):
+    """Radius in pixels of the central object: bright, connected and close to the image centre."""
     cy, cx = img.shape[0] // 2, img.shape[1] // 2
     clean = np.clip(img - bg, 0, None)
     enhanced = (median_filter(clean, 3) + median_filter(clean, 5)) / 2
@@ -48,45 +51,9 @@ def galaxy_radius(img, bg, noise, min_r=30):
     return max(min_r, min(radius, min(img.shape) // 2 - 10))
 
 
-def normalise(img):
-    img = np.nan_to_num(img, nan=0.0)
-    lo, hi = np.percentile(img, [1, 99])
-    return np.clip((img - lo) / (hi - lo + 1e-10), 0, 1)
-
-
-def make_cutout(img, size=config.CUTOUT_SIZE):
-    """Returns (normalised 224x224 cutout, radius_px, crop_px) for a raw SkyView image."""
-    img = np.nan_to_num(img.astype(np.float32), nan=0.0)
-    bg, noise = background(img)
-    r = galaxy_radius(img, bg, noise)
-    crop = int(r * 2 * 1.4)
-    crop += crop % 2
-    crop = min(crop, min(img.shape))
-    cy, cx = img.shape[0] // 2, img.shape[1] // 2
-    half = crop // 2
-    cut = img[cy - half: cy - half + crop, cx - half: cx - half + crop]
-    interp = cv2.INTER_AREA if cut.shape[0] > size else cv2.INTER_CUBIC
-    resized = cv2.resize(cut, (size, size), interpolation=interp)
-    return normalise(resized).astype(np.float32), r, crop
-
-
-def make_cutout_v3(img, size=config.CUTOUT_SIZE):
-    """v3: same centre/radius/crop as make_cutout, but no 1st-99th percentile clip.
-
-    The original stretch flattens the brightest 1% of pixels (median 8% of the central bar zone on the
-    Atlas set), i.e. the bar core. Here:
-      linear: (img - background) / peak, negatives (noise) set to 0, nothing clipped at the top -> features
-      asinh : asinh((img - background) / (3 * noise)) / its peak -> Zoobot embeddings (keeps core + faint disc)
-    Upsampling uses linear interpolation (cubic can overshoot and invent ring structure).
-    Returns (linear, asinh, radius_px, crop_px).
-    """
-    lin, ash, r, crop, _ = cutout_v3(img, size, min_r=30, recentre_on=False)
-    return lin, ash, r, crop
-
-
 def recentre(img, bg, r, cy, cx, iters=5):
     """Light-weighted centroid inside radius r of a lightly smoothed, background-subtracted image.
-    Bar features are measured around the cutout centre, so an off-centre galaxy fakes m=1/m=2 signal."""
+    A shift larger than r/4 and 6" means the centroid ran towards a neighbour: keep the catalogue position."""
     sm = gaussian_filter(np.clip(img - bg, 0, None), 1.5)
     yy, xx = np.mgrid[0:img.shape[0], 0:img.shape[1]]
     y0, x0 = cy, cx
@@ -95,33 +62,26 @@ def recentre(img, bg, r, cy, cx, iters=5):
         if w.sum() <= 0:
             break
         cy, cx = (w * yy).sum() / w.sum(), (w * xx).sum() / w.sum()
-    if np.hypot(cy - y0, cx - x0) > max(0.25 * r, 4):  # > 6" and > r/4: ran off towards a neighbour, keep catalogue position
+    if np.hypot(cy - y0, cx - x0) > max(0.25 * r, 4):
         return y0, x0
     return cy, cx
 
 
-def cutout_v3(img, size=config.CUTOUT_SIZE, min_r=8, r_bounds=None, recentre_on=True):
-    """v3 cutout. Fixes found in the pipeline audit (2026-12-18):
-      * min_r 8 px instead of 30: the 30 px floor made small galaxies a dot in a mostly empty crop
-        (Galaxy Zoo: crop radius was a median 14x the optical half-light radius)
-      * r_bounds=(lo, hi) px from a catalogue size, when known: stops the detector from grabbing a neighbour
-        (20% of Galaxy Zoo crops had hit the 140 px maximum = whole image)
-      * re-centred on the galaxy light (26% Atlas / 43% GZ were off-centre by > 10% of the radius)
-    Returns (linear, asinh, radius_px, crop_px, snr)."""
+def cutout(img, size=config.CUTOUT_SIZE, min_r=8, r_bounds=None):
+    """Returns (linear, asinh, radius_px, crop_px, aperture S/N).
+    r_bounds=(lo, hi): crop-radius limits in pixels from the catalogue size, when known."""
     img = np.nan_to_num(img.astype(np.float32), nan=0.0)
     bg, noise = background(img)
     r = galaxy_radius(img, bg, noise, min_r=min_r)
     if r_bounds is not None:
         r = int(np.clip(r, *r_bounds))
-    cy, cx = img.shape[0] / 2 - 0.5, img.shape[1] / 2 - 0.5
-    if recentre_on:
-        cy, cx = recentre(img, bg, r, cy, cx)
+    cy, cx = recentre(img, bg, r, img.shape[0] / 2 - 0.5, img.shape[1] / 2 - 0.5)
     crop = int(r * 2 * 1.4)
     crop += crop % 2
     crop = max(min(crop, min(img.shape)), 8)
     # sub-pixel crop around (cx, cy); pixels outside the image are filled with the background
     cut = cv2.getRectSubPix(img - bg, (crop, crop), (float(cx), float(cy)), patchType=cv2.CV_32F)
-    interp = cv2.INTER_AREA if cut.shape[0] > size else cv2.INTER_LINEAR
+    interp = cv2.INTER_AREA if cut.shape[0] > size else cv2.INTER_LINEAR  # linear: no overshoot rings
     resized = np.clip(cv2.resize(cut, (size, size), interpolation=interp), 0, None)
     linear = resized / (resized.max() + 1e-12)
     st = np.arcsinh(resized / (3 * max(noise, 1e-6)))

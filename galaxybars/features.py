@@ -1,4 +1,4 @@
-"""New bar features (v2): deprojected, rotation-invariant, measured ring by ring.
+"""Bar measurements: deprojected, rotation-invariant, measured ring by ring.
 
 Why: a tilted round disc looks elongated, so a plain m=2 Fourier amplitude mixes up "bar" and
 "inclined galaxy"; and features sampled along the image axes miss bars at 45 degrees.
@@ -14,7 +14,7 @@ Every feature is invariant to rotating or flipping the image.
 import cv2
 import numpy as np
 
-V2_NAMES = [
+NAMES = [
     "outer_q", "edge_on", "A2_max", "r_A2max", "A2_mean_inner", "A2_outer", "A2_contrast",
     "A4_at_bar", "phase_const_len", "phase_spread", "e_max_inner", "e_outer", "e_drop",
     "pa_twist", "A1_mean", "A3_mean", "concentration", "gini", "m20", "asym180", "r50_frac", "r90_frac",
@@ -115,7 +115,7 @@ def m20(img):
 
 
 def extract(img):
-    """img: normalised 224x224 cutout (galaxy centred). Returns dict of V2_NAMES."""
+    """img: normalised 224x224 cutout (galaxy centred). Returns dict of NAMES."""
     img = np.clip(np.nan_to_num(img.astype(np.float32)), 0, None)
     h = img.shape[0]
     r20, r50, r80, r90 = light_radii(img)

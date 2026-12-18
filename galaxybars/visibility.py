@@ -1,6 +1,6 @@
 """Can a person see the galaxy's shape in this NUV image? Label-blind image measurements used to drop cutouts.
 
-For each galaxy (raw hips2fits image, same centre and crop as prepare_v3):
+For each galaxy (raw hips2fits image, same centre and crop as galaxybars.prepare):
   vis_snr     peak of the PSF-smoothed image near the centre, in units of the smoothed background noise
   det_r_fwhm  radius of the detected galaxy (>= 2 sigma, connected to the centre) in GALEX resolution elements
               (FWHM 5.3"); a bar needs several resolution elements to be visible

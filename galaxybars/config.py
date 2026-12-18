@@ -3,15 +3,12 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = Path(os.environ.get("GALAXYBARS_DATA", ROOT / "data"))
+DATA = Path(os.environ.get("GALAXYBARS_DATA", ROOT / "data"))  # images and pipeline outputs (not in the repo)
 
-CATALOG_RAW = ROOT / "data" / "catalog" / "galex_atlas.csv"  # MAST GALEX Atlas table (committed, 0.2 MB)
-GALAXIES_CSV = ROOT / "data" / "catalog" / "galaxies.csv"  # cleaned labels + fixed split (committed)
-SKYVIEW_DIR = DATA / "skyview_nuv"  # 300x300 SkyView cutouts (what the original project used)
-CUTOUT_DIR = DATA / "cutouts"  # 224x224 normalised galaxy cutouts
-FEATURES_CSV = DATA / "features.csv"
-EMBED_NPZ = DATA / "embeddings.npz"
-MODELS_DIR = ROOT / "models"
+CATALOG_RAW = ROOT / "data" / "catalog" / "galex_atlas.csv"  # MAST GALEX Atlas table
+GALAXIES_CSV = ROOT / "data" / "catalog" / "galaxies.csv"  # Atlas galaxies with an explicit bar family
+FEATURES_CSV = DATA / "features.csv"  # bar measurements, one row per galaxy
+CUTOUTS_NPZ = DATA / "cutouts.npz"  # 224 x 224 asinh cutouts (Zoobot input)
 REPORTS_DIR = ROOT / "reports"
 
 SEED = 42

@@ -1,9 +1,8 @@
-"""Fast GALEX NUV (and DESI Legacy Surveys optical) cutouts from the CDS hips2fits service.
+"""GALEX NUV cutouts from the CDS hips2fits service.
 
-SkyView needs ~1 min per image; hips2fits needs ~2 s. The NUV cutout uses the same grid as the
-original project (300x300 pixels, 1.5"/pixel, TAN, north up) from the GALEX GR6/7 NUV HiPS.
-On the Atlas galaxies it matches SkyView in flux (median ratio 0.99-1.04) but not pixel for pixel
-(different resampling), so check_against_skyview() compares the derived features before use.
+300 x 300 pixels at 1.5"/pixel (TAN, north up) from the GALEX GR6/7 NUV HiPS, about 2 s per galaxy
+(NASA SkyView needs about a minute for the same grid). On the Atlas galaxies the cutouts match SkyView
+in flux (median ratio 0.99-1.04); the comparison is in reports/check_hips.json.
 """
 import io
 import time

@@ -1,0 +1,1750 @@
+name,source,family,split,size_R_arcsec,ba,interacting,irregular_dwarf,rc3_name,drop_reason,needs_wide_field,keep
+ARP 256 NED01,atlas,strong,train,32.89434588429556,0.5754399373371569,True,False,,interacting pair (separate companion),False,False
+ARP 256 NED02,atlas,strong,train,33.66055362905891,0.6760829753919817,True,False,,interacting pair (separate companion),False,False
+ARP 314 NED01,atlas,none,train,32.89434588429556,0.7943282347242815,True,False,A   2255-04A,interacting pair (separate companion),False,False
+ARP 314 NED02,atlas,strong,train,37.76776235382503,0.8912509381337456,True,False,A   2255-04B,interacting pair (separate companion),False,False
+ARP 314 NED03,atlas,strong,train,32.145579157128196,0.8128305161640993,True,False,A   2255-04C,interacting pair (separate companion),False,False
+CGCG 014-032,atlas,strong,train,46.464498567374434,0.32359365692962827,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+CGCG 023-019,atlas,weak,test,45.40683745308624,0.660693448007596,False,False,,,False,True
+CGCG 377-039,atlas,strong,train,30.69878976842262,0.6456542290346555,False,False,A   2209+00,,False,True
+ESO 034-G013,atlas,none,train,40.4688864777496,0.35481338923357547,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 059-G007,atlas,weak,train,36.90806312437145,0.4786300923226383,False,False,,noise: peak < 10 sigma,False,False
+ESO 059-G010,atlas,none,train,30.69878976842262,0.5370317963702527,False,False,,,False,True
+ESO 059-G011,atlas,strong,train,57.16382153889742,0.5495408738576245,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+ESO 204-G006,atlas,none,train,32.145579157128196,0.44668359215096315,False,False,,interacting: bright companion inside the crop,False,False
+ESO 204-G007,atlas,strong,train,40.4688864777496,0.14454397707459277,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 263-G033,atlas,none,train,37.76776235382503,0.8912509381337456,False,False,,interacting: bright companion inside the crop,False,False
+ESO 285-G009,atlas,strong,train,37.76776235382503,0.436515832240166,False,False,,,False,True
+ESO 291-G005,atlas,strong,train,30.0,0.7079457843841379,False,False,,,False,True
+ESO 291-G006,atlas,none,train,38.64748655079403,0.4168693834703354,False,False,,interacting: bright companion inside the crop,False,False
+ESO 291-G009,atlas,none,test,37.76776235382503,0.6165950018614822,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+ESO 296-G002,atlas,strong,train,35.24692664818589,0.831763771102671,False,False,,,False,True
+ESO 317-G019,atlas,weak,train,34.44460864490649,0.7943282347242815,False,False,,interacting: bright companion inside the crop,False,False
+ESO 317-G023,atlas,strong,test,57.16382153889742,0.436515832240166,False,False,,,False,True
+ESO 351-G028,atlas,strong,train,41.41152793808654,0.4168693834703354,False,False,,,False,True
+ESO 352-G007,atlas,strong,test,47.5467957738334,0.5128613839913648,False,False,,,False,True
+ESO 352-G057,atlas,strong,test,42.376126338682624,0.2570395782768864,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 352-G069,atlas,strong,train,46.464498567374434,0.7762471166286917,False,False,,,False,True
+ESO 357-G025,atlas,weak,train,39.547702156692225,0.32359365692962827,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 358-G042,atlas,strong,train,36.0679330385224,0.42657951880159267,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+ESO 380-G029,atlas,strong,train,53.34838230116769,0.36307805477010135,False,True,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 404-G023,atlas,strong,test,52.13402486248126,0.6165950018614822,False,False,,,False,True
+ESO 406-G042,atlas,weak,train,49.78760722312682,0.72443596007499,False,False,,,False,True
+ESO 407-G007,atlas,none,train,84.55148793793362,0.14454397707459277,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 407-G009,atlas,strong,train,58.49533799274137,0.37153522909717257,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 407-G014,atlas,strong,train,57.16382153889742,0.5888436553555889,False,False,,,False,True
+ESO 415-G011,atlas,strong,train,32.145579157128196,0.28840315031266056,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 418-G008,atlas,strong,train,35.24692664818589,0.660693448007596,False,False,,,False,True
+ESO 422-G027,atlas,weak,train,42.376126338682624,0.6456542290346555,False,False,,,False,True
+ESO 440-G004,atlas,strong,test,75.35659294528739,0.40738027780411273,False,False,,,False,True
+ESO 444-G087,atlas,strong,train,35.24692664818589,0.7413102413009175,False,False,,interacting: bright companion inside the crop,False,False
+ESO 467-G058,atlas,none,train,37.76776235382503,0.33884415613920255,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+ESO 468-G006,atlas,strong,train,38.64748655079403,0.8709635899560807,False,False,,,False,True
+ESO 534-G032,atlas,weak,train,42.376126338682624,0.42657951880159267,False,False,,,False,True
+ESO 540-G025,atlas,strong,train,30.69878976842262,0.831763771102671,False,False,A   0045-20B,,False,True
+ESO 548-G068,atlas,strong,train,43.363193122377815,0.4897788193684462,False,False,,interacting: bright companion inside the crop,False,False
+ESO 556-G012,atlas,strong,test,48.65430292076789,0.5623413251903491,False,False,,,False,True
+IC 0159,atlas,strong,train,43.363193122377815,0.4897788193684462,False,False,IC    159,,False,True
+IC 0243,atlas,strong,train,35.24692664818589,0.6760829753919817,False,False,IC    243,,False,True
+IC 0343,atlas,strong,test,48.65430292076789,0.4786300923226383,False,False,IC    343,S0/S0a: smooth in NUV (T < 1),False,False
+IC 0531,atlas,strong,train,52.13402486248126,0.29512092266663853,False,False,IC    531,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+IC 0671,atlas,weak,train,37.76776235382503,0.933254300796991,False,False,IC    671,,False,True
+IC 0673,atlas,weak,train,49.78760722312682,0.436515832240166,False,False,IC    673,,False,True
+IC 0783,atlas,weak,test,39.547702156692225,0.8912509381337456,False,False,IC    783,,False,True
+IC 0952,atlas,strong,train,,,False,False,,,False,True
+IC 1063,atlas,strong,train,,,False,False,,,False,True
+IC 1222,atlas,weak,train,50.94730957385234,0.7943282347242815,False,False,IC   1222,,False,True
+IC 1248,atlas,strong,train,38.64748655079403,0.954992586021436,False,False,IC   1248,,False,True
+IC 1554,atlas,strong,train,42.376126338682624,0.5888436553555889,False,False,IC   1554,S0/S0a: smooth in NUV (T < 1),False,False
+IC 1616,atlas,strong,train,48.65430292076789,0.8709635899560807,False,False,IC   1616,,False,True
+IC 2163,atlas,strong,train,90.59855161206048,0.40738027780411273,False,False,IC   2163,,False,True
+IC 2537,atlas,weak,train,77.1118734830659,0.6760829753919817,False,False,IC   2537,,False,True
+IC 2574,atlas,weak,train,395.4770215669222,0.40738027780411273,False,True,IC   2574,irregular / dwarf,True,False
+IC 3330,atlas,weak,train,32.89434588429556,0.4677351412871982,False,False,IC   3330,,False,True
+IC 3598,atlas,none,train,46.464498567374434,0.28840315031266056,False,False,IC   3598,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+IC 3949,atlas,none,test,30.69878976842262,0.18620871366628675,False,False,IC   3949,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+IC 4229,atlas,strong,train,30.69878976842262,0.72443596007499,False,False,IC   4229,,False,True
+IC 4263,atlas,strong,test,61.25213834008589,0.20892961308540392,False,False,IC   4263,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+IC 4836,atlas,none,test,44.37325164504622,0.8709635899560807,False,False,IC   4836,,False,True
+IC 4845,atlas,weak,test,54.5910257582995,0.8511380382023764,False,False,IC   4845,,False,True
+IC 4946,atlas,strong,train,73.6412674705509,0.4168693834703354,False,False,IC   4946,interacting: bright companion inside the crop,False,False
+IC 5156,atlas,strong,train,67.16163415705022,0.36307805477010135,False,False,IC   5156,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+IC 5287,atlas,strong,test,32.145579157128196,0.933254300796991,False,False,IC   5287,,False,True
+IC 5304,atlas,weak,train,42.376126338682624,0.6456542290346555,False,False,IC   5304,S0/S0a: smooth in NUV (T < 1),False,False
+IC 5325,atlas,weak,train,82.62686110014499,0.9120108393559098,False,False,IC   5325,,False,True
+KUG 0156-084,atlas,strong,train,36.0679330385224,0.8128305161640993,False,False,A   0156-08,,False,True
+KUG 0210-078,atlas,strong,train,50.94730957385234,0.7585775750291838,False,False,,,False,True
+KUG 0214-057,atlas,strong,train,,,False,False,,,False,True
+KUG 0232-079,atlas,strong,test,34.44460864490649,0.9120108393559098,False,False,,,False,True
+KUG 0319-072,atlas,none,test,34.44460864490649,0.8709635899560807,False,False,,,False,True
+MESSIER 031,atlas,none,train,5716.382153889739,0.32359365692962827,False,False,NGC   224,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+MESSIER 033,atlas,none,train,2123.8373531524144,0.5888436553555889,False,False,NGC   598,,True,True
+MESSIER 051a,atlas,none,train,336.60553629058893,0.6165950018614822,False,False,NGC  5194,,True,True
+MESSIER 051b,atlas,strong,train,172.63198120114708,0.7943282347242815,False,True,NGC  5195,irregular / dwarf,True,False
+MESSIER 058,atlas,weak,train,176.6530966066767,0.7943282347242815,False,False,NGC  4579,,True,True
+MESSIER 064,atlas,none,train,300.0,0.5370317963702527,False,False,NGC  4826,,True,True
+MESSIER 081,atlas,none,train,807.460441178075,0.5248074602497725,False,False,NGC  3031,,True,True
+MESSIER 083,atlas,weak,train,386.47486550794014,0.8912509381337456,False,False,NGC  5236,,True,True
+MESSIER 095,atlas,strong,train,222.39307239027534,0.6760829753919817,False,False,NGC  3351,,True,True
+MESSIER 096,atlas,weak,train,227.5732725087551,0.6918309709189365,False,False,NGC  3368,,True,True
+MESSIER 098,atlas,weak,train,293.1711662867432,0.28183829312644537,False,False,NGC  4192,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+MESSIER 099,atlas,none,train,161.10953891107582,0.8709635899560807,False,False,NGC  4254,,True,True
+MESSIER 101,atlas,weak,test,865.2094509379817,0.933254300796991,False,False,NGC  5457,,True,True
+MESSIER 106,atlas,weak,train,558.6261409988603,0.3890451449942806,False,False,NGC  4258,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 0024,atlas,none,test,172.63198120114708,0.2344228815319922,False,False,NGC    24,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 0055,atlas,strong,train,,,False,True,,irregular / dwarf,False,False
+NGC 0115,atlas,strong,train,58.49533799274137,0.4677351412871982,False,False,NGC   115,,False,True
+NGC 0131,atlas,strong,train,55.86261409988603,0.30902954325135906,False,False,NGC   131,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 0151,atlas,strong,train,111.46056872915179,0.457088189614875,False,False,NGC   151,,False,True
+NGC 0165,atlas,strong,train,46.464498567374434,0.831763771102671,False,False,NGC   165,,False,True
+NGC 0195,atlas,strong,test,32.145579157128196,0.7079457843841379,False,False,NGC   195,,False,True
+NGC 0213,atlas,strong,test,49.78760722312682,0.8709635899560807,False,False,NGC   213,,False,True
+NGC 0223,atlas,strong,train,37.76776235382503,0.6760829753919817,False,False,NGC   223,,False,True
+NGC 0247,atlas,weak,train,641.3886268506699,0.32359365692962827,False,False,NGC   247,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 0247B,atlas,strong,test,30.69878976842262,0.3801893963205612,False,False,A   0045-20A,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 0253,atlas,weak,train,826.2686110014498,0.24547089156850305,False,False,NGC   253,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 0262,atlas,none,train,32.145579157128196,1.0,False,False,NGC   262,,False,True
+NGC 0266,atlas,strong,train,88.53627679999157,0.9772372209558107,False,False,NGC   266,,False,True
+NGC 0291,atlas,strong,train,33.66055362905891,0.4897788193684462,False,False,NGC   291,,False,True
+NGC 0300,atlas,none,train,656.3284871848656,0.7079457843841379,False,False,NGC   300,,True,True
+NGC 0337,atlas,strong,train,86.52094509379818,0.6309573444801932,False,False,NGC   337,,False,True
+NGC 0337A,atlas,weak,train,176.6530966066767,0.7585775750291838,False,False,NGC   337A,,True,True
+NGC 0467,atlas,none,train,50.94730957385234,1.0,False,False,NGC   467,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 0470,atlas,none,train,84.55148793793362,0.6165950018614822,False,False,NGC   470,,False,True
+NGC 0474,atlas,none,train,212.38373531524144,0.8912509381337456,False,False,NGC   474,S0/S0a: smooth in NUV (T < 1),True,False
+NGC 0479,atlas,strong,train,32.145579157128196,0.831763771102671,False,False,NGC   479,,False,True
+NGC 0491,atlas,strong,test,41.41152793808654,0.7585775750291838,False,False,NGC   491,,False,True
+NGC 0514,atlas,weak,train,104.0210551357595,0.7943282347242815,False,False,NGC   514,,False,True
+NGC 0527,atlas,strong,train,49.78760722312682,0.2691534803926916,False,False,NGC   527,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 0530,atlas,strong,train,44.37325164504622,0.28840315031266056,False,False,NGC   530,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 0538,atlas,strong,test,30.0,0.5011872336272722,False,False,NGC   538,,False,True
+NGC 0545,atlas,none,train,71.9649875705847,0.660693448007596,False,False,NGC   545,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 0557,atlas,strong,train,42.376126338682624,0.5754399373371569,False,False,NGC   557,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 0568,atlas,none,train,67.16163415705022,0.6165950018614822,False,False,NGC   568,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 0574,atlas,strong,train,33.66055362905891,0.660693448007596,False,False,NGC   574,,False,True
+NGC 0586,atlas,none,train,47.5467957738334,0.4786300923226383,False,False,NGC   586,,False,True
+NGC 0628,atlas,none,train,314.1385644152699,0.9120108393559098,False,False,NGC   628,,True,True
+NGC 0660,atlas,strong,train,249.52913133080128,0.3801893963205612,False,False,NGC   660,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 0707,atlas,weak,train,38.64748655079403,0.6456542290346555,False,False,NGC   707,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 0772,atlas,none,train,217.33078802249707,0.5888436553555889,False,False,NGC   772,,True,True
+NGC 0783,atlas,strong,train,47.5467957738334,0.8912509381337456,False,False,NGC   783,,False,True
+NGC 0787,atlas,none,test,73.6412674705509,0.7762471166286917,False,False,NGC   787,,False,True
+NGC 0814,atlas,strong,train,40.4688864777496,0.35481338923357547,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 0830,atlas,strong,test,42.376126338682624,0.6165950018614822,False,False,NGC   830,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 0842,atlas,strong,train,,,False,False,,,False,True
+NGC 0871,atlas,strong,train,36.90806312437145,0.37153522909717257,False,False,NGC   871,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 0881,atlas,weak,test,67.16163415705022,0.660693448007596,False,False,NGC   881,,False,True
+NGC 0891,atlas,none,test,404.688864777496,0.18620871366628675,False,False,NGC   891,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 0895,atlas,none,train,108.92341643103043,0.7079457843841379,False,False,NGC   895,,False,True
+NGC 0906,atlas,strong,test,53.34838230116769,0.9120108393559098,False,False,NGC   906,,False,True
+NGC 0925,atlas,weak,test,314.1385644152699,0.5623413251903491,False,False,NGC   925,,True,True
+NGC 0934,atlas,weak,train,40.4688864777496,0.6760829753919817,False,False,NGC   934,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 0961,atlas,strong,train,62.67888392562119,0.7413102413009175,False,False,NGC  1051,,False,True
+NGC 0986,atlas,strong,train,116.71354349828421,0.7585775750291838,False,False,NGC   986,,False,True
+NGC 0986A,atlas,strong,train,53.34838230116769,0.40738027780411273,False,True,NGC   986A,irregular / dwarf,False,False
+NGC 0991,atlas,weak,train,80.74604411780747,0.8912509381337456,False,False,NGC   991,,False,True
+NGC 1022,atlas,strong,test,71.9649875705847,0.831763771102671,False,False,NGC  1022,,False,True
+NGC 1023,atlas,strong,train,261.2890769868242,0.33884415613920255,False,False,NGC  1023,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 1033,atlas,none,train,39.547702156692225,0.8709635899560807,False,False,NGC  1033,,False,True
+NGC 1035,atlas,none,test,67.16163415705022,0.3311311214825911,False,False,NGC  1035,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 1042,atlas,weak,train,140.32054238615942,0.7762471166286917,False,False,NGC  1042,,True,True
+NGC 1055,atlas,strong,test,227.5732725087551,0.35481338923357547,False,False,NGC  1055,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 1067,atlas,weak,test,31.41385644152699,0.954992586021436,False,False,NGC  1067,,False,True
+NGC 1068,atlas,none,train,212.38373531524144,0.8511380382023764,False,False,NGC  1068,,True,True
+NGC 1069,atlas,weak,train,41.41152793808654,0.6309573444801932,False,False,NGC  1069,,False,True
+NGC 1072,atlas,strong,train,44.37325164504622,0.35481338923357547,False,False,NGC  1072,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 1084,atlas,none,train,97.07809707888848,0.5623413251903491,False,False,NGC  1084,,False,True
+NGC 1097,atlas,strong,train,279.9762902390973,0.6760829753919817,False,False,NGC  1097,,True,True
+NGC 1148,atlas,strong,train,41.41152793808654,0.5370317963702527,False,False,NGC  1148,,False,True
+NGC 1241,atlas,strong,train,84.55148793793362,0.6025595860743578,False,False,NGC  1241,,False,True
+NGC 1242,atlas,strong,train,35.24692664818589,0.5888436553555889,False,False,NGC  1242,,False,True
+NGC 1266,atlas,strong,train,46.464498567374434,0.6165950018614822,False,False,NGC  1266,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1285,atlas,strong,test,45.40683745308624,0.72443596007499,False,False,NGC  1285,,False,True
+NGC 1291,atlas,strong,train,293.1711662867432,0.831763771102671,False,False,NGC  1291,,True,True
+NGC 1299,atlas,strong,train,34.44460864490649,0.5370317963702527,False,False,NGC  1299,,False,True
+NGC 1310,atlas,strong,train,59.85786944906639,0.7762471166286917,False,False,NGC  1310,,False,True
+NGC 1316,atlas,weak,train,360.679330385224,0.7079457843841379,False,False,NGC  1316,S0/S0a: smooth in NUV (T < 1),True,False
+NGC 1317,atlas,weak,train,82.62686110014499,0.8709635899560807,False,False,NGC  1317,,False,True
+NGC 1326,atlas,strong,train,116.71354349828421,0.7413102413009175,False,False,NGC  1326,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1365,atlas,strong,train,336.60553629058893,0.5495408738576245,False,False,NGC  1365,,True,True
+NGC 1375,atlas,weak,train,67.16163415705022,0.3801893963205612,False,False,NGC  1375,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 1380,atlas,none,train,143.5890276967915,0.4786300923226383,False,False,NGC  1380,S0/S0a: smooth in NUV (T < 1),True,False
+NGC 1380B,atlas,weak,test,45.40683745308624,0.8709635899560807,False,False,NGC  1382,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1381,atlas,none,train,80.74604411780747,0.2754228703338166,False,False,NGC  1381,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 1383,atlas,weak,train,57.16382153889742,0.457088189614875,False,False,NGC  1383,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1385,atlas,strong,train,101.65324684176076,0.5888436553555889,False,False,NGC  1385,,False,True
+NGC 1386,atlas,strong,train,101.65324684176076,0.3801893963205612,False,False,NGC  1386,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 1387,atlas,weak,train,84.55148793793362,1.0,False,False,NGC  1387,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1389,atlas,weak,train,68.72602958303321,0.6025595860743578,False,False,NGC  1389,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1391,atlas,strong,train,34.44460864490649,0.44668359215096315,False,False,NGC  1391,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1393,atlas,none,train,58.49533799274137,0.6456542290346555,False,False,NGC  1393,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1396,atlas,weak,train,30.0,0.8511380382023764,False,False,NGC  1396,interacting: bright companion inside the crop,False,False
+NGC 1400,atlas,none,train,68.72602958303321,0.8709635899560807,False,False,NGC  1400,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1481,atlas,none,test,30.69878976842262,0.660693448007596,False,False,NGC  1481,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1482,atlas,none,train,73.6412674705509,0.5623413251903491,False,False,NGC  1482,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1510,atlas,none,train,39.547702156692225,0.5495408738576245,False,False,NGC  1510,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1512,atlas,strong,train,267.3752814401237,0.6309573444801932,False,False,NGC  1512,,True,True
+NGC 1546,atlas,none,train,90.59855161206048,0.5495408738576245,False,False,NGC  1546,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 1553,atlas,none,train,134.0050776452889,0.6309573444801932,False,False,NGC  1553,S0/S0a: smooth in NUV (T < 1),True,False
+NGC 1566,atlas,weak,train,249.52913133080128,0.7943282347242815,False,False,NGC  1566,,True,True
+NGC 1672,atlas,strong,train,198.20803440227883,0.831763771102671,False,False,NGC  1672,,True,True
+NGC 1705,atlas,none,test,57.16382153889742,0.7413102413009175,False,True,NGC  1705,irregular / dwarf,False,False
+NGC 1808,atlas,weak,train,193.69626871039668,0.6025595860743578,False,False,NGC  1808,,True,True
+NGC 1961,atlas,weak,train,137.1264568844625,0.6456542290346555,False,False,NGC  1961,,True,True
+NGC 1964,atlas,weak,train,168.70239755710475,0.3801893963205612,False,False,NGC  1964,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 2090,atlas,none,train,146.93364581053385,0.4897788193684462,False,False,NGC  2090,,True,True
+NGC 2146,atlas,strong,train,180.76787582230736,0.5623413251903491,False,False,NGC  2146,,True,True
+NGC 2146A,atlas,weak,train,90.59855161206048,0.3801893963205612,False,False,NGC  2146A,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 2207,atlas,weak,train,127.97385564047775,0.6456542290346555,False,False,NGC  2207,,False,True
+NGC 2403,atlas,weak,train,656.3284871848656,0.5623413251903491,False,False,NGC  2403,,True,True
+NGC 2442,atlas,weak,test,164.86226215728738,0.8912509381337456,False,False,NGC  2442,interacting: bright companion inside the crop,True,False
+NGC 2500,atlas,strong,train,86.52094509379818,0.9120108393559098,False,False,NGC  2500,,False,True
+NGC 2537,atlas,strong,train,52.13402486248126,0.8511380382023764,False,True,NGC  2537,irregular / dwarf,False,False
+NGC 2538,atlas,strong,test,43.363193122377815,0.8511380382023764,False,False,NGC  2538,,False,True
+NGC 2541,atlas,none,test,189.287203344058,0.5011872336272722,False,False,NGC  2541,,True,True
+NGC 2543,atlas,strong,train,70.32686445959767,0.5754399373371569,False,False,NGC  2543,,False,True
+NGC 2551,atlas,none,train,49.78760722312682,0.6760829753919817,False,False,NGC  2551,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 2552,atlas,none,train,104.0210551357595,0.660693448007596,False,True,NGC  2552,irregular / dwarf,False,False
+NGC 2639,atlas,none,test,54.5910257582995,0.6025595860743578,False,False,NGC  2639,,False,True
+NGC 2681,atlas,weak,test,108.92341643103043,0.9120108393559098,False,False,NGC  2681,,False,True
+NGC 2692,atlas,strong,test,37.76776235382503,0.4168693834703354,False,False,NGC  2692,,False,True
+NGC 2710,atlas,strong,train,59.85786944906639,0.4897788193684462,False,False,NGC  2710,,False,True
+NGC 2782,atlas,weak,train,104.0210551357595,0.7413102413009175,False,False,NGC  2782,,False,True
+NGC 2784,atlas,none,train,164.86226215728738,0.40738027780411273,False,False,NGC  2784,S0/S0a: smooth in NUV (T < 1),True,False
+NGC 2798,atlas,strong,train,77.1118734830659,0.3801893963205612,False,False,NGC  2798,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 2799,atlas,strong,train,55.86261409988603,0.2630267991895382,False,True,NGC  2799,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 2841,atlas,none,train,243.84915484922973,0.436515832240166,False,False,NGC  2841,,True,True
+NGC 2854,atlas,strong,train,49.78760722312682,0.3890451449942806,False,False,NGC  2854,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 2857,atlas,none,test,67.16163415705022,0.8912509381337456,False,False,NGC  2857,,False,True
+NGC 2903,atlas,strong,train,377.6776235382503,0.4786300923226383,False,False,NGC  2903,,True,True
+NGC 2916,atlas,none,train,73.6412674705509,0.6760829753919817,False,False,NGC  2916,,False,True
+NGC 2976,atlas,none,train,176.6530966066767,0.457088189614875,False,False,NGC  2976,,True,True
+NGC 3018,atlas,strong,train,35.24692664818589,0.5754399373371569,False,False,NGC  3018,interacting: bright companion inside the crop,False,False
+NGC 3023,atlas,weak,train,86.52094509379818,0.5011872336272722,False,False,NGC  3023,interacting: bright companion inside the crop,False,False
+NGC 3049,atlas,strong,train,65.63284871848658,0.660693448007596,False,False,NGC  3049,,False,True
+NGC 3073,atlas,weak,test,38.64748655079403,0.933254300796991,False,False,NGC  3073,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 3079,atlas,strong,train,238.29847041728442,0.18197008586099836,False,False,NGC  3079,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 3089,atlas,weak,test,53.34838230116769,0.5888436553555889,False,False,NGC  3089,,False,True
+NGC 3109,atlas,strong,train,571.638215388974,0.19498445997580455,False,True,NGC  3109,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 3147,atlas,none,train,116.71354349828421,0.8912509381337456,False,False,NGC  3147,,False,True
+NGC 3183,atlas,strong,train,70.32686445959767,0.5888436553555889,False,False,NGC  3183,,False,True
+NGC 3185,atlas,strong,train,70.32686445959767,0.6760829753919817,False,False,NGC  3185,,False,True
+NGC 3187,atlas,strong,test,88.53627679999157,0.42657951880159267,False,False,NGC  3187,,False,True
+NGC 3190,atlas,none,train,130.95474967204976,0.35481338923357547,False,False,NGC  3190,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 3198,atlas,strong,train,255.34141146071295,0.3890451449942806,False,False,NGC  3198,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 3238,atlas,none,test,41.41152793808654,0.9772372209558107,False,False,NGC  3238,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 3244,atlas,none,train,61.25213834008589,0.7413102413009175,False,False,NGC  3244,,False,True
+NGC 3256A,atlas,strong,train,40.4688864777496,0.4786300923226383,False,True,NGC  3256A,irregular / dwarf,False,False
+NGC 3277,atlas,none,train,58.49533799274137,0.8912509381337456,False,False,NGC  3277,,False,True
+NGC 3288,atlas,weak,train,33.66055362905891,0.7585775750291838,False,False,NGC  3288,,False,True
+NGC 3319,atlas,strong,test,184.97850055844467,0.5495408738576245,False,False,NGC  3319,,True,True
+NGC 3344,atlas,weak,train,212.38373531524144,0.9120108393559098,False,False,NGC  3344,,True,True
+NGC 3359,atlas,strong,test,217.33078802249707,0.6025595860743578,False,False,NGC  3359,,True,True
+NGC 3367,atlas,strong,train,75.35659294528739,0.8709635899560807,False,False,NGC  3367,,False,True
+NGC 3377A,atlas,weak,test,67.16163415705022,0.954992586021436,False,True,NGC  3377A,irregular / dwarf,False,False
+NGC 3394,atlas,none,test,57.16382153889742,0.7413102413009175,False,False,NGC  3394,,False,True
+NGC 3412,atlas,strong,test,108.92341643103043,0.5623413251903491,False,False,NGC  3412,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 3419,atlas,weak,train,36.90806312437145,0.8511380382023764,False,False,NGC  3419,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 3440,atlas,strong,train,62.67888392562119,0.23988329190194904,False,False,NGC  3440,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 3445,atlas,weak,train,48.65430292076789,0.9120108393559098,False,True,NGC  3445,irregular / dwarf,False,False
+NGC 3458,atlas,weak,test,41.41152793808654,0.6309573444801932,False,False,NGC  3458,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 3470,atlas,none,train,43.363193122377815,0.8511380382023764,False,False,NGC  3470,,False,True
+NGC 3486,atlas,weak,train,212.38373531524144,0.7413102413009175,False,False,NGC  3486,,True,True
+NGC 3489,atlas,weak,train,106.44401677007265,0.5754399373371569,False,False,NGC  3489,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 3521,atlas,weak,train,328.9434588429556,0.4677351412871982,False,False,NGC  3521,,True,True
+NGC 3620,atlas,strong,train,82.62686110014499,0.4168693834703354,False,False,NGC  3620,,False,True
+NGC 3621,atlas,none,train,369.0806312437144,0.5754399373371569,False,False,NGC  3621,,True,True
+NGC 3627,atlas,weak,train,273.60325180677296,0.457088189614875,False,False,NGC  3627,,True,True
+NGC 3628,atlas,none,train,443.7325164504622,0.19952623149688797,False,False,NGC  3628,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 3633,atlas,none,train,36.0679330385224,0.3311311214825911,False,False,NGC  3633,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 3644,atlas,strong,train,46.464498567374434,0.436515832240166,False,False,NGC  3644,,False,True
+NGC 3646,atlas,none,train,116.71354349828421,0.5754399373371569,False,False,NGC  3646,,False,True
+NGC 3649,atlas,strong,train,36.90806312437145,0.4677351412871982,False,False,NGC  3649,,False,True
+NGC 3705,atlas,weak,test,146.93364581053385,0.4168693834703354,False,False,NGC  3705,,True,True
+NGC 3821,atlas,weak,test,43.363193122377815,0.9120108393559098,False,False,NGC  3821,,False,True
+NGC 3861,atlas,weak,train,68.72602958303321,0.5495408738576245,False,False,NGC  3861,,False,True
+NGC 3885,atlas,weak,test,71.9649875705847,0.3981071705534972,False,False,NGC  3885,,False,True
+NGC 3938,atlas,none,train,161.10953891107582,0.9120108393559098,False,False,NGC  3938,,True,True
+NGC 4030,atlas,none,train,125.06081504110067,0.72443596007499,False,False,NGC  4030,,False,True
+NGC 4038,atlas,strong,train,157.4422380749318,0.5888436553555889,False,True,NGC  4038,irregular / dwarf,True,False
+NGC 4039,atlas,none,train,92.70886297540771,0.5128613839913648,False,True,NGC  4039,irregular / dwarf,False,False
+NGC 4108,atlas,none,train,50.94730957385234,0.831763771102671,False,False,NGC  4108,,False,True
+NGC 4108A,atlas,strong,train,41.41152793808654,0.3890451449942806,False,False,NGC  4108A,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 4108B,atlas,weak,train,40.4688864777496,0.8511380382023764,False,False,NGC  4108B,,False,True
+NGC 4111,atlas,none,train,137.1264568844625,0.2137962089502232,False,False,NGC  4111,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4116,atlas,strong,train,114.05681889616838,0.5754399373371569,False,False,NGC  4116,,False,True
+NGC 4136,atlas,weak,train,119.43215116604921,0.933254300796991,False,False,NGC  4136,,False,True
+NGC 4138,atlas,none,test,77.1118734830659,0.660693448007596,False,False,NGC  4138,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4150,atlas,none,test,70.32686445959767,0.6918309709189365,False,False,NGC  4150,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4157,atlas,weak,train,202.82489261759457,0.19952623149688797,False,False,NGC  4157,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4165,atlas,weak,train,39.547702156692225,0.660693448007596,False,False,NGC  4165,interacting: bright companion inside the crop,False,False
+NGC 4186,atlas,none,train,32.89434588429556,0.7762471166286917,False,False,NGC  4186,,False,True
+NGC 4189,atlas,weak,train,71.9649875705847,0.72443596007499,False,False,NGC  4189,,False,True
+NGC 4192A,atlas,none,test,40.4688864777496,0.9120108393559098,False,False,,,False,True
+NGC 4193,atlas,weak,train,61.25213834008589,0.5128613839913648,False,False,NGC  4193,,False,True
+NGC 4206,atlas,none,train,184.97850055844467,0.19054607179632474,False,False,NGC  4206,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4216,atlas,weak,test,243.84915484922973,0.21877616239495523,False,False,NGC  4216,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4231,atlas,none,train,36.0679330385224,0.9120108393559098,False,False,NGC  4231,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4232,atlas,strong,train,41.41152793808654,0.5370317963702527,False,False,NGC  4232,,False,True
+NGC 4236,atlas,strong,train,656.3284871848656,0.3311311214825911,False,False,NGC  4236,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4242,atlas,weak,train,150.3561700881817,0.7585775750291838,False,False,NGC  4242,,True,True
+NGC 4262,atlas,strong,train,55.86261409988603,0.9120108393559098,False,False,NGC  4262,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4274,atlas,strong,train,202.82489261759457,0.37153522909717257,False,False,NGC  4274,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4286,atlas,none,train,47.5467957738334,0.6309573444801932,False,False,NGC  4286,,False,True
+NGC 4292,atlas,strong,test,49.78760722312682,0.6918309709189365,False,False,NGC  4292,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4298,atlas,none,train,97.07809707888848,0.5623413251903491,False,False,NGC  4298,,False,True
+NGC 4301,atlas,weak,train,46.464498567374434,0.831763771102671,False,False,NGC  4303A,,False,True
+NGC 4303,atlas,weak,train,193.69626871039668,0.8912509381337456,False,False,NGC  4303,,True,True
+NGC 4310,atlas,weak,test,67.16163415705022,0.5370317963702527,False,False,NGC  4310,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4312,atlas,none,train,137.1264568844625,0.24547089156850305,False,False,NGC  4312,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4314,atlas,strong,train,125.06081504110067,0.8912509381337456,False,False,NGC  4314,,False,True
+NGC 4321,atlas,weak,test,222.39307239027534,0.8511380382023764,False,False,NGC  4321,,True,True
+NGC 4323,atlas,strong,train,32.145579157128196,0.7079457843841379,False,False,NGC  4322,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4328,atlas,none,train,40.4688864777496,0.9120108393559098,False,False,NGC  4328,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4371,atlas,strong,train,119.43215116604921,0.5623413251903491,False,False,NGC  4371,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4388,atlas,none,train,168.70239755710475,0.2290867652767773,False,False,NGC  4388,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4395,atlas,none,test,395.4770215669222,0.831763771102671,False,True,NGC  4395,irregular / dwarf,True,False
+NGC 4396,atlas,none,train,99.33933644477735,0.29512092266663853,False,False,NGC  4396,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 4405,atlas,none,train,53.34838230116769,0.6456542290346555,False,False,NGC  4405,,False,True
+NGC 4407,atlas,strong,test,70.32686445959767,0.6456542290346555,False,False,NGC  4413,,False,True
+NGC 4414,atlas,none,train,108.92341643103043,0.5623413251903491,False,False,NGC  4414,,False,True
+NGC 4419,atlas,strong,train,99.33933644477735,0.33884415613920255,False,False,NGC  4419,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 4421,atlas,strong,test,80.74604411780747,0.7585775750291838,False,False,NGC  4421,,False,True
+NGC 4425,atlas,strong,test,88.53627679999157,0.33884415613920255,False,False,NGC  4425,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 4431,atlas,none,train,52.13402486248126,0.6309573444801932,False,False,NGC  4431,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4435,atlas,strong,train,82.62686110014499,0.72443596007499,False,False,NGC  4435,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4438,atlas,none,test,255.34141146071295,0.37153522909717257,False,False,NGC  4438,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4440,atlas,strong,train,55.86261409988603,0.831763771102671,False,False,NGC  4440,,False,True
+NGC 4450,atlas,none,train,157.4422380749318,0.7413102413009175,False,False,NGC  4450,,True,True
+NGC 4454,atlas,strong,train,59.85786944906639,0.8511380382023764,False,False,NGC  4454,,False,True
+NGC 4461,atlas,strong,train,106.44401677007265,0.40738027780411273,False,False,NGC  4461,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4476,atlas,none,train,50.94730957385234,0.6918309709189365,False,False,NGC  4476,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4477,atlas,strong,train,114.05681889616838,0.9120108393559098,False,False,NGC  4477,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4479,atlas,strong,train,46.464498567374434,0.831763771102671,False,False,NGC  4479,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4490,atlas,strong,train,189.287203344058,0.4897788193684462,False,False,NGC  4490,,True,True
+NGC 4491,atlas,strong,train,50.94730957385234,0.5011872336272722,False,False,NGC  4491,,False,True
+NGC 4497,atlas,weak,train,61.25213834008589,0.457088189614875,False,False,NGC  4497,interacting: bright companion inside the crop,False,False
+NGC 4503,atlas,strong,train,106.44401677007265,0.4677351412871982,False,False,NGC  4503,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4531,atlas,strong,test,92.70886297540771,0.660693448007596,False,False,NGC  4531,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4536,atlas,weak,train,227.5732725087551,0.42657951880159267,False,False,NGC  4536,,True,True
+NGC 4546,atlas,strong,test,99.33933644477735,0.436515832240166,False,False,NGC  4546,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4550,atlas,strong,train,99.33933644477735,0.28183829312644537,False,False,NGC  4550,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 4559,atlas,weak,test,321.4557915712818,0.40738027780411273,False,False,NGC  4559,,True,True
+NGC 4567,atlas,none,test,88.53627679999157,0.6760829753919817,False,False,NGC  4567,,False,True
+NGC 4569,atlas,weak,train,286.49777580643075,0.457088189614875,False,False,NGC  4569,,True,True
+NGC 4584,atlas,weak,train,42.376126338682624,0.6918309709189365,False,False,NGC  4584,,False,True
+NGC 4594,atlas,none,train,261.2890769868242,0.40738027780411273,False,False,NGC  4594,,True,True
+NGC 4612,atlas,weak,train,73.6412674705509,0.7943282347242815,False,False,NGC  4612,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4618,atlas,strong,train,125.06081504110067,0.8128305161640993,False,True,NGC  4618,irregular / dwarf,False,False
+NGC 4623,atlas,strong,train,67.16163415705022,0.32359365692962827,False,False,NGC  4623,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 4625,atlas,weak,train,65.63284871848658,0.8709635899560807,False,True,NGC  4625,irregular / dwarf,False,False
+NGC 4631,atlas,strong,train,464.6449856737444,0.17378008287493754,False,False,NGC  4631,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 4665,atlas,strong,train,114.05681889616838,0.831763771102671,False,False,NGC  4665,,False,True
+NGC 4691,atlas,strong,test,84.55148793793362,0.8128305161640993,False,False,NGC  4691,,False,True
+NGC 4736,atlas,none,train,336.60553629058893,0.8128305161640993,False,False,NGC  4736,,True,True
+NGC 4771,atlas,none,test,116.71354349828421,0.2137962089502232,False,False,NGC  4771,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 4772,atlas,none,train,101.65324684176076,0.5011872336272722,False,False,NGC  4772,,False,True
+NGC 4789,atlas,none,train,57.16382153889742,0.7943282347242815,False,False,NGC  4789,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4807,atlas,weak,train,30.0,0.8128305161640993,False,False,NGC  4807,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 4819,atlas,weak,train,36.90806312437145,0.7413102413009175,False,False,NGC  4819,,False,True
+NGC 4861,atlas,strong,test,119.43215116604921,0.37153522909717257,False,True,NGC  4861,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 5004C,atlas,strong,test,41.41152793808654,0.5754399373371569,False,False,NGC  5004A,,False,True
+NGC 5055,atlas,none,train,377.6776235382503,0.5754399373371569,False,False,NGC  5055,,True,True
+NGC 5169,atlas,strong,train,70.32686445959767,0.3981071705534972,False,False,NGC  5169,,False,True
+NGC 5231,atlas,strong,train,,,False,False,,,False,True
+NGC 5398,atlas,strong,train,84.55148793793362,0.6025595860743578,False,False,NGC  5398,,False,True
+NGC 5474,atlas,none,train,143.5890276967915,0.8912509381337456,False,False,NGC  5474,,True,True
+NGC 5477,atlas,none,test,49.78760722312682,0.7943282347242815,False,True,NGC  5477,irregular / dwarf,False,False
+NGC 5560,atlas,strong,train,111.46056872915179,0.18620871366628675,False,False,NGC  5560,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 5566,atlas,strong,train,198.20803440227883,0.3311311214825911,False,False,NGC  5566,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 5569,atlas,weak,train,50.94730957385234,0.8511380382023764,False,False,NGC  5569,interacting: bright companion inside the crop,False,False
+NGC 5574,atlas,strong,train,48.65430292076789,0.5888436553555889,False,False,NGC  5574,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 5577,atlas,none,train,101.65324684176076,0.29512092266663853,False,False,NGC  5577,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 5619,atlas,weak,train,65.63284871848658,0.5370317963702527,False,False,NGC  5619,,False,True
+NGC 5636,atlas,weak,train,58.49533799274137,0.72443596007499,False,False,NGC  5636,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 5646,atlas,strong,train,46.464498567374434,0.28840315031266056,False,False,NGC  5646,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 5656,atlas,none,train,57.16382153889742,0.7762471166286917,False,False,NGC  5656,,False,True
+NGC 5701,atlas,strong,train,127.97385564047775,0.954992586021436,False,False,NGC  5701,interacting: bright companion inside the crop,False,False
+NGC 5705,atlas,strong,train,86.52094509379818,0.5888436553555889,False,False,NGC  5705,,False,True
+NGC 5713,atlas,weak,test,82.62686110014499,0.8912509381337456,False,False,NGC  5713,,False,True
+NGC 5719,atlas,weak,train,97.07809707888848,0.36307805477010135,False,False,NGC  5719,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 5727,atlas,weak,train,67.16163415705022,0.5248074602497725,False,False,NGC  5727,,False,True
+NGC 5770,atlas,strong,train,50.94730957385234,0.7413102413009175,False,False,NGC  5770,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 5806,atlas,weak,train,92.70886297540771,0.5128613839913648,False,False,NGC  5806,,False,True
+NGC 5832,atlas,strong,train,111.46056872915179,0.5888436553555889,False,False,NGC  5832,,False,True
+NGC 5894,atlas,strong,train,90.59855161206048,0.14125375446227545,False,False,NGC  5894,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 5962,atlas,none,train,88.53627679999157,0.7079457843841379,False,False,NGC  5962,,False,True
+NGC 6100,atlas,weak,train,55.86261409988603,0.6165950018614822,False,False,NGC  6100,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 6154,atlas,strong,train,64.13886268506698,0.933254300796991,False,False,NGC  6154,,False,True
+NGC 6239,atlas,strong,train,77.1118734830659,0.44668359215096315,False,False,NGC  6239,,False,True
+NGC 6255,atlas,strong,train,108.92341643103043,0.42657951880159267,False,False,NGC  6255,,False,True
+NGC 6306,atlas,strong,train,30.0,0.29512092266663853,False,False,NGC  6306,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 6307,atlas,strong,train,39.547702156692225,0.7585775750291838,False,False,NGC  6307,,False,True
+NGC 6330,atlas,strong,train,43.363193122377815,0.3801893963205612,False,False,NGC  6330,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 6340,atlas,none,test,97.07809707888848,0.9120108393559098,False,False,NGC  6340,,False,True
+NGC 6359,atlas,none,train,36.90806312437145,0.7079457843841379,False,False,NGC  6359,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 6361,atlas,none,train,65.63284871848658,0.28840315031266056,False,False,NGC  6361,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 6373,atlas,weak,test,39.547702156692225,0.7762471166286917,False,False,NGC  6373,,False,True
+NGC 6394,atlas,strong,test,40.4688864777496,0.2691534803926916,False,False,NGC  6393,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 6769,atlas,none,test,70.32686445959767,0.6456542290346555,False,False,NGC  6769,,False,True
+NGC 6770,atlas,strong,train,68.72602958303321,0.72443596007499,False,False,NGC  6770,,False,True
+NGC 6782,atlas,strong,test,65.63284871848658,0.660693448007596,False,False,NGC  6782,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 6845A,atlas,strong,train,67.16163415705022,0.457088189614875,False,False,NGC  6845A,,False,True
+NGC 6902,atlas,none,train,168.70239755710475,0.6918309709189365,False,False,NGC  6902,,True,True
+NGC 6902B,atlas,none,train,45.40683745308624,0.8511380382023764,False,False,NGC  6902B,,False,True
+NGC 6941,atlas,weak,train,59.85786944906639,0.7079457843841379,False,False,NGC  6941,,False,True
+NGC 6951,atlas,weak,train,116.71354349828421,0.831763771102671,False,False,NGC  6951,,False,True
+NGC 6962,atlas,weak,train,86.52094509379818,0.7943282347242815,False,False,NGC  6962,,False,True
+NGC 7080,atlas,strong,train,54.5910257582995,0.954992586021436,False,False,NGC  7080,,False,True
+NGC 7152,atlas,strong,train,36.90806312437145,0.4786300923226383,False,False,NGC  7152,,False,True
+NGC 7167,atlas,strong,train,50.94730957385234,0.7413102413009175,False,False,NGC  7167,,False,True
+NGC 7221,atlas,strong,train,61.25213834008589,0.7762471166286917,False,False,NGC  7221,,False,True
+NGC 7248,atlas,none,test,52.13402486248126,0.5011872336272722,False,False,NGC  7248,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 7252,atlas,none,test,58.49533799274137,0.831763771102671,False,False,NGC  7252,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 7279,atlas,strong,train,35.24692664818589,0.660693448007596,False,False,NGC  7279,,False,True
+NGC 7289,atlas,none,train,41.41152793808654,0.7762471166286917,False,False,NGC  7289,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 7320,atlas,none,train,67.16163415705022,0.5128613839913648,False,False,NGC  7320,,False,True
+NGC 7331,atlas,none,train,314.1385644152699,0.35481338923357547,False,False,NGC  7331,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+NGC 7335,atlas,none,train,39.547702156692225,0.44668359215096315,False,False,NGC  7335,interacting: bright companion inside the crop,False,False
+NGC 7337,atlas,strong,train,34.44460864490649,0.7585775750291838,False,False,NGC  7337,,False,True
+NGC 7343,atlas,strong,train,32.89434588429556,0.7943282347242815,False,False,NGC  7343,,False,True
+NGC 7398,atlas,none,train,36.90806312437145,0.6760829753919817,False,False,NGC  7398,S0/S0a: smooth in NUV (T < 1),False,False
+NGC 7418,atlas,weak,train,106.44401677007265,0.7413102413009175,False,False,NGC  7418,,False,True
+NGC 7418A,atlas,none,train,111.46056872915179,0.4897788193684462,False,False,NGC  7418A,,False,True
+NGC 7421,atlas,strong,train,61.25213834008589,0.8912509381337456,False,False,NGC  7421,,False,True
+NGC 7469,atlas,weak,train,44.37325164504622,0.72443596007499,False,False,NGC  7469,,False,True
+NGC 7479,atlas,strong,train,122.21408334123385,0.7585775750291838,False,False,NGC  7479,,False,True
+NGC 7496,atlas,strong,train,99.33933644477735,0.9120108393559098,False,False,NGC  7496,,False,True
+NGC 7496A,atlas,strong,test,44.37325164504622,0.831763771102671,False,True,NGC  7496A,irregular / dwarf,False,False
+NGC 7536,atlas,strong,train,57.16382153889742,0.36307805477010135,False,False,NGC  7536,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+NGC 7552,atlas,strong,test,101.65324684176076,0.7943282347242815,False,False,NGC  7552,,False,True
+NGC 7563,atlas,strong,test,58.49533799274137,0.4897788193684462,False,False,NGC  7563,interacting: bright companion inside the crop,False,False
+NGC 7570,atlas,strong,train,46.464498567374434,0.5888436553555889,False,False,NGC  7570,,False,True
+NGC 7582,atlas,strong,train,150.3561700881817,0.4168693834703354,False,False,NGC  7582,,True,True
+NGC 7589,atlas,weak,train,32.145579157128196,0.6165950018614822,False,False,NGC  7589,,False,True
+NGC 7645,atlas,strong,train,43.363193122377815,0.8511380382023764,False,False,NGC  7645,,False,True
+NGC 7673,atlas,none,train,38.64748655079403,0.9120108393559098,False,False,NGC  7673,,False,True
+NGC 7674,atlas,none,train,33.66055362905891,0.9120108393559098,False,False,NGC  7674,,False,True
+NGC 7677,atlas,weak,train,48.65430292076789,0.6165950018614822,False,False,NGC  7677,,False,True
+NGC 7741,atlas,strong,train,130.95474967204976,0.6760829753919817,False,False,NGC  7741,,False,True
+NGC 7769,atlas,none,train,49.78760722312682,0.954992586021436,False,False,NGC  7769,,False,True
+NGC 7771,atlas,strong,train,75.35659294528739,0.40738027780411273,False,False,NGC  7771,,False,True
+NGC 7793,atlas,none,test,279.9762902390973,0.6760829753919817,False,False,NGC  7793,,True,True
+NGC 7798,atlas,strong,train,41.41152793808654,0.9120108393559098,False,False,NGC  7798,,False,True
+NGC 7808,atlas,none,train,37.76776235382503,1.0,False,False,NGC  7808,S0/S0a: smooth in NUV (T < 1),False,False
+PGC 00282,atlas,strong,train,34.44460864490649,0.7943282347242815,False,False,,,False,True
+PGC 02269,atlas,weak,train,43.363193122377815,0.831763771102671,False,False,,,False,True
+PGC 03004,atlas,strong,train,40.4688864777496,0.5248074602497725,False,False,,,False,True
+PGC 03613,atlas,weak,train,37.76776235382503,0.954992586021436,False,False,,,False,True
+PGC 04663,atlas,strong,train,,,False,True,,irregular / dwarf,False,False
+PGC 07064,atlas,strong,train,64.13886268506698,0.5623413251903491,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+PGC 07210,atlas,strong,train,39.547702156692225,0.7943282347242815,False,False,,,False,True
+PGC 09333,atlas,strong,train,,,False,False,,,False,True
+PGC 10213,atlas,strong,test,39.547702156692225,1.0,False,True,,irregular / dwarf,False,False
+PGC 11767,atlas,strong,train,37.76776235382503,0.28840315031266056,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+PGC 12706,atlas,strong,test,42.376126338682624,0.9120108393559098,False,True,,irregular / dwarf,False,False
+PGC 13058,atlas,none,train,31.41385644152699,0.6165950018614822,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+PGC 13230,atlas,weak,test,37.76776235382503,0.8128305161640993,False,False,,interacting: bright companion inside the crop,False,False
+PGC 13343,atlas,none,test,32.89434588429556,1.0,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+PGC 13535,atlas,weak,train,55.86261409988603,0.7943282347242815,False,False,,,False,True
+PGC 13600,atlas,weak,test,53.34838230116769,0.7762471166286917,False,False,,,False,True
+PGC 14100,atlas,weak,train,41.41152793808654,0.6309573444801932,False,False,,,False,True
+PGC 42042,atlas,strong,train,42.376126338682624,0.436515832240166,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+PGC 65420,atlas,strong,train,,,False,False,,,False,True
+PGC 66559,atlas,strong,test,39.547702156692225,0.8912509381337456,False,False,,,False,True
+UGC 00344,atlas,weak,train,31.41385644152699,0.6760829753919817,False,False,,,False,True
+UGC 00372,atlas,none,test,44.37325164504622,0.9772372209558107,False,True,,irregular / dwarf,False,False
+UGC 00394,atlas,weak,train,59.85786944906639,0.3981071705534972,False,False,,interacting: bright companion inside the crop,False,False
+UGC 00484,atlas,strong,train,71.9649875705847,0.33884415613920255,False,False,A   0044+32,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 00652,atlas,strong,test,38.64748655079403,0.5128613839913648,False,False,,,False,True
+UGC 00726,atlas,strong,train,47.5467957738334,0.5754399373371569,False,False,,,False,True
+UGC 00732,atlas,none,train,,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+UGC 00910,atlas,none,train,30.0,0.9120108393559098,False,False,,,False,True
+UGC 01271,atlas,strong,train,49.78760722312682,0.660693448007596,False,False,,S0/S0a: smooth in NUV (T < 1),False,False
+UGC 01364,atlas,strong,train,41.41152793808654,0.5888436553555889,False,False,,,False,True
+UGC 01593,atlas,weak,train,,,False,False,,,False,True
+UGC 01603,atlas,none,train,36.90806312437145,0.831763771102671,False,False,,,False,True
+UGC 02010,atlas,strong,train,39.547702156692225,0.5754399373371569,False,False,,,False,True
+UGC 02174,atlas,weak,train,64.13886268506698,0.9772372209558107,False,False,,,False,True
+UGC 03344,atlas,weak,train,73.6412674705509,0.6309573444801932,False,False,,,False,True
+UGC 03403,atlas,strong,train,68.72602958303321,0.3019951720402016,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 03422,atlas,weak,train,61.25213834008589,0.7943282347242815,False,False,A   0609+71A,,False,True
+UGC 04056,atlas,weak,train,32.89434588429556,0.6309573444801932,False,False,,,False,True
+UGC 04176,atlas,strong,train,53.34838230116769,0.29512092266663853,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 04390,atlas,strong,train,57.16382153889742,0.8511380382023764,False,False,,,False,True
+UGC 04393,atlas,strong,test,67.16163415705022,0.7079457843841379,False,False,,,False,True
+UGC 04499,atlas,weak,train,78.90803975686146,0.7413102413009175,False,False,A   0834+51A,,False,True
+UGC 04514,atlas,strong,train,64.13886268506698,0.436515832240166,False,False,A   0835+53,,False,True
+UGC 04515,atlas,strong,train,44.37325164504622,0.4168693834703354,False,False,,,False,True
+UGC 04525,atlas,strong,train,32.145579157128196,0.6760829753919817,False,False,,,False,True
+UGC 04562,atlas,strong,test,35.24692664818589,0.6918309709189365,False,False,,,False,True
+UGC 04684,atlas,none,train,42.376126338682624,0.8128305161640993,False,False,,,False,True
+UGC 04800,atlas,strong,test,,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+UGC 04807,atlas,none,test,31.41385644152699,0.954992586021436,False,False,,,False,True
+UGC 04844,atlas,weak,train,42.376126338682624,0.7943282347242815,False,False,,interacting: bright companion inside the crop,False,False
+UGC 04872,atlas,strong,train,,,False,False,,interacting: bright companion inside the crop,False,False
+UGC 05077,atlas,strong,train,50.94730957385234,0.3801893963205612,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 05107,atlas,strong,train,53.34838230116769,0.3019951720402016,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 05201,atlas,weak,train,,,False,False,,,False,True
+UGC 05493,atlas,weak,train,47.5467957738334,0.7943282347242815,False,False,,,False,True
+UGC 05528,atlas,weak,train,32.145579157128196,0.7585775750291838,False,False,,,False,True
+UGC 05869,atlas,weak,train,42.376126338682624,0.5888436553555889,False,False,,,False,True
+UGC 05886,atlas,strong,train,30.0,0.660693448007596,False,False,,,False,True
+UGC 05943,atlas,weak,train,,,False,False,,,False,True
+UGC 06329,atlas,weak,train,32.89434588429556,0.954992586021436,False,False,,,False,True
+UGC 06359,atlas,weak,train,32.89434588429556,0.660693448007596,False,False,,interacting: bright companion inside the crop,False,False
+UGC 06736,atlas,strong,train,43.363193122377815,0.2344228815319922,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 06879,atlas,weak,train,50.94730957385234,0.3467368504525316,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 06934,atlas,none,train,54.5910257582995,0.14791083881682077,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 06970,atlas,strong,train,,,False,True,,irregular / dwarf,False,False
+UGC 07011,atlas,none,test,32.89434588429556,0.19054607179632474,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 07148,atlas,strong,train,35.24692664818589,0.19952623149688797,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 07184,atlas,strong,train,46.464498567374434,0.44668359215096315,False,False,,,False,True
+UGC 07411,atlas,none,train,42.376126338682624,0.3890451449942806,False,False,NGC  4301,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 08313,atlas,strong,train,52.13402486248126,0.2570395782768864,False,False,A   1311+42,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 08365,atlas,strong,test,,,False,False,,,False,True
+UGC 09215,atlas,strong,train,65.63284871848658,0.5754399373371569,False,False,,,False,True
+UGC 09310,atlas,strong,train,,,False,False,,,False,True
+UGC 09661,atlas,strong,train,41.41152793808654,0.37153522909717257,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+UGC 09912,atlas,strong,train,,,False,False,,,False,True
+UGC 09953,atlas,strong,train,36.0679330385224,0.6309573444801932,False,False,,,False,True
+UGC 10109,atlas,weak,train,43.363193122377815,0.457088189614875,False,False,,,False,True
+UGC 10153,atlas,strong,train,36.0679330385224,0.7585775750291838,False,False,,,False,True
+UGC 10197,atlas,none,train,34.44460864490649,0.4897788193684462,False,False,,,False,True
+UGC 10404,atlas,strong,train,41.41152793808654,0.7762471166286917,False,False,,interacting: bright companion inside the crop,False,False
+UGC 10420,atlas,strong,train,50.94730957385234,0.72443596007499,False,False,,,False,True
+UGC 10445,atlas,strong,train,82.62686110014499,0.6165950018614822,False,False,,,False,True
+UGC 10687,atlas,strong,train,30.0,0.6760829753919817,False,False,,,False,True
+UGC 10796,atlas,strong,test,,,False,False,,,False,True
+UGC 10811,atlas,strong,train,,,False,False,,,False,True
+UGC 10842,atlas,strong,train,,,False,False,,,False,True
+UGC 10888,atlas,strong,train,32.89434588429556,0.6165950018614822,False,False,,,False,True
+UGC 10895,atlas,strong,train,,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+UGC 11790,atlas,none,test,44.37325164504622,0.7585775750291838,False,False,,,False,True
+UGC 11816,atlas,strong,train,44.37325164504622,0.933254300796991,False,False,,,False,True
+UGC 12250,atlas,strong,train,47.5467957738334,0.6025595860743578,False,False,,,False,True
+UGC 12346,atlas,strong,train,41.41152793808654,0.933254300796991,False,False,,,False,True
+UGC 12578,atlas,strong,train,47.5467957738334,0.7079457843841379,False,True,NGC  7667,irregular / dwarf,False,False
+UGC 12635,atlas,none,train,37.76776235382503,0.954992586021436,False,False,,,False,True
+UGC 12685,atlas,strong,train,35.24692664818589,0.954992586021436,False,False,,interacting: bright companion inside the crop,False,False
+UGC4278,atlas,strong,train,140.32054238615942,0.1,False,False,IC   2233,"edge-on (b/a < 0.39, i > 70 deg)",True,False
+UGCA 080,atlas,strong,train,47.5467957738334,0.6165950018614822,False,True,,irregular / dwarf,False,False
+UGCA 196,atlas,none,train,97.07809707888848,0.4168693834703354,False,False,,,False,True
+UGCA 247,atlas,strong,test,75.35659294528739,0.8709635899560807,False,False,A   1146-28,,False,True
+VCC 0132,atlas,strong,train,36.0679330385224,0.7585775750291838,False,False,,interacting: bright companion inside the crop,False,False
+VV 548,atlas,strong,train,36.90806312437145,0.8511380382023764,False,False,A   0033-10,,False,True
+gz_8000_100792_2878,gz,strong,test,21.111163853257572,,False,False,,,False,True
+gz_8000_100831_3336,gz,strong,train,13.48340636360302,,False,False,,,False,True
+gz_8000_100871_2639,gz,none,train,8.514286220632595,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_100893_3353,gz,none,train,10.036908995495455,,False,False,,,False,True
+gz_8000_100924_445,gz,none,train,8.669071794038517,,False,False,,,False,True
+gz_8000_100936_4953,gz,weak,train,9.046518543216242,,False,False,,,False,True
+gz_8000_101136_2457,gz,weak,train,9.873686844672005,,False,False,,no GALEX NUV image,False,False
+gz_8000_101212_889,gz,strong,train,10.213096442697598,,False,False,,,False,True
+gz_8000_101855_7,gz,none,train,19.681819458780097,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_101860_3354,gz,none,train,24.968737051508615,,False,False,,poor NUV image (crop > 40% without data),False,False
+gz_8000_101983_2914,gz,weak,train,8.188701745179747,,False,False,,,False,True
+gz_8000_101997_862,gz,none,train,10.761957634577914,,False,False,,,False,True
+gz_8000_102138_3313,gz,none,test,8.108209171045699,,False,False,,,False,True
+gz_8000_102173_1109,gz,weak,train,8.62230179100439,,False,False,,poor NUV image (no detection),False,False
+gz_8000_102213_4964,gz,weak,test,9.951898416177036,,False,False,,,False,True
+gz_8000_102873_2098,gz,strong,train,7.722049274604981,,False,False,,,False,True
+gz_8000_102904_4876,gz,weak,train,18.433686139557977,,False,False,,,False,True
+gz_8000_103023_2195,gz,weak,train,24.736918564390574,,False,False,,,False,True
+gz_8000_103211_1239,gz,weak,train,10.159165733490113,,False,False,,,False,True
+gz_8000_103959_3543,gz,none,train,9.503857210251493,,False,False,,,False,True
+gz_8000_103967_2892,gz,weak,test,7.918971519051184,,False,False,,,False,True
+gz_8000_103973_4847,gz,none,test,8.294771482396289,,False,False,,,False,True
+gz_8000_105052_1567,gz,strong,test,11.567365479813564,,False,False,,,False,True
+gz_8000_105164_3986,gz,none,train,41.3455484352929,,False,False,,,False,True
+gz_8000_105184_2496,gz,weak,train,7.814319067296934,,False,False,,no GALEX NUV image,False,False
+gz_8000_105193_282,gz,strong,train,8.84676704556242,,False,False,,,False,True
+gz_8000_105330_1561,gz,strong,train,14.078879947307836,,False,False,,,False,True
+gz_8000_105373_1421,gz,weak,test,8.224338923022232,,False,False,,,False,True
+gz_8000_106312_128,gz,none,train,7.87568384442678,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_106409_804,gz,none,train,9.349428217259488,,False,False,,,False,True
+gz_8000_107095_3546,gz,weak,test,8.183742527234834,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_107107_638,gz,strong,train,8.315815297740093,,False,False,,,False,True
+gz_8000_107119_6193,gz,strong,test,22.592187021983527,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_107120_129,gz,none,train,8.062152218668707,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_107254_33,gz,weak,train,10.215045535022751,,False,False,,,False,True
+gz_8000_108181_1649,gz,weak,train,8.082728540664592,,False,False,,,False,True
+gz_8000_108209_2836,gz,none,train,8.993145854195562,,False,False,,,False,True
+gz_8000_108241_3689,gz,strong,train,8.676275110439486,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_108548_3784,gz,none,train,9.268870354279622,,False,False,,,False,True
+gz_8000_109240_2210,gz,none,train,7.67448279380297,,False,False,,,False,True
+gz_8000_109280_4036,gz,weak,train,8.869051672882646,,False,False,,,False,True
+gz_8000_109451_55,gz,strong,train,7.733380629014945,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_109455_1270,gz,none,train,7.583076614149719,,False,False,,,False,True
+gz_8000_109477_1016,gz,none,test,11.800816891981734,,False,False,,,False,True
+gz_8000_109590_764,gz,strong,train,7.588040728568127,,False,False,,no GALEX NUV image,False,False
+gz_8000_109600_68,gz,none,train,7.903646601798413,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_110456_1180,gz,weak,train,7.856023180635077,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_110466_1845,gz,none,train,9.570325104665931,,False,False,,,False,True
+gz_8000_110501_2766,gz,none,test,7.848696363219844,,False,False,,no GALEX NUV image,False,False
+gz_8000_110610_1304,gz,strong,train,9.617485607902543,,False,False,,,False,True
+gz_8000_110699_4638,gz,none,train,8.041030166667941,,False,False,,,False,True
+gz_8000_111422_1447,gz,weak,train,7.630573056350797,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_111422_5657,gz,none,train,7.575263444231661,,False,False,,,False,True
+gz_8000_111593_2264,gz,none,test,7.597279952042185,,False,False,,,False,True
+gz_8000_111622_93,gz,none,test,8.053119073894642,,False,False,,,False,True
+gz_8000_111633_474,gz,weak,train,7.814766821982459,,False,False,,,False,True
+gz_8000_112458_644,gz,none,train,8.590968346077014,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_112642_638,gz,none,train,8.013652603774275,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_112705_2733,gz,none,train,9.076424271907118,,False,False,,,False,True
+gz_8000_112780_3141,gz,strong,train,8.06263487007871,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_112837_4675,gz,none,train,8.173873492163054,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_112861_608,gz,weak,test,7.881600515941297,,False,False,,,False,True
+gz_8000_112882_4390,gz,none,train,12.010835047569197,,False,False,,poor NUV image (no detection),False,False
+gz_8000_113908_5544,gz,none,train,8.21322887259359,,False,False,,no GALEX NUV image,False,False
+gz_8000_114783_3731,gz,none,test,14.117384299090684,,False,False,,,False,True
+gz_8000_114866_2070,gz,strong,test,22.1282813153822,,False,False,,,False,True
+gz_8000_115069_5482,gz,weak,train,8.59298047477118,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_115752_2638,gz,none,test,7.563922376969201,,False,False,,poor NUV image (no detection),False,False
+gz_8000_115848_1404,gz,none,train,8.581046560663886,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_115878_3817,gz,none,train,12.240545771501246,,False,False,,,False,True
+gz_8000_116816_1416,gz,weak,test,9.449931001435717,,False,False,,,False,True
+gz_8000_116867_6659,gz,none,train,7.541961276918276,,False,False,,,False,True
+gz_8000_116969_2619,gz,strong,test,9.096691046143885,,False,False,,,False,True
+gz_8000_117022_4842,gz,weak,test,8.708088867917445,,False,False,,,False,True
+gz_8000_117112_4358,gz,weak,train,7.698151578234053,,False,False,,no GALEX NUV image,False,False
+gz_8000_117120_5754,gz,none,train,9.809653433092173,,False,False,,,False,True
+gz_8000_117236_4790,gz,weak,train,8.736429328225135,,False,False,,,False,True
+gz_8000_118089_2798,gz,none,train,13.545813904286918,,False,False,,no GALEX NUV image,False,False
+gz_8000_119265_3390,gz,none,train,7.700531488244806,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_119354_3213,gz,none,train,9.136625569240822,,False,False,,,False,True
+gz_8000_120143_1930,gz,weak,train,18.103074348208757,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_120214_3287,gz,weak,test,8.924485620990588,,False,False,,,False,True
+gz_8000_120316_4338,gz,none,test,8.271687645758432,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_120433_16,gz,weak,train,10.612239492930556,,False,False,,no GALEX NUV image,False,False
+gz_8000_121477_2279,gz,none,train,7.960373342389673,,False,False,,no GALEX NUV image,False,False
+gz_8000_121607_5773,gz,none,train,11.839971548403895,,False,False,,,False,True
+gz_8000_121653_6032,gz,weak,test,8.482361717009987,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_122584_3750,gz,weak,test,7.803904392708678,,False,False,,,False,True
+gz_8000_122640_5790,gz,none,test,8.001468154138673,,False,False,,,False,True
+gz_8000_122679_3283,gz,none,train,10.413916800865122,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_122741_1416,gz,none,train,8.398634244866045,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_123682_37,gz,none,train,7.658966888647853,,False,False,,no GALEX NUV image,False,False
+gz_8000_123712_1842,gz,none,test,7.572093564471915,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_124873_4868,gz,weak,train,7.516657022872469,,False,False,,,False,True
+gz_8000_124883_2459,gz,none,train,7.686540546027992,,False,False,,,False,True
+gz_8000_124889_2009,gz,strong,train,8.273156986976598,,False,False,,,False,True
+gz_8000_124906_3503,gz,none,train,7.775127314369947,,False,False,,,False,True
+gz_8000_126013_5482,gz,weak,train,15.16709971365685,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_126140_3787,gz,none,train,8.027788312797565,,False,False,,,False,True
+gz_8000_126893_2667,gz,none,train,8.080607471859404,,False,False,,,False,True
+gz_8000_127019_109,gz,strong,train,15.400051329241418,,False,False,,no GALEX NUV image,False,False
+gz_8000_127059_1059,gz,strong,train,11.625640891253328,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_127092_2750,gz,weak,train,11.378417063898372,,False,False,,,False,True
+gz_8000_127097_172,gz,weak,train,10.904039875034062,,False,False,,,False,True
+gz_8000_127293_1400,gz,strong,train,7.893710642921352,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_128233_4091,gz,weak,train,10.057742426036052,,False,False,,,False,True
+gz_8000_128243_6559,gz,weak,train,7.813387309026956,,False,False,,,False,True
+gz_8000_128300_2651,gz,none,train,9.980196080826808,,False,False,,,False,True
+gz_8000_128338_2790,gz,none,train,7.79138634431781,,False,False,,,False,True
+gz_8000_128443_5892,gz,none,train,10.209917288354756,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_129348_1145,gz,strong,train,26.126184568740257,,False,False,,,False,True
+gz_8000_129458_748,gz,weak,train,7.503391365775433,,False,False,,poor NUV image (no detection),False,False
+gz_8000_129479_2487,gz,weak,train,15.525975873005478,,False,False,,,False,True
+gz_8000_129595_603,gz,none,train,9.344814953772326,,False,False,,,False,True
+gz_8000_130496_4006,gz,weak,test,10.633533215548788,,False,False,,,False,True
+gz_8000_130566_922,gz,weak,test,9.765906334466859,,False,False,,,False,True
+gz_8000_130609_3165,gz,none,train,7.924632287710857,,False,False,,,False,True
+gz_8000_130612_1013,gz,weak,train,8.355415943002647,,False,False,,,False,True
+gz_8000_131900_1759,gz,weak,test,19.020165470210884,,False,False,,,False,True
+gz_8000_132885_1540,gz,strong,train,16.25348052065527,,False,False,,,False,True
+gz_8000_133944_5911,gz,weak,train,8.881703363097621,,False,False,,,False,True
+gz_8000_133982_3758,gz,strong,train,9.195368397525831,,False,False,,,False,True
+gz_8000_134181_12,gz,none,test,10.760321189548645,,False,False,,,False,True
+gz_8000_134204_2820,gz,weak,train,9.165719816279521,,False,False,,,False,True
+gz_8000_135079_958,gz,weak,train,11.001409500981612,,False,False,,,False,True
+gz_8000_135186_2564,gz,weak,train,18.691313447594275,,False,False,,,False,True
+gz_8000_135229_1048,gz,none,test,21.33526715168226,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_135246_3972,gz,none,test,8.029286103660011,,False,False,,,False,True
+gz_8000_136263_1475,gz,none,test,9.740844582402366,,False,False,,,False,True
+gz_8000_136433_1177,gz,weak,test,7.960002340167769,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_136514_1858,gz,none,test,8.424630701389836,,False,False,,no GALEX NUV image,False,False
+gz_8000_137489_5621,gz,strong,train,10.163880076284936,,False,False,,,False,True
+gz_8000_137545_5722,gz,none,train,10.584590144714134,,False,False,,,False,True
+gz_8000_137633_1006,gz,weak,train,10.826115962808444,,False,False,,,False,True
+gz_8000_137635_2563,gz,none,train,7.867175663774528,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_138615_4098,gz,none,test,7.841307753939518,,False,False,,,False,True
+gz_8000_138717_2830,gz,strong,train,24.146917937585318,,False,False,,,False,True
+gz_8000_138752_1512,gz,strong,train,8.444267689953733,,False,False,,,False,True
+gz_8000_139776_4690,gz,none,train,8.448894323636129,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_139797_2883,gz,weak,train,8.073730363341653,,False,False,,,False,True
+gz_8000_139894_3814,gz,none,train,7.703250883700696,,False,False,,,False,True
+gz_8000_140063_3727,gz,strong,test,9.131242883231366,,False,False,,no GALEX NUV image,False,False
+gz_8000_141091_6257,gz,none,train,8.265830163536469,,False,False,,,False,True
+gz_8000_141099_788,gz,none,train,10.585787490825522,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_141114_2126,gz,strong,train,7.748460520190258,,False,False,,,False,True
+gz_8000_141182_6138,gz,weak,train,15.83395286006683,,False,False,,no GALEX NUV image,False,False
+gz_8000_142187_3244,gz,strong,train,10.819165047974126,,False,False,,,False,True
+gz_8000_142302_6860,gz,weak,train,7.540020631408262,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_142339_3818,gz,none,train,12.836693994470096,,False,False,,no GALEX NUV image,False,False
+gz_8000_142355_5135,gz,strong,test,7.905234120889398,,False,False,,,False,True
+gz_8000_142401_6228,gz,weak,test,19.020165470210884,,False,False,,no GALEX NUV image,False,False
+gz_8000_143383_3529,gz,none,train,13.521656678674962,,False,False,,,False,True
+gz_8000_143574_474,gz,none,test,8.943691551914238,,False,False,,no GALEX NUV image,False,False
+gz_8000_143593_303,gz,none,train,8.419855211986878,,False,False,,no GALEX NUV image,False,False
+gz_8000_144607_5250,gz,none,train,8.360590931132876,,False,False,,,False,True
+gz_8000_145707_3017,gz,none,train,10.38995109059857,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_145717_5699,gz,none,train,7.581530149753194,,False,False,,,False,True
+gz_8000_145718_2032,gz,weak,train,10.815481299232987,,False,False,,,False,True
+gz_8000_146941_12852,gz,weak,train,9.247518028515817,,False,False,,,False,True
+gz_8000_147138_1247,gz,strong,train,20.543965667744693,,False,False,,,False,True
+gz_8000_147168_1383,gz,none,train,8.556464495677444,,False,False,,no GALEX NUV image,False,False
+gz_8000_148133_5272,gz,weak,train,10.137903619114967,,False,False,,,False,True
+gz_8000_148161_687,gz,none,train,8.793072507274392,,False,False,,,False,True
+gz_8000_148244_5407,gz,strong,train,7.518606762418109,,False,False,,,False,True
+gz_8000_148271_3907,gz,none,test,8.258840135138678,,False,False,,,False,True
+gz_8000_148351_2348,gz,strong,train,7.64449224993434,,False,False,,,False,True
+gz_8000_148365_2903,gz,none,train,7.519448386234853,,False,False,,,False,True
+gz_8000_149325_4494,gz,weak,test,11.48299272246481,,False,False,,,False,True
+gz_8000_149481_1991,gz,none,train,7.971957814347278,,False,False,,,False,True
+gz_8000_149507_4785,gz,strong,train,7.96370770166393,,False,False,,no GALEX NUV image,False,False
+gz_8000_149598_6266,gz,weak,test,9.857836683655403,,False,False,,no GALEX NUV image,False,False
+gz_8000_150552_1970,gz,weak,test,7.8570890190233476,,False,False,,,False,True
+gz_8000_150609_3791,gz,weak,train,14.136576311716242,,False,False,,,False,True
+gz_8000_150617_5868,gz,none,test,7.621461022078815,,False,False,,,False,True
+gz_8000_150785_5140,gz,none,train,10.107154519230415,,False,False,,no GALEX NUV image,False,False
+gz_8000_151931_2437,gz,strong,train,7.759952204260333,,False,False,,no GALEX NUV image,False,False
+gz_8000_153059_3372,gz,weak,train,7.807624786304073,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_153184_1919,gz,weak,train,7.515612380461704,,False,False,,,False,True
+gz_8000_154148_1473,gz,none,train,7.576599955123965,,False,False,,,False,True
+gz_8000_154199_483,gz,weak,train,8.859128494452515,,False,False,,,False,True
+gz_8000_154217_4237,gz,weak,train,8.52286343716161,,False,False,,,False,True
+gz_8000_154257_4596,gz,none,test,13.802835740205879,,False,False,,,False,True
+gz_8000_154282_4271,gz,none,train,10.643185107413002,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_154331_4457,gz,strong,train,9.01794978178096,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_155413_3736,gz,none,train,8.748501435606434,,False,False,,no GALEX NUV image,False,False
+gz_8000_155611_5737,gz,strong,train,10.201449238246214,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_155633_4853,gz,none,train,7.807903353335599,,False,False,,,False,True
+gz_8000_156795_2250,gz,weak,test,8.309586322854056,,False,False,,,False,True
+gz_8000_156800_844,gz,strong,train,7.67475100762836,,False,False,,,False,True
+gz_8000_156878_207,gz,none,train,10.005985606435077,,False,False,,no GALEX NUV image,False,False
+gz_8000_157849_1255,gz,none,train,7.800834680560053,,False,False,,,False,True
+gz_8000_157877_5836,gz,weak,train,10.243766659096536,,False,False,,,False,True
+gz_8000_159106_1209,gz,none,test,11.221043367195522,,False,False,,,False,True
+gz_8000_159240_493,gz,weak,train,9.339891887353385,,False,False,,,False,True
+gz_8000_159299_5622,gz,none,train,9.956021283933397,,False,False,,,False,True
+gz_8000_160590_3141,gz,none,train,13.281328843254334,,False,False,,no GALEX NUV image,False,False
+gz_8000_161636_500,gz,weak,train,9.105033613930559,,False,False,,,False,True
+gz_8000_161797_5678,gz,weak,train,8.197371488090983,,False,False,,,False,True
+gz_8000_162782_691,gz,strong,test,8.902612174679234,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_162983_41,gz,none,train,10.404803041030629,,False,False,,,False,True
+gz_8000_164066_1126,gz,none,train,9.419938137694317,,False,False,,,False,True
+gz_8000_164169_1763,gz,none,train,8.871447235551909,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_165325_5948,gz,none,test,9.036322728339616,,False,False,,,False,True
+gz_8000_165438_5067,gz,none,train,8.346025832406918,,False,False,,,False,True
+gz_8000_165466_6506,gz,weak,train,7.612756079233662,,False,False,,,False,True
+gz_8000_165529_4419,gz,strong,test,15.126523955257538,,False,False,,,False,True
+gz_8000_166554_4778,gz,none,train,8.073468190895081,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_166727_4509,gz,none,train,12.672035608183387,,False,False,,,False,True
+gz_8000_167803_2591,gz,none,train,8.389852538019166,,False,False,,,False,True
+gz_8000_167930_1755,gz,none,train,11.935477243576534,,False,False,,,False,True
+gz_8000_167937_2800,gz,weak,train,8.786232042538707,,False,False,,,False,True
+gz_8000_169043_5109,gz,none,test,9.832726612281812,,False,False,,,False,True
+gz_8000_170379_3881,gz,none,train,8.107071677698944,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_170448_4107,gz,weak,train,7.967012157321738,,False,False,,,False,True
+gz_8000_170481_436,gz,none,train,8.200212089358741,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_170535_2929,gz,weak,train,8.13908410294034,,False,False,,,False,True
+gz_8000_170563_4315,gz,strong,train,8.594079481668379,,False,False,,no GALEX NUV image,False,False
+gz_8000_171699_6765,gz,weak,train,8.120018830390896,,False,False,,,False,True
+gz_8000_171766_2871,gz,weak,train,8.6387336017512,,False,False,,,False,True
+gz_8000_172795_699,gz,weak,train,7.608144979157326,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_174090_1904,gz,none,train,10.25271324340412,,False,False,,,False,True
+gz_8000_174120_6358,gz,strong,test,10.947087340162865,,False,False,,,False,True
+gz_8000_174287_5473,gz,weak,train,7.695130783189773,,False,False,,,False,True
+gz_8000_175418_648,gz,weak,test,9.119791298229229,,False,False,,,False,True
+gz_8000_175434_1230,gz,strong,train,7.768235237719874,,False,False,,,False,True
+gz_8000_175600_630,gz,none,train,12.061997620067404,,False,False,,,False,True
+gz_8000_176668_3815,gz,strong,train,15.247289748743224,,False,False,,,False,True
+gz_8000_176689_6092,gz,none,train,7.6041423153422825,,False,False,,,False,True
+gz_8000_176702_2610,gz,weak,train,8.11895494373026,,False,False,,,False,True
+gz_8000_176808_8668,gz,weak,train,9.010595964444585,,False,False,,,False,True
+gz_8000_176908_2042,gz,strong,train,15.01616016334915,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_177925_3232,gz,none,train,19.235956034179704,,False,False,,,False,True
+gz_8000_178093_7004,gz,none,train,7.770998226650193,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_179229_3215,gz,strong,test,14.311598653694315,,False,False,,,False,True
+gz_8000_179258_1748,gz,none,train,10.07564056645431,,False,False,,,False,True
+gz_8000_180538_4814,gz,none,train,7.753556361598388,,False,False,,,False,True
+gz_8000_180548_1963,gz,strong,train,9.38207132285003,,False,False,,,False,True
+gz_8000_180606_5187,gz,none,train,10.098207295425787,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_180645_14,gz,weak,train,8.198194324182982,,False,False,,,False,True
+gz_8000_180715_1236,gz,strong,train,10.938686630308116,,False,False,,no GALEX NUV image,False,False
+gz_8000_181789_6421,gz,none,train,8.15257148162562,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_181948_3222,gz,weak,train,8.01365144316338,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_183224_7890,gz,strong,train,11.103422387601933,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_183243_3093,gz,none,train,8.646350612306508,,False,False,,,False,True
+gz_8000_184388_1717,gz,strong,train,8.663670822147088,,False,False,,,False,True
+gz_8000_184411_3322,gz,weak,train,9.62942491225337,,False,False,,,False,True
+gz_8000_185732_2019,gz,weak,train,12.549940236870878,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_185829_2555,gz,none,train,7.532462469853285,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_185878_1723,gz,none,train,7.681475164052328,,False,False,,,False,True
+gz_8000_186939_5405,gz,none,train,8.182535770650642,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_187068_5103,gz,none,train,7.597560493753134,,False,False,,poor NUV image (crop > 40% without data),False,False
+gz_8000_188399_5876,gz,none,train,7.7099197965126685,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_188438_50,gz,strong,test,9.165792942094363,,False,False,,,False,True
+gz_8000_188469_2085,gz,none,train,8.485880625454467,,False,False,,,False,True
+gz_8000_189515_3144,gz,strong,train,8.14416788557233,,False,False,,,False,True
+gz_8000_189601_2012,gz,none,train,7.534157748554166,,False,False,,,False,True
+gz_8000_189625_3715,gz,none,train,8.090975274590766,,False,False,,,False,True
+gz_8000_189794_4321,gz,strong,test,8.368208340847517,,False,False,,,False,True
+gz_8000_190847_49,gz,none,train,9.975385583109821,,False,False,,no GALEX NUV image,False,False
+gz_8000_192397_260,gz,strong,train,8.688765598923533,,False,False,,,False,True
+gz_8000_193465_664,gz,none,train,8.483528246512261,,False,False,,no GALEX NUV image,False,False
+gz_8000_193605_639,gz,none,train,8.573928182358994,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_193655_4922,gz,none,train,8.065863792114799,,False,False,,,False,True
+gz_8000_196086_5852,gz,none,train,7.9359510223300065,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_196142_2958,gz,none,train,9.721394796009811,,False,False,,,False,True
+gz_8000_196216_3376,gz,strong,train,13.821294638099301,,False,False,,,False,True
+gz_8000_197429_2861,gz,none,train,8.20847907401111,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_197439_917,gz,none,train,7.939613281281332,,False,False,,,False,True
+gz_8000_197480_4706,gz,none,train,9.358153672597032,,False,False,,no GALEX NUV image,False,False
+gz_8000_197636_1541,gz,none,train,7.691899758366322,,False,False,,,False,True
+gz_8000_197641_3591,gz,none,train,10.098935212442125,,False,False,,poor NUV image (no detection),False,False
+gz_8000_197650_2535,gz,weak,train,12.179954300433364,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_198781_2774,gz,none,train,8.255033847991466,,False,False,,,False,True
+gz_8000_198784_4588,gz,weak,train,8.354306168217105,,False,False,,,False,True
+gz_8000_200158_8200,gz,weak,train,8.402803517208783,,False,False,,,False,True
+gz_8000_200165_7606,gz,strong,train,13.99868969404241,,False,False,,,False,True
+gz_8000_200253_2989,gz,none,train,9.105006274830432,,False,False,,,False,True
+gz_8000_200313_7006,gz,weak,train,10.631098395395785,,False,False,,,False,True
+gz_8000_201373_2530,gz,none,train,10.081454260350725,,False,False,,,False,True
+gz_8000_201389_3214,gz,none,train,7.760101429772035,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_201619_249,gz,weak,train,9.875974593197165,,False,False,,,False,True
+gz_8000_201651_4985,gz,none,test,10.698822877058841,,False,False,,no GALEX NUV image,False,False
+gz_8000_202745_4008,gz,weak,train,34.57301190764534,,False,False,,,False,True
+gz_8000_202791_637,gz,none,train,7.610137981288878,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_202819_2987,gz,strong,train,10.045183708250233,,False,False,,,False,True
+gz_8000_204062_7298,gz,strong,train,8.874094016012274,,False,False,,,False,True
+gz_8000_205491_295,gz,none,train,9.796491640460708,,False,False,,,False,True
+gz_8000_205550_3978,gz,none,train,7.9312406842909375,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_206759_8315,gz,none,train,8.071076337031457,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_206766_606,gz,strong,train,12.997823642003755,,False,False,,no GALEX NUV image,False,False
+gz_8000_206891_2750,gz,none,train,10.950585632542357,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_206925_1645,gz,none,train,7.961010863270151,,False,False,,,False,True
+gz_8000_206934_588,gz,none,train,7.707388872527513,,False,False,,,False,True
+gz_8000_208076_4084,gz,none,train,9.630509212537481,,False,False,,no GALEX NUV image,False,False
+gz_8000_208147_3727,gz,none,train,10.429178837696277,,False,False,,,False,True
+gz_8000_208167_1792,gz,weak,train,7.942203551161832,,False,False,,,False,True
+gz_8000_208172_2542,gz,none,train,41.034421774869436,,False,False,,,False,True
+gz_8000_208267_7672,gz,strong,train,7.65633685907034,,False,False,,,False,True
+gz_8000_209372_2617,gz,strong,train,7.859572924784759,,False,False,,poor NUV image (no detection),False,False
+gz_8000_209584_1898,gz,weak,train,19.228687157701497,,False,False,,,False,True
+gz_8000_210850_3566,gz,weak,test,8.291951664093663,,False,False,,,False,True
+gz_8000_210980_3555,gz,none,train,8.008048022157924,,False,False,,no GALEX NUV image,False,False
+gz_8000_210997_6223,gz,none,train,10.221765979875194,,False,False,,,False,True
+gz_8000_212197_2865,gz,weak,test,30.328859797308475,,False,False,,no GALEX NUV image,False,False
+gz_8000_213426_8154,gz,weak,test,16.170910516822104,,False,False,,no GALEX NUV image,False,False
+gz_8000_213439_5257,gz,weak,train,7.660860078906897,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_213506_2255,gz,weak,train,9.604467572513244,,False,False,,,False,True
+gz_8000_213648_3954,gz,strong,train,7.781072597104123,,False,False,,poor NUV image (no detection),False,False
+gz_8000_214775_6849,gz,weak,train,11.368267536492041,,False,False,,no GALEX NUV image,False,False
+gz_8000_214822_4034,gz,none,train,12.879242534771972,,False,False,,,False,True
+gz_8000_214976_5921,gz,strong,train,49.74109617102266,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_214993_1606,gz,none,train,7.672328518942174,,False,False,,no GALEX NUV image,False,False
+gz_8000_215000_3207,gz,none,train,7.586519225842,,False,False,,,False,True
+gz_8000_216199_4707,gz,strong,train,11.815312108516089,,False,False,,,False,True
+gz_8000_216231_4928,gz,none,train,8.251495012137129,,False,False,,,False,True
+gz_8000_216332_840,gz,weak,train,7.532017969013215,,False,False,,,False,True
+gz_8000_216335_2479,gz,none,train,8.578669998800379,,False,False,,,False,True
+gz_8000_217641_5349,gz,none,test,7.52429475618261,,False,False,,no GALEX NUV image,False,False
+gz_8000_217695_4991,gz,none,train,25.896677745629724,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_218814_692,gz,strong,train,9.044112803526934,,False,False,,,False,True
+gz_8000_218831_6991,gz,none,train,8.939846037459882,,False,False,,no GALEX NUV image,False,False
+gz_8000_218838_3310,gz,weak,train,8.110817218510867,,False,False,,,False,True
+gz_8000_218882_7348,gz,none,test,9.896388159540681,,False,False,,,False,True
+gz_8000_220244_8036,gz,weak,train,8.452801956456499,,False,False,,,False,True
+gz_8000_220259_5372,gz,none,train,8.017087772158021,,False,False,,,False,True
+gz_8000_222905_3632,gz,none,train,9.969001861341916,,False,False,,,False,True
+gz_8000_222910_7251,gz,none,test,9.448782956255544,,False,False,,,False,True
+gz_8000_223012_4765,gz,weak,train,8.558824955371026,,False,False,,,False,True
+gz_8000_223126_3063,gz,none,train,7.8953581748697825,,False,False,,,False,True
+gz_8000_224302_5586,gz,none,train,7.613346410032229,,False,False,,,False,True
+gz_8000_224345_5018,gz,weak,train,8.384625736707893,,False,False,,,False,True
+gz_8000_224409_4355,gz,weak,train,13.134882481259552,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_224429_5777,gz,strong,train,25.896677745629724,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_225642_5720,gz,weak,train,8.161855129779113,,False,False,,,False,True
+gz_8000_225778_1024,gz,none,train,9.200517057246195,,False,False,,,False,True
+gz_8000_225796_22,gz,strong,train,26.294052050536678,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_226999_4344,gz,weak,train,10.189560155025017,,False,False,,,False,True
+gz_8000_227108_1638,gz,none,test,10.791939933393774,,False,False,,no GALEX NUV image,False,False
+gz_8000_227129_1053,gz,strong,train,7.823831345178935,,False,False,,,False,True
+gz_8000_228369_7440,gz,none,test,9.04229201924761,,False,False,,,False,True
+gz_8000_228596_3389,gz,weak,train,8.163439152797297,,False,False,,,False,True
+gz_8000_228607_3283,gz,weak,test,7.693876610624063,,False,False,,,False,True
+gz_8000_229850_2265,gz,weak,test,8.232978490910261,,False,False,,no GALEX NUV image,False,False
+gz_8000_230007_3828,gz,none,train,10.48822283776165,,False,False,,no GALEX NUV image,False,False
+gz_8000_231135_4890,gz,strong,train,19.020165470210884,,False,False,,,False,True
+gz_8000_231372_2137,gz,weak,train,8.952257039397942,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_232479_1913,gz,none,train,7.717867297990837,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_232494_3502,gz,none,train,7.791847039025407,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_232511_7272,gz,strong,test,8.000053081428627,,False,False,,,False,True
+gz_8000_232577_1141,gz,weak,train,8.259762751141896,,False,False,,,False,True
+gz_8000_232667_2015,gz,strong,test,16.981536900620664,,False,False,,,False,True
+gz_8000_233887_7649,gz,none,train,8.73977940416612,,False,False,,,False,True
+gz_8000_235255_5899,gz,none,train,10.088793512644976,,False,False,,,False,True
+gz_8000_235337_6307,gz,none,train,7.517506313527226,,False,False,,,False,True
+gz_8000_235344_4355,gz,none,train,7.892269108506915,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_235352_5587,gz,weak,train,10.519345054762255,,False,False,,,False,True
+gz_8000_236671_4527,gz,weak,train,7.739497220807855,,False,False,,,False,True
+gz_8000_236682_4410,gz,weak,train,8.94556052166493,,False,False,,,False,True
+gz_8000_236698_7629,gz,weak,train,10.075470112305212,,False,False,,,False,True
+gz_8000_238016_103,gz,weak,train,16.01583702902468,,False,False,,,False,True
+gz_8000_238042_2639,gz,weak,train,8.323866609160277,,False,False,,,False,True
+gz_8000_238061_5086,gz,weak,test,9.924372146587842,,False,False,,,False,True
+gz_8000_238068_1129,gz,none,train,8.064350910755051,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_238153_3165,gz,none,train,10.222556592903015,,False,False,,,False,True
+gz_8000_239202_1524,gz,none,train,8.51697328588536,,False,False,,no GALEX NUV image,False,False
+gz_8000_239397_2832,gz,weak,train,27.900663390766645,,False,False,,,False,True
+gz_8000_239423_5617,gz,strong,train,7.730517981076942,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_240781_2481,gz,weak,train,8.369354326944297,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_242184_8109,gz,weak,train,9.119137426586093,,False,False,,,False,True
+gz_8000_243593_319,gz,weak,train,8.82651916363981,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_243645_6187,gz,none,test,9.1188105020026,,False,False,,,False,True
+gz_8000_244967_3169,gz,none,train,8.655785400817694,,False,False,,,False,True
+gz_8000_244969_3367,gz,none,train,7.602658063489165,,False,False,,,False,True
+gz_8000_245015_4248,gz,strong,train,11.55238274496724,,False,False,,,False,True
+gz_8000_246373_3753,gz,strong,test,10.005217213047768,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_246423_5218,gz,strong,train,9.404450900461484,,False,False,,,False,True
+gz_8000_246553_314,gz,weak,test,10.103493920085347,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_246556_995,gz,weak,train,11.391760414438899,,False,False,,,False,True
+gz_8000_247673_2981,gz,none,train,8.861940941359997,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_247849_6431,gz,none,train,7.86252352785397,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_247853_5406,gz,weak,train,10.002820602069427,,False,False,,,False,True
+gz_8000_247905_53,gz,none,train,7.938303629252996,,False,False,,,False,True
+gz_8000_249072_3895,gz,none,train,10.509454538958469,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_249231_4111,gz,weak,train,9.605627207040158,,False,False,,,False,True
+gz_8000_249284_3958,gz,strong,train,10.602567052154797,,False,False,,,False,True
+gz_8000_249320_2382,gz,none,train,8.205722747966544,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_249321_952,gz,none,train,13.341181463799538,,False,False,,,False,True
+gz_8000_249337_1768,gz,none,train,8.134416460822266,,False,False,,,False,True
+gz_8000_250436_474,gz,none,train,9.939925342852403,,False,False,,,False,True
+gz_8000_250439_3688,gz,none,train,9.707571412652484,,False,False,,,False,True
+gz_8000_250549_2233,gz,weak,train,11.0809285948233,,False,False,,,False,True
+gz_8000_250573_1214,gz,strong,train,21.264136404522652,,False,False,,,False,True
+gz_8000_250742_3520,gz,none,train,10.72882387600814,,False,False,,no GALEX NUV image,False,False
+gz_8000_252005_2168,gz,weak,train,8.003286112887304,,False,False,,,False,True
+gz_8000_252089_5513,gz,weak,test,9.582193118541511,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_252097_4995,gz,none,train,7.643639151233593,,False,False,,,False,True
+gz_8000_252135_455,gz,none,train,12.16142177666926,,False,False,,,False,True
+gz_8000_253148_4557,gz,none,test,9.094895879262756,,False,False,,,False,True
+gz_8000_253208_1019,gz,strong,train,8.568033056767222,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_253331_2173,gz,none,train,9.607954264048706,,False,False,,,False,True
+gz_8000_253508_3870,gz,weak,train,8.266226482631605,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_254583_1140,gz,strong,train,7.957405777545642,,False,False,,,False,True
+gz_8000_254636_5199,gz,weak,train,12.465963044999711,,False,False,,,False,True
+gz_8000_254662_1896,gz,weak,train,12.725918619205371,,False,False,,,False,True
+gz_8000_254686_1247,gz,weak,train,13.070920111095162,,False,False,,,False,True
+gz_8000_254704_1358,gz,none,test,12.187993216884838,0.9445109367370605,False,False,,,False,True
+gz_8000_254817_5266,gz,strong,train,9.954720368857549,,False,False,,,False,True
+gz_8000_254857_2555,gz,none,train,7.827756800495006,,False,False,,,False,True
+gz_8000_254899_5661,gz,none,train,8.194848420332763,,False,False,,,False,True
+gz_8000_255978_2385,gz,none,train,7.52504367845501,,False,False,,,False,True
+gz_8000_256149_4495,gz,none,train,7.810677089031383,,False,False,,,False,True
+gz_8000_256152_2750,gz,strong,train,8.961238440399594,,False,False,,,False,True
+gz_8000_256230_6621,gz,strong,train,8.96646815599966,,False,False,,poor NUV image (no detection),False,False
+gz_8000_256261_3355,gz,none,train,7.594379641671445,,False,False,,,False,True
+gz_8000_256334_4228,gz,strong,train,13.174418807075508,,False,False,,,False,True
+gz_8000_257320_4533,gz,weak,train,26.83094025491355,,False,False,,,False,True
+gz_8000_257369_848,gz,weak,test,15.173823957566748,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_257383_1326,gz,none,train,14.911062085425513,,False,False,,,False,True
+gz_8000_257523_4431,gz,weak,train,8.949797871906233,,False,False,,,False,True
+gz_8000_257561_1390,gz,strong,test,7.8957314027931105,,False,False,,,False,True
+gz_8000_258771_1297,gz,weak,train,7.820131978210706,,False,False,,,False,True
+gz_8000_258773_800,gz,none,train,7.5862460950502975,,False,False,,,False,True
+gz_8000_258781_2419,gz,none,train,8.005171401707297,,False,False,,,False,True
+gz_8000_258811_2545,gz,none,test,8.19667505502907,,False,False,,,False,True
+gz_8000_258946_2249,gz,none,train,7.7818340189915505,,False,False,,,False,True
+gz_8000_258953_94,gz,weak,train,8.17921586074545,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_258965_449,gz,none,train,10.202242975569096,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_259040_2202,gz,none,test,8.229796881912327,,False,False,,poor NUV image (no detection),False,False
+gz_8000_259076_1913,gz,strong,train,14.433186606281192,,False,False,,,False,True
+gz_8000_259099_6572,gz,weak,train,9.643064510809566,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_260137_662,gz,strong,train,13.691719404412513,,False,False,,,False,True
+gz_8000_260476_123,gz,strong,test,10.224656240543242,,False,False,,,False,True
+gz_8000_261647_3757,gz,none,test,10.748906628165946,,False,False,,,False,True
+gz_8000_261736_1355,gz,none,train,21.362401488308645,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_261830_5209,gz,strong,train,11.90860029838028,,False,False,,no GALEX NUV image,False,False
+gz_8000_261844_323,gz,none,test,9.10831942846523,,False,False,,,False,True
+gz_8000_261942_3976,gz,none,train,8.39807370595156,,False,False,,,False,True
+gz_8000_262959_631,gz,none,train,12.381390070059448,,False,False,,,False,True
+gz_8000_263156_485,gz,none,train,9.80797053202968,,False,False,,,False,True
+gz_8000_263219_20,gz,none,test,8.193983305051663,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_263311_1305,gz,weak,train,7.539266986385874,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_263349_1977,gz,strong,train,9.099439490879602,0.6097800135612488,False,False,,,False,True
+gz_8000_264344_1412,gz,none,train,8.677732793974203,,False,False,,,False,True
+gz_8000_264394_5540,gz,weak,train,7.9676900314002825,,False,False,,,False,True
+gz_8000_264411_2844,gz,none,test,7.899746377911753,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_264486_16,gz,strong,train,9.534653123107656,,False,False,,,False,True
+gz_8000_264547_1019,gz,none,train,8.027319309452528,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_264626_1399,gz,strong,train,9.461881843442688,,False,False,,,False,True
+gz_8000_265750_405,gz,weak,train,8.652781024582287,,False,False,,,False,True
+gz_8000_265795_1018,gz,none,train,7.563658023110947,,False,False,,,False,True
+gz_8000_265834_2929,gz,weak,train,9.538740151535409,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_265964_2770,gz,none,train,8.827215121845503,0.8762281537055969,False,False,,,False,True
+gz_8000_266054_6220,gz,weak,train,7.655221969352084,,False,False,,poor NUV image (no detection),False,False
+gz_8000_267354_1315,gz,none,train,8.787243432221151,,False,False,,,False,True
+gz_8000_267383_1057,gz,none,train,10.745056162479308,0.7452019453048706,False,False,,,False,True
+gz_8000_268740_482,gz,none,train,7.658361613156855,,False,False,,poor NUV image (no detection),False,False
+gz_8000_268840_1605,gz,strong,test,8.932975007220534,,False,False,,,False,True
+gz_8000_268960_3942,gz,weak,train,7.933868895761633,,False,False,,,False,True
+gz_8000_270058_2145,gz,weak,train,11.459243917011456,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_270097_151,gz,weak,train,12.093789000902412,,False,False,,,False,True
+gz_8000_270170_569,gz,none,train,8.13597362494342,0.702766478061676,False,False,,,False,True
+gz_8000_270239_2173,gz,weak,train,13.744437295343314,0.7810849547386169,False,False,,,False,True
+gz_8000_270254_381,gz,strong,train,7.8363753520917845,0.7352316975593567,False,False,,,False,True
+gz_8000_270326_592,gz,weak,train,9.392034404756856,,False,False,,,False,True
+gz_8000_270382_3122,gz,none,train,10.485469099406286,,False,False,,,False,True
+gz_8000_270481_4321,gz,none,train,8.25812248646827,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_271856_1077,gz,none,train,9.14136140426426,,False,False,,,False,True
+gz_8000_271862_1737,gz,strong,train,7.501178745105554,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_273099_2502,gz,none,train,7.560946463613954,0.8716089129447937,False,False,,,False,True
+gz_8000_273177_5798,gz,none,train,7.662294009265787,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_274521_1207,gz,weak,train,7.698056515547965,,False,False,,,False,True
+gz_8000_274527_4323,gz,strong,test,8.593175220939697,0.44338172674179077,False,False,,,False,True
+gz_8000_274618_368,gz,weak,test,9.196843032100139,,False,False,,,False,True
+gz_8000_275209_518,gz,strong,train,8.414230330831634,,False,False,,,False,True
+gz_8000_275751_2906,gz,weak,train,8.5751782510086,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_276064_2240,gz,none,train,7.958684067051902,,False,False,,,False,True
+gz_8000_276498_2137,gz,none,test,8.8837340566379,,False,False,,,False,True
+gz_8000_276751_2598,gz,none,train,8.648751184488289,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_277099_941,gz,none,train,10.268875371468289,,False,False,,no GALEX NUV image,False,False
+gz_8000_277179_149,gz,none,test,8.448445901690201,0.8290799260139465,False,False,,,False,True
+gz_8000_277437_1868,gz,none,train,7.905736681155399,,False,False,,,False,True
+gz_8000_277521_817,gz,none,train,7.865728073499408,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_277907_1432,gz,weak,train,8.889407403397053,,False,False,,,False,True
+gz_8000_277986_1206,gz,none,train,8.814989370852814,,False,False,,,False,True
+gz_8000_278082_2927,gz,weak,train,8.13067033033484,,False,False,,no GALEX NUV image,False,False
+gz_8000_278541_2235,gz,weak,test,7.593363384673816,,False,False,,,False,True
+gz_8000_278543_2957,gz,none,train,7.65248629556433,,False,False,,,False,True
+gz_8000_278628_2482,gz,weak,train,9.699899241023372,,False,False,,,False,True
+gz_8000_278836_265,gz,none,test,7.9265302697895095,,False,False,,,False,True
+gz_8000_278986_1560,gz,none,train,16.801654646207027,,False,False,,,False,True
+gz_8000_279007_2103,gz,strong,train,46.85790890755123,,False,False,,no GALEX NUV image,False,False
+gz_8000_279282_603,gz,weak,test,12.143035281602447,,False,False,,no GALEX NUV image,False,False
+gz_8000_279401_4279,gz,none,train,7.844886789651598,,False,False,,no GALEX NUV image,False,False
+gz_8000_279438_1926,gz,strong,train,8.39927655719148,,False,False,,,False,True
+gz_8000_279972_1316,gz,none,train,10.871087410219475,,False,False,,,False,True
+gz_8000_280038_2172,gz,none,test,8.318864417829646,0.8817670345306396,False,False,,,False,True
+gz_8000_280038_3102,gz,none,test,22.026529707660956,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_280649_1801,gz,none,train,8.108138759332931,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_280649_3805,gz,weak,train,7.639507198606048,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_280767_2610,gz,strong,train,11.316396924314038,,False,False,,,False,True
+gz_8000_280824_4424,gz,weak,train,7.676795049883445,,False,False,,poor NUV image (no detection),False,False
+gz_8000_280886_2310,gz,none,test,8.083254085532065,,False,False,,,False,True
+gz_8000_280974_315,gz,none,train,8.662537571020373,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_281000_4812,gz,weak,train,8.697251416995746,,False,False,,no GALEX NUV image,False,False
+gz_8000_281446_483,gz,weak,test,9.80647077337178,0.5722405314445496,False,False,,,False,True
+gz_8000_281788_202,gz,strong,train,8.44093912344723,,False,False,,,False,True
+gz_8000_281849_2524,gz,none,train,8.593600908505136,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_281853_4371,gz,weak,test,9.661896120625643,,False,False,,no GALEX NUV image,False,False
+gz_8000_282138_1785,gz,none,train,8.29324833872424,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_282839_3483,gz,weak,train,10.355447097980093,0.7183859348297119,False,False,,,False,True
+gz_8000_282917_3338,gz,strong,train,11.815243969496779,0.7860049605369568,False,False,,,False,True
+gz_8000_282918_2372,gz,weak,test,9.894705089818007,0.6981944441795349,False,False,,,False,True
+gz_8000_283129_4120,gz,none,train,7.876080892206487,,False,False,,,False,True
+gz_8000_283234_670,gz,none,train,9.143943873662167,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_283613_292,gz,none,test,7.58521603421288,,False,False,,no GALEX NUV image,False,False
+gz_8000_283722_2029,gz,none,test,11.564152498246877,,False,False,,,False,True
+gz_8000_283766_2821,gz,weak,train,8.19247505462635,,False,False,,,False,True
+gz_8000_284677_5514,gz,none,train,7.806511654020713,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_285101_3230,gz,weak,train,7.860960535303601,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_285768_3495,gz,none,train,8.004762277240635,,False,False,,,False,True
+gz_8000_285891_2183,gz,weak,train,14.20824381522593,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_285893_2461,gz,none,test,9.465855946468423,,False,False,,,False,True
+gz_8000_285900_893,gz,weak,train,8.800919443765784,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_286058_1328,gz,weak,train,7.762964626153565,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_286401_4417,gz,none,train,13.087954176509164,,False,False,,,False,True
+gz_8000_286465_2467,gz,weak,test,8.80695754535233,,False,False,,,False,True
+gz_8000_286508_1794,gz,weak,train,14.063119925249904,,False,False,,,False,True
+gz_8000_286535_5570,gz,none,train,8.00105213538536,,False,False,,,False,True
+gz_8000_287167_4544,gz,strong,train,16.688247405958514,0.5323290228843689,False,False,,no GALEX NUV image,False,False
+gz_8000_287229_1492,gz,none,test,9.42367710015226,0.7435107827186584,False,False,,,False,True
+gz_8000_287416_6015,gz,weak,train,9.478326352494513,,False,False,,,False,True
+gz_8000_287970_1532,gz,none,train,9.057191393988855,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_288017_3896,gz,weak,train,8.64996752164897,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_288723_109,gz,strong,train,9.29062532757084,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_288796_2072,gz,none,train,7.604246193540139,,False,False,,,False,True
+gz_8000_288880_2153,gz,strong,train,7.947494785207494,0.6184897422790527,False,False,,,False,True
+gz_8000_288952_1674,gz,none,train,12.664309879143014,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_289336_1151,gz,weak,train,9.673371491846531,,False,False,,,False,True
+gz_8000_289359_1728,gz,none,train,7.720655230886053,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_289416_1885,gz,none,train,9.54565834203,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_289512_3352,gz,strong,train,8.871817778224372,,False,False,,,False,True
+gz_8000_289972_2481,gz,none,train,20.60082353531758,,False,False,,,False,True
+gz_8000_290020_324,gz,weak,train,7.642830590832734,,False,False,,no GALEX NUV image,False,False
+gz_8000_290106_389,gz,weak,test,8.902921840956118,,False,False,,,False,True
+gz_8000_290154_1698,gz,none,train,9.370479026999764,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_290169_2804,gz,none,train,14.444070421256674,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_290342_3375,gz,none,test,14.308345492744179,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_290347_1125,gz,none,test,8.292015043684641,0.7429288029670715,False,False,,,False,True
+gz_8000_290355_1165,gz,strong,train,19.123171023502824,0.823254406452179,False,False,,poor NUV image (no detection),False,False
+gz_8000_290383_773,gz,none,test,9.266802773014803,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_290720_1533,gz,none,test,10.616392552706252,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_290792_1892,gz,none,train,12.979446983170135,,False,False,,,False,True
+gz_8000_290801_1019,gz,weak,train,14.696690413840388,,False,False,,,False,True
+gz_8000_290862_1631,gz,weak,train,8.978161899929486,,False,False,,,False,True
+gz_8000_290880_1059,gz,none,train,8.656071581837635,,False,False,,,False,True
+gz_8000_290892_4361,gz,none,train,9.398654553329852,,False,False,,,False,True
+gz_8000_290912_2380,gz,strong,train,25.896677745629724,,False,False,,,False,True
+gz_8000_291012_2139,gz,none,train,25.896677745629724,,False,False,,no GALEX NUV image,False,False
+gz_8000_291427_544,gz,none,train,7.88378187490625,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_291727_5117,gz,none,train,11.341800836169323,,False,False,,,False,True
+gz_8000_291769_2692,gz,strong,train,8.668524160565273,0.6287407279014587,False,False,,,False,True
+gz_8000_292072_543,gz,none,train,8.238257663595926,,False,False,,no GALEX NUV image,False,False
+gz_8000_292173_4712,gz,weak,train,7.999831281848121,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_292281_2140,gz,weak,train,11.481855986037582,,False,False,,,False,True
+gz_8000_292449_1112,gz,strong,train,21.89929714295878,,False,False,,,False,True
+gz_8000_29277_1278,gz,none,train,7.8034955219179025,,False,False,,,False,True
+gz_8000_293005_4609,gz,strong,train,8.538437856024084,,False,False,,,False,True
+gz_8000_293135_5903,gz,none,test,8.879314169124514,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_293621_60,gz,none,train,7.5933717961572835,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_293652_1100,gz,weak,train,10.348608988924983,,False,False,,,False,True
+gz_8000_294401_252,gz,none,train,15.696125957421359,0.9193522334098816,False,False,,,False,True
+gz_8000_294415_702,gz,none,train,7.783005653292699,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_294464_5289,gz,none,train,10.445561602616156,,False,False,,,False,True
+gz_8000_294506_5431,gz,none,train,24.62015347182148,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_294567_6530,gz,weak,train,10.043497870042108,,False,False,,,False,True
+gz_8000_294647_858,gz,none,train,7.838166089032537,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_295049_2596,gz,weak,train,8.159016428623154,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_295181_4146,gz,none,train,7.651253481390778,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_295229_3474,gz,none,train,7.782826587889645,,False,False,,no GALEX NUV image,False,False
+gz_8000_295923_3562,gz,weak,train,11.430686482548014,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_295973_5900,gz,none,train,10.100051636578316,,False,False,,,False,True
+gz_8000_296578_766,gz,none,test,8.589950543452087,,False,False,,,False,True
+gz_8000_296689_1626,gz,strong,train,7.850776673517801,,False,False,,,False,True
+gz_8000_296689_4818,gz,weak,test,7.7073114627564445,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_296736_799,gz,weak,train,18.97185859739136,,False,False,,,False,True
+gz_8000_297314_240,gz,weak,test,10.94233534987875,,False,False,,,False,True
+gz_8000_297356_2983,gz,none,train,25.896677745629724,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_297382_4151,gz,none,train,9.118438745746417,,False,False,,,False,True
+gz_8000_297567_2055,gz,none,train,9.366748897455022,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_297584_4750,gz,weak,train,12.285394766922096,,False,False,,no GALEX NUV image,False,False
+gz_8000_297814_4817,gz,none,train,8.939575909106276,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_297862_3764,gz,none,test,10.353424449739585,,False,False,,,False,True
+gz_8000_29803_1440,gz,none,test,7.970459186737587,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_29806_2992,gz,strong,train,8.800996087351177,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_298131_3976,gz,none,test,15.236377818204867,,False,False,,,False,True
+gz_8000_298167_206,gz,none,train,8.237943296698216,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_298541_1202,gz,none,test,8.03602828277061,,False,False,,,False,True
+gz_8000_298794_3469,gz,none,train,7.821747259990083,,False,False,,,False,True
+gz_8000_298979_4155,gz,none,test,8.649154234779024,,False,False,,,False,True
+gz_8000_299323_5022,gz,weak,test,29.610194522215444,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_299943_1530,gz,none,train,10.218920316051214,,False,False,,,False,True
+gz_8000_299995_4245,gz,weak,test,9.290427079615778,,False,False,,,False,True
+gz_8000_300228_1489,gz,none,train,7.623837050329514,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_300274_2988,gz,weak,train,7.8684732875856795,,False,False,,,False,True
+gz_8000_300327_1333,gz,none,train,9.354569816153338,,False,False,,,False,True
+gz_8000_300418_4398,gz,none,train,7.95990497458548,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_300654_5931,gz,weak,train,9.146556249806753,,False,False,,,False,True
+gz_8000_300656_4869,gz,strong,train,12.184049692568088,,False,False,,,False,True
+gz_8000_300904_3181,gz,weak,train,11.065832858423509,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_300995_2192,gz,strong,train,19.020165470210884,,False,False,,,False,True
+gz_8000_301506_5087,gz,strong,train,8.940301515109358,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_301571_2658,gz,none,train,7.7383367898203135,,False,False,,,False,True
+gz_8000_301811_1902,gz,weak,train,19.946989967360377,,False,False,,no GALEX NUV image,False,False
+gz_8000_302095_2204,gz,none,train,11.305944026628307,0.6631389260292053,False,False,,poor NUV image (no detection),False,False
+gz_8000_302208_4005,gz,strong,train,8.226279084387311,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_302320_4825,gz,strong,train,25.896677745629724,,False,False,,,False,True
+gz_8000_302365_4490,gz,weak,test,7.6212467900065874,,False,False,,,False,True
+gz_8000_302377_2873,gz,strong,train,7.578751751287638,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_302865_2105,gz,none,train,7.542743931153961,,False,False,,no GALEX NUV image,False,False
+gz_8000_302878_2036,gz,none,test,8.798200394213744,,False,False,,,False,True
+gz_8000_302987_1306,gz,weak,train,15.550067048880285,0.5649620294570923,False,False,,,False,True
+gz_8000_303278_4474,gz,strong,train,8.778943846803262,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_303281_1451,gz,none,test,11.286496388098454,0.7419810891151428,False,False,,,False,True
+gz_8000_303301_2685,gz,strong,train,9.71354861226748,,False,False,,no GALEX NUV image,False,False
+gz_8000_303644_3074,gz,weak,test,7.549626292251741,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_303653_3451,gz,none,train,7.6123379388084,,False,False,,,False,True
+gz_8000_303670_156,gz,none,train,9.525124410366727,,False,False,,,False,True
+gz_8000_303798_4088,gz,weak,train,9.454780261828057,,False,False,,,False,True
+gz_8000_30420_2822,gz,none,train,8.442718303810054,,False,False,,,False,True
+gz_8000_304309_1644,gz,none,train,7.6347800679494435,,False,False,,,False,True
+gz_8000_30439_2586,gz,none,train,7.9048065342203575,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_304407_3868,gz,weak,train,8.28602081183899,0.7311074733734131,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_304512_1486,gz,weak,train,7.50222446095766,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_304559_2974,gz,none,test,8.145244676191812,,False,False,,,False,True
+gz_8000_304662_2553,gz,weak,train,7.611201674199515,,False,False,,,False,True
+gz_8000_304690_4543,gz,none,train,8.301116110850646,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_304712_3675,gz,weak,train,8.335653989963044,0.7716496586799622,False,False,,,False,True
+gz_8000_304725_2344,gz,weak,train,7.966720503259745,,False,False,,,False,True
+gz_8000_305020_4604,gz,none,train,7.581019943854658,,False,False,,,False,True
+gz_8000_305055_4933,gz,none,train,7.639130714353768,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_305067_1704,gz,weak,train,11.338685760352513,,False,False,,,False,True
+gz_8000_305137_33,gz,none,test,14.35179159697769,,False,False,,,False,True
+gz_8000_305180_83,gz,none,train,7.8819537964797775,,False,False,,,False,True
+gz_8000_305779_971,gz,weak,train,10.206341610000194,,False,False,,,False,True
+gz_8000_305875_1602,gz,none,test,9.125935687971555,,False,False,,,False,True
+gz_8000_306191_3286,gz,weak,train,9.263750334241788,,False,False,,no GALEX NUV image,False,False
+gz_8000_306507_3917,gz,none,test,13.075844394564859,,False,False,,,False,True
+gz_8000_306546_1932,gz,weak,train,7.617689254764248,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_306580_2434,gz,none,train,12.64393938675721,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_306648_837,gz,weak,train,12.32685047814189,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_306689_418,gz,strong,train,25.896677745629724,,False,False,,,False,True
+gz_8000_306738_3682,gz,weak,test,8.428522943275858,,False,False,,,False,True
+gz_8000_306785_795,gz,none,train,7.669949998896495,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_307242_576,gz,strong,test,23.19254521095125,0.8809565901756287,False,False,,poor NUV image (no detection),False,False
+gz_8000_307320_1955,gz,none,test,18.99770719170426,0.5555267333984375,False,False,,,False,True
+gz_8000_307360_3247,gz,weak,train,10.060485021141808,,False,False,,,False,True
+gz_8000_307392_1195,gz,none,train,8.476739867884461,,False,False,,,False,True
+gz_8000_307443_3332,gz,none,train,7.66336907904233,,False,False,,,False,True
+gz_8000_307457_1940,gz,weak,train,8.068400009221143,,False,False,,,False,True
+gz_8000_307885_1692,gz,weak,train,8.366542930055338,,False,False,,,False,True
+gz_8000_307956_3076,gz,none,train,8.720678111130448,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_307988_1933,gz,strong,test,7.829108795322069,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_308014_1721,gz,none,train,9.441240635418751,,False,False,,poor NUV image (no detection),False,False
+gz_8000_308091_774,gz,strong,test,9.433331346301822,,False,False,,,False,True
+gz_8000_308248_3881,gz,none,test,8.179019478053146,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_308573_1161,gz,strong,train,10.413716090160882,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_308586_7077,gz,weak,train,8.234192653326843,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_308734_1001,gz,none,train,7.895680544827407,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_308973_4979,gz,weak,train,8.62362307173384,,False,False,,,False,True
+gz_8000_30922_18,gz,strong,train,9.676958268051697,,False,False,,no GALEX NUV image,False,False
+gz_8000_309385_2590,gz,weak,train,17.625898870966125,,False,False,,,False,True
+gz_8000_309397_2414,gz,weak,train,20.875791216566846,,False,False,,,False,True
+gz_8000_309411_4265,gz,none,train,8.067163112726243,,False,False,,,False,True
+gz_8000_309449_4815,gz,none,train,14.081741978231427,,False,False,,no GALEX NUV image,False,False
+gz_8000_309686_1979,gz,strong,train,15.662238700365418,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_310121_1136,gz,weak,test,15.034704620812594,,False,False,,,False,True
+gz_8000_310462_1831,gz,weak,test,20.377446221809844,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_310790_54,gz,weak,train,11.086955554827806,,False,False,,,False,True
+gz_8000_310920_2547,gz,none,train,11.52448620069045,,False,False,,,False,True
+gz_8000_31107_3934,gz,none,train,8.504143038302324,,False,False,,,False,True
+gz_8000_311456_2014,gz,none,train,8.130398811401495,,False,False,,,False,True
+gz_8000_311497_1434,gz,none,train,9.066694212386533,,False,False,,,False,True
+gz_8000_311526_4439,gz,none,train,8.404155465020764,,False,False,,,False,True
+gz_8000_311555_770,gz,none,test,7.644130172769871,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_311703_4461,gz,weak,test,8.025226636214665,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_311704_1355,gz,none,train,8.675522882298926,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_312359_973,gz,weak,train,8.192325118223913,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_312537_2727,gz,none,train,9.118821905066385,,False,False,,,False,True
+gz_8000_314407_4558,gz,weak,train,7.848139811832718,,False,False,,poor NUV image (no detection),False,False
+gz_8000_314585_2797,gz,strong,train,14.357904944513027,,False,False,,,False,True
+gz_8000_314828_2571,gz,none,train,8.858539032616225,,False,False,,,False,True
+gz_8000_315099_2278,gz,strong,train,11.118006481172163,,False,False,,,False,True
+gz_8000_315118_229,gz,weak,train,7.5470364907705445,,False,False,,no GALEX NUV image,False,False
+gz_8000_315179_3891,gz,strong,train,7.673779408787382,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_315198_4230,gz,none,train,14.251309143991918,,False,False,,,False,True
+gz_8000_31540_4177,gz,none,train,7.811692557718624,,False,False,,,False,True
+gz_8000_315844_2366,gz,weak,train,13.880110484547366,,False,False,,,False,True
+gz_8000_315890_1674,gz,none,train,19.020165470210884,,False,False,,,False,True
+gz_8000_315942_1631,gz,none,train,8.944854400679915,,False,False,,,False,True
+gz_8000_315962_2080,gz,strong,test,7.564983539918426,,False,False,,,False,True
+gz_8000_316011_1814,gz,none,train,8.204381786651386,,False,False,,,False,True
+gz_8000_31602_2437,gz,strong,train,11.026158357710717,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_316105_4199,gz,none,train,8.009773601927781,,False,False,,,False,True
+gz_8000_316163_4232,gz,strong,test,20.391888974726186,,False,False,,,False,True
+gz_8000_316244_4624,gz,none,train,13.183894431279397,,False,False,,no GALEX NUV image,False,False
+gz_8000_316257_1632,gz,strong,train,13.362117172514925,,False,False,,no GALEX NUV image,False,False
+gz_8000_316591_736,gz,none,train,7.811175070280347,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_31679_4822,gz,none,train,8.946559740683128,,False,False,,no GALEX NUV image,False,False
+gz_8000_31712_2741,gz,weak,train,9.124760011546806,,False,False,,,False,True
+gz_8000_31723_4541,gz,weak,train,13.43340786675818,,False,False,,,False,True
+gz_8000_31727_6176,gz,none,train,26.294052050536678,,False,False,,,False,True
+gz_8000_317428_4804,gz,weak,train,9.198453869187066,,False,False,,,False,True
+gz_8000_317564_4864,gz,weak,test,21.67111212244919,,False,False,,,False,True
+gz_8000_317596_580,gz,weak,train,9.961093707666022,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_317667_4601,gz,strong,train,23.645163191616167,,False,False,,,False,True
+gz_8000_317668_1983,gz,none,train,39.60051677604183,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_317671_5132,gz,strong,train,8.925629054373822,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_317695_5392,gz,weak,train,22.45375629709819,,False,False,,no GALEX NUV image,False,False
+gz_8000_317905_2088,gz,strong,test,7.715044303533127,0.6899281144142151,False,False,,no GALEX NUV image,False,False
+gz_8000_318196_5057,gz,weak,train,18.219062633193282,,False,False,,,False,True
+gz_8000_318642_1224,gz,none,train,8.791315375911227,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_318650_4702,gz,none,train,16.837113305708296,,False,False,,,False,True
+gz_8000_318764_4267,gz,none,train,8.841982610211998,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_318842_339,gz,weak,train,14.876366173658404,,False,False,,,False,True
+gz_8000_318856_4604,gz,weak,train,8.649278547320975,,False,False,,no GALEX NUV image,False,False
+gz_8000_318954_3130,gz,strong,train,7.500079400954842,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_319017_872,gz,none,train,8.359704579304445,,False,False,,,False,True
+gz_8000_319046_2636,gz,none,train,7.604190117627793,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_319100_4344,gz,weak,test,12.92585375297428,,False,False,,,False,True
+gz_8000_319476_1958,gz,none,train,7.861967860184571,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_319518_5680,gz,none,train,7.676319772777035,,False,False,,,False,True
+gz_8000_319725_1838,gz,strong,train,8.571632914957224,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_320193_1145,gz,none,train,8.409730815026919,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_320247_4875,gz,none,train,7.677371247297447,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_320282_3069,gz,none,train,26.294052050536678,,False,False,,,False,True
+gz_8000_320374_558,gz,weak,train,10.041048678575937,,False,False,,,False,True
+gz_8000_320423_1773,gz,strong,test,14.075989569545271,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_320485_569,gz,strong,test,7.580490213040524,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_320859_64,gz,strong,train,10.152226256741887,,False,False,,,False,True
+gz_8000_320955_2550,gz,none,train,8.728858433850826,,False,False,,,False,True
+gz_8000_321132_4359,gz,strong,train,23.583911668886245,,False,False,,,False,True
+gz_8000_321635_2538,gz,weak,train,8.397588997412138,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_321809_2621,gz,none,test,7.52299033923469,,False,False,,,False,True
+gz_8000_322222_4724,gz,none,test,7.948741609544898,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_322248_1173,gz,none,train,7.821967346101117,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_322723_1711,gz,none,train,9.486967253923162,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_32298_3735,gz,weak,train,10.507172571791008,,False,False,,no GALEX NUV image,False,False
+gz_8000_323137_1998,gz,none,train,7.995264518473707,,False,False,,,False,True
+gz_8000_323165_48,gz,none,train,7.569697192449612,,False,False,,,False,True
+gz_8000_323363_3307,gz,weak,train,16.367544360259977,0.8328236937522888,False,False,,,False,True
+gz_8000_323717_4655,gz,none,train,7.513772361594344,,False,False,,,False,True
+gz_8000_324400_4252,gz,weak,train,13.338320993301764,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_324423_3426,gz,strong,test,16.761553853658775,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_324446_8301,gz,none,train,9.213131788693023,,False,False,,,False,True
+gz_8000_325113_2859,gz,strong,train,12.997356276927924,0.745151698589325,False,False,,,False,True
+gz_8000_325116_1212,gz,weak,test,19.22731952980396,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_325178_1044,gz,none,train,8.457805927879091,,False,False,,no GALEX NUV image,False,False
+gz_8000_325444_402,gz,strong,train,19.18295896265281,,False,False,,,False,True
+gz_8000_329462_1676,gz,weak,test,7.532079473109542,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_32958_1553,gz,none,test,28.06333012469484,,False,False,,,False,True
+gz_8000_32963_4889,gz,none,train,8.902439462071431,,False,False,,,False,True
+gz_8000_32977_2131,gz,weak,train,8.205219536659673,,False,False,,,False,True
+gz_8000_329929_734,gz,weak,train,8.766850856558397,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_330181_5749,gz,strong,train,8.337321195733459,0.8278688788414001,False,False,,,False,True
+gz_8000_330504_2398,gz,weak,train,7.857619446249506,,False,False,,,False,True
+gz_8000_330551_487,gz,strong,train,8.352301988754741,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_333742_4683,gz,none,train,7.710479307893295,,False,False,,,False,True
+gz_8000_334555_2584,gz,none,train,25.896677745629724,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_334672_3604,gz,strong,train,8.824621542092093,,False,False,,,False,True
+gz_8000_33470_5358,gz,none,test,13.276568273440152,,False,False,,,False,True
+gz_8000_335919_6100,gz,strong,train,21.279649526170875,,False,False,,,False,True
+gz_8000_340346_4468,gz,weak,train,9.521946289371064,,False,False,,,False,True
+gz_8000_34101_3591,gz,none,train,10.666173781399657,,False,False,,,False,True
+gz_8000_341325_1706,gz,none,train,12.005442844586243,,False,False,,,False,True
+gz_8000_341719_1645,gz,weak,train,17.580566366449133,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_34180_868,gz,strong,train,10.803996458087749,,False,False,,,False,True
+gz_8000_34255_11306,gz,weak,train,9.801346452728936,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_346902_2383,gz,strong,train,8.622328553523122,,False,False,,,False,True
+gz_8000_34703_1732,gz,weak,train,28.862979419414557,,False,False,,,False,True
+gz_8000_34747_4943,gz,none,train,7.576886026128902,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_350697_6137,gz,none,train,9.384343997676254,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_354250_2010,gz,weak,train,9.659847460244032,,False,False,,,False,True
+gz_8000_35448_5506,gz,weak,train,7.713810566094494,,False,False,,,False,True
+gz_8000_355368_3599,gz,weak,train,9.58175423053168,,False,False,,,False,True
+gz_8000_36033_1867,gz,weak,train,7.71887253292242,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_360703_2063,gz,none,train,7.6851106267755585,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_36097_4889,gz,none,train,7.669172709321531,,False,False,,,False,True
+gz_8000_361897_4353,gz,weak,train,8.937975523674343,,False,False,,,False,True
+gz_8000_36642_4714,gz,strong,train,7.758040645512503,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_36772_2532,gz,none,train,7.682991489453563,,False,False,,,False,True
+gz_8000_36795_1796,gz,none,train,10.472288130027593,,False,False,,,False,True
+gz_8000_371894_5575,gz,strong,train,25.896677745629724,,False,False,,no GALEX NUV image,False,False
+gz_8000_37380_2396,gz,none,test,8.36995339444527,,False,False,,no GALEX NUV image,False,False
+gz_8000_37393_843,gz,none,train,8.631948809549229,,False,False,,,False,True
+gz_8000_37438_6618,gz,none,train,13.024337124542274,,False,False,,,False,True
+gz_8000_374911_2185,gz,none,train,7.705050506542873,,False,False,,,False,True
+gz_8000_377172_1160,gz,none,test,8.586288772461351,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_377581_365,gz,strong,train,22.78563222850204,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_382197_2080,gz,strong,train,9.473723207303909,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_386202_1569,gz,none,train,12.693431252545667,,False,False,,no GALEX NUV image,False,False
+gz_8000_38667_3847,gz,weak,train,12.40379150443411,,False,False,,,False,True
+gz_8000_38752_149,gz,strong,train,12.34878230973646,,False,False,,,False,True
+gz_8000_38803_3412,gz,weak,test,9.600784410079175,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_391248_1244,gz,none,train,7.787497082773251,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_391985_845,gz,none,train,9.001287540413998,,False,False,,,False,True
+gz_8000_39325_4161,gz,weak,train,8.465486428695428,,False,False,,,False,True
+gz_8000_393424_380,gz,strong,train,7.724985955240654,,False,False,,no GALEX NUV image,False,False
+gz_8000_396245_2099,gz,none,train,7.672170702274994,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_396692_1158,gz,weak,train,12.683881668292676,,False,False,,,False,True
+gz_8000_396768_3576,gz,strong,train,25.896677745629724,,False,False,,no GALEX NUV image,False,False
+gz_8000_399081_610,gz,weak,train,7.6013973066004725,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_39990_2037,gz,weak,test,9.003273622185942,,False,False,,no GALEX NUV image,False,False
+gz_8000_40019_1313,gz,weak,train,10.507903007282504,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_400609_259,gz,strong,test,27.72648204617816,,False,False,,,False,True
+gz_8000_40188_1095,gz,none,test,10.282393931039424,,False,False,,,False,True
+gz_8000_40244_2912,gz,none,train,35.202303279204386,,False,False,,,False,True
+gz_8000_403448_2946,gz,none,train,7.607632013301998,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_40704_78,gz,weak,train,13.672969691579977,,False,False,,,False,True
+gz_8000_40712_3324,gz,weak,train,9.830932783566036,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_40743_2714,gz,weak,train,7.976315615777131,,False,False,,,False,True
+gz_8000_40800_2023,gz,weak,train,13.99712295179292,,False,False,,,False,True
+gz_8000_40819_6271,gz,none,train,8.990271835965622,,False,False,,no GALEX NUV image,False,False
+gz_8000_409012_3363,gz,none,train,8.18579748322169,0.8995973467826843,False,False,,,False,True
+gz_8000_40938_2546,gz,none,train,16.09619584224921,,False,False,,,False,True
+gz_8000_410195_2987,gz,none,train,13.167575281053347,0.9756574630737305,False,False,,,False,True
+gz_8000_411759_3492,gz,weak,train,10.401219216471723,0.7175220251083374,False,False,,poor NUV image (no detection),False,False
+gz_8000_413070_4030,gz,weak,train,8.316861871855949,,False,False,,,False,True
+gz_8000_41469_5101,gz,weak,train,9.117227696834886,,False,False,,,False,True
+gz_8000_41487_383,gz,none,train,7.814954763911345,,False,False,,,False,True
+gz_8000_41536_2086,gz,strong,train,8.260095801241027,,False,False,,no GALEX NUV image,False,False
+gz_8000_415521_7437,gz,weak,train,17.72288121353822,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_41612_2674,gz,weak,train,8.423722625801949,,False,False,,,False,True
+gz_8000_418234_1597,gz,strong,test,9.096960741660789,,False,False,,,False,True
+gz_8000_418807_3385,gz,weak,train,13.289001806304544,,False,False,,,False,True
+gz_8000_420507_3488,gz,none,train,7.729301472295591,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_42142_394,gz,strong,train,15.895255640599117,,False,False,,,False,True
+gz_8000_42223_1138,gz,none,train,7.74266211494091,,False,False,,,False,True
+gz_8000_42247_1854,gz,strong,train,7.759103081289521,,False,False,,,False,True
+gz_8000_42252_6306,gz,none,train,9.715157580616342,,False,False,,,False,True
+gz_8000_423779_4877,gz,strong,train,8.424004532659277,0.5780742764472961,False,False,,,False,True
+gz_8000_42812_4681,gz,none,train,16.978717015276693,,False,False,,,False,True
+gz_8000_42947_3748,gz,none,train,7.981192637035644,,False,False,,,False,True
+gz_8000_42968_2044,gz,none,train,9.046647625927989,,False,False,,,False,True
+gz_8000_43080_3889,gz,weak,train,8.91654248382501,,False,False,,poor NUV image (no detection),False,False
+gz_8000_431137_1089,gz,none,train,8.545914784222633,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_433782_1918,gz,weak,train,10.905606699949551,,False,False,,,False,True
+gz_8000_434483_4221,gz,none,train,9.231259951359105,0.861171305179596,False,False,,,False,True
+gz_8000_43509_1474,gz,strong,train,9.659043047555647,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_435283_1449,gz,none,train,12.00715644748046,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_43601_6552,gz,none,train,8.521202227182334,,False,False,,,False,True
+gz_8000_43623_480,gz,weak,train,8.329256992695683,,False,False,,,False,True
+gz_8000_43698_923,gz,none,train,10.588074736949878,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_43704_4765,gz,weak,train,7.684936786264136,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_43746_783,gz,none,test,8.867749414715565,,False,False,,,False,True
+gz_8000_438034_3899,gz,none,test,9.804146480744931,,False,False,,,False,True
+gz_8000_439265_3704,gz,none,train,9.925182746045651,0.7098599076271057,False,False,,,False,True
+gz_8000_442192_624,gz,weak,train,8.951633883267505,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_442639_6,gz,strong,train,19.020165470210884,,False,False,,,False,True
+gz_8000_44273_23,gz,weak,train,7.884262881648145,,False,False,,,False,True
+gz_8000_44437_1975,gz,none,train,8.563947176839935,,False,False,,,False,True
+gz_8000_444707_2386,gz,weak,train,9.762457386601893,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_444762_1691,gz,weak,train,8.196830676949078,,False,False,,,False,True
+gz_8000_444873_1909,gz,weak,train,11.567337825941891,,False,False,,,False,True
+gz_8000_446126_4045,gz,none,train,12.74365913021499,,False,False,,,False,True
+gz_8000_446622_3726,gz,weak,test,21.028519473018562,,False,False,,,False,True
+gz_8000_447524_2993,gz,none,train,9.866795351765079,,False,False,,,False,True
+gz_8000_448060_2008,gz,none,train,8.417599089619664,,False,False,,,False,True
+gz_8000_448209_3314,gz,strong,train,8.284385578279016,,False,False,,,False,True
+gz_8000_44989_4349,gz,none,test,7.81127031910223,,False,False,,,False,True
+gz_8000_45015_3669,gz,none,train,8.264930482053654,,False,False,,,False,True
+gz_8000_45078_3512,gz,weak,train,9.075900265833873,,False,False,,,False,True
+gz_8000_45239_1430,gz,none,train,9.106560826768892,,False,False,,no GALEX NUV image,False,False
+gz_8000_457002_396,gz,none,train,12.945025434974148,,False,False,,,False,True
+gz_8000_45775_2170,gz,weak,train,8.957516778666413,,False,False,,,False,True
+gz_8000_45785_36,gz,weak,train,23.26062746531189,,False,False,,,False,True
+gz_8000_45833_4495,gz,weak,train,15.594016281528162,,False,False,,,False,True
+gz_8000_458754_1809,gz,none,test,20.800506624047642,0.8284003734588623,False,False,,,False,True
+gz_8000_45908_991,gz,none,test,8.065886865783266,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_45961_688,gz,weak,train,10.946510223738319,,False,False,,no GALEX NUV image,False,False
+gz_8000_460328_2446,gz,strong,test,8.932085086119844,,False,False,,,False,True
+gz_8000_462764_356,gz,weak,test,8.163809454713133,,False,False,,,False,True
+gz_8000_46414_5006,gz,none,train,10.058370772045826,,False,False,,,False,True
+gz_8000_46512_1327,gz,weak,train,8.55161300342136,,False,False,,,False,True
+gz_8000_465237_3201,gz,none,train,7.763905729154008,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_465630_4707,gz,none,train,7.942276643005109,,False,False,,,False,True
+gz_8000_466170_2100,gz,none,train,9.221465442691997,,False,False,,,False,True
+gz_8000_46656_2534,gz,none,train,7.859685854419952,,False,False,,,False,True
+gz_8000_466912_1581,gz,none,train,8.902789584079162,,False,False,,,False,True
+gz_8000_467886_2100,gz,weak,train,8.169579562207293,,False,False,,no GALEX NUV image,False,False
+gz_8000_468849_3122,gz,weak,test,8.577710155267265,,False,False,,,False,True
+gz_8000_47148_283,gz,weak,train,8.082453439489871,,False,False,,,False,True
+gz_8000_47199_1398,gz,weak,train,8.136114768419219,,False,False,,,False,True
+gz_8000_473556_1249,gz,none,train,8.28970450374051,0.9574236273765564,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_47362_1626,gz,none,test,8.047380147546514,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_47362_2575,gz,none,train,8.358426886426514,,False,False,,,False,True
+gz_8000_475159_2184,gz,strong,test,8.741067508821299,,False,False,,no GALEX NUV image,False,False
+gz_8000_476574_4339,gz,none,train,8.839578589053069,,False,False,,,False,True
+gz_8000_478308_4525,gz,none,test,7.569667342099578,,False,False,,,False,True
+gz_8000_478499_1450,gz,none,train,15.51880347730875,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_47897_3152,gz,none,train,8.809143841237514,,False,False,,poor NUV image (no detection),False,False
+gz_8000_479103_3406,gz,none,train,8.45480906356187,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_48041_2185,gz,weak,train,8.907732490834734,,False,False,,no GALEX NUV image,False,False
+gz_8000_48637_1260,gz,weak,train,12.731741231899203,,False,False,,,False,True
+gz_8000_488105_3640,gz,none,train,7.63016981370868,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_48827_2957,gz,strong,train,19.928734287661303,,False,False,,,False,True
+gz_8000_488680_2872,gz,weak,train,8.903444549978442,,False,False,,,False,True
+gz_8000_48935_356,gz,strong,train,17.7705490530748,,False,False,,,False,True
+gz_8000_49489_2215,gz,strong,train,9.618316970888698,,False,False,,,False,True
+gz_8000_49514_2438,gz,weak,test,14.938204483373354,,False,False,,,False,True
+gz_8000_496413_3325,gz,none,train,8.316067530510141,,False,False,,,False,True
+gz_8000_496837_4458,gz,strong,test,17.90926605866104,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_501358_3375,gz,weak,train,25.067040829548986,0.5342939496040344,False,False,,,False,True
+gz_8000_501998_2357,gz,weak,train,15.195412036082427,,False,False,,,False,True
+gz_8000_50381_3646,gz,weak,train,7.507995438951266,,False,False,,,False,True
+gz_8000_50412_277,gz,weak,train,8.366926865464917,,False,False,,,False,True
+gz_8000_506319_3194,gz,none,train,10.075551211006594,0.8999676704406738,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_509282_3852,gz,none,train,8.012872907024285,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_51009_3886,gz,none,train,26.294052050536678,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_51013_2476,gz,none,train,24.00999845006838,,False,False,,,False,True
+gz_8000_51132_5863,gz,weak,train,7.640502400981544,,False,False,,,False,True
+gz_8000_51228_3174,gz,none,train,8.314111633854477,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_51809_4256,gz,none,train,7.731934209756128,,False,False,,,False,True
+gz_8000_52551_1604,gz,weak,train,11.989988135504161,,False,False,,,False,True
+gz_8000_52607_5794,gz,none,train,8.270024235341287,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_52685_2876,gz,weak,train,16.78761462506432,,False,False,,,False,True
+gz_8000_53293_365,gz,strong,train,10.31373233237976,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_54331_3827,gz,weak,test,8.505996382532997,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_54920_545,gz,weak,train,8.319189892599088,,False,False,,,False,True
+gz_8000_54990_3083,gz,weak,test,7.544563881082419,,False,False,,no GALEX NUV image,False,False
+gz_8000_55073_4154,gz,weak,train,12.256175199319554,,False,False,,,False,True
+gz_8000_55798_1791,gz,none,train,7.527383117025407,,False,False,,no GALEX NUV image,False,False
+gz_8000_55915_1479,gz,weak,test,16.182333163454498,,False,False,,,False,True
+gz_8000_56416_3553,gz,strong,train,10.890020723608417,,False,False,,poor NUV image (no detection),False,False
+gz_8000_56450_3210,gz,none,train,7.925081296072621,,False,False,,,False,True
+gz_8000_56463_2995,gz,strong,test,8.354410780881716,,False,False,,,False,True
+gz_8000_56603_4149,gz,none,train,9.7378490798197,,False,False,,no GALEX NUV image,False,False
+gz_8000_57236_3057,gz,weak,train,8.194769854263534,,False,False,,no GALEX NUV image,False,False
+gz_8000_57272_4349,gz,weak,train,10.510253532118835,,False,False,,,False,True
+gz_8000_57280_211,gz,weak,train,7.5959138213667625,,False,False,,,False,True
+gz_8000_57447_3665,gz,none,train,8.082927275404291,,False,False,,,False,True
+gz_8000_57544_3737,gz,none,train,8.209205831011392,,False,False,,,False,True
+gz_8000_57573_829,gz,strong,test,11.134341762059982,,False,False,,no GALEX NUV image,False,False
+gz_8000_58092_1236,gz,weak,train,8.286510805956581,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_58097_1602,gz,none,train,11.533025156053494,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_58187_2416,gz,none,test,18.617321974228204,,False,False,,,False,True
+gz_8000_58205_547,gz,weak,train,13.1317896939429,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_58307_2018,gz,none,train,8.31277907887533,,False,False,,,False,True
+gz_8000_58949_1274,gz,strong,train,8.011399486005837,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_58950_1201,gz,none,test,8.104606501976459,,False,False,,,False,True
+gz_8000_59062_1841,gz,none,train,10.438523782779336,,False,False,,poor NUV image (no detection),False,False
+gz_8000_59143_2690,gz,none,test,7.520999261454897,,False,False,,no GALEX NUV image,False,False
+gz_8000_59213_343,gz,strong,test,31.48383061140889,,False,False,,no GALEX NUV image,False,False
+gz_8000_60693_2555,gz,strong,train,10.381796589981567,,False,False,,,False,True
+gz_8000_60757_1394,gz,weak,train,8.33053023741208,,False,False,,,False,True
+gz_8000_60774_1141,gz,none,train,8.112591153780466,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_61341_4079,gz,none,train,9.331743272972062,,False,False,,,False,True
+gz_8000_61532_657,gz,weak,train,8.403371264892165,,False,False,,,False,True
+gz_8000_61641_2121,gz,weak,test,8.41326350494464,,False,False,,,False,True
+gz_8000_61663_3631,gz,strong,train,11.184999487966438,,False,False,,,False,True
+gz_8000_61683_2145,gz,strong,train,7.826224100164393,,False,False,,no GALEX NUV image,False,False
+gz_8000_62179_4,gz,none,train,7.600970130040037,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_62182_4903,gz,none,train,8.136439444143832,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_62319_3417,gz,strong,train,11.321416304375695,,False,False,,,False,True
+gz_8000_62378_3566,gz,none,test,9.001600279034804,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_62431_1946,gz,weak,train,10.466165950982106,,False,False,,,False,True
+gz_8000_62436_3415,gz,none,train,8.744802332158363,,False,False,,,False,True
+gz_8000_62532_693,gz,weak,train,11.955013444206667,,False,False,,no GALEX NUV image,False,False
+gz_8000_62542_4928,gz,none,train,10.670240884145308,,False,False,,no GALEX NUV image,False,False
+gz_8000_63250_2951,gz,weak,train,8.667542051717838,,False,False,,,False,True
+gz_8000_63260_2694,gz,none,train,8.272965688082143,,False,False,,,False,True
+gz_8000_63282_2167,gz,weak,train,8.772491859856487,,False,False,,,False,True
+gz_8000_63322_1432,gz,strong,train,8.404246069427131,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_63921_1579,gz,weak,train,12.95063644576836,,False,False,,,False,True
+gz_8000_64124_2600,gz,none,train,7.659854279523509,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_64155_3432,gz,strong,train,8.180611760716804,,False,False,,,False,True
+gz_8000_64834_370,gz,none,train,9.829220216382641,,False,False,,,False,True
+gz_8000_65637_1005,gz,none,train,7.627869488116743,,False,False,,,False,True
+gz_8000_65638_2766,gz,none,train,11.50975181012516,,False,False,,,False,True
+gz_8000_65770_328,gz,none,test,14.838301734760623,,False,False,,,False,True
+gz_8000_65890_4003,gz,none,test,7.956241347495653,,False,False,,,False,True
+gz_8000_65930_3402,gz,none,test,7.815682584720507,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_66530_1499,gz,none,train,8.229331502243825,,False,False,,,False,True
+gz_8000_66711_481,gz,weak,test,7.994484057193993,,False,False,,,False,True
+gz_8000_66764_2252,gz,strong,train,8.648419323838707,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_67320_977,gz,strong,train,8.240711286357172,,False,False,,,False,True
+gz_8000_67487_1187,gz,strong,test,9.894435711978684,,False,False,,,False,True
+gz_8000_67526_2701,gz,none,train,7.581917498553779,,False,False,,,False,True
+gz_8000_67605_857,gz,none,train,13.180573076959028,,False,False,,,False,True
+gz_8000_67632_1630,gz,weak,train,9.313949599045875,,False,False,,,False,True
+gz_8000_67699_1858,gz,none,train,9.36697034143892,,False,False,,no GALEX NUV image,False,False
+gz_8000_68505_1575,gz,strong,train,8.691708271270247,,False,False,,,False,True
+gz_8000_69203_4039,gz,strong,train,14.52566837789872,,False,False,,,False,True
+gz_8000_69363_186,gz,none,train,14.543482284183069,,False,False,,,False,True
+gz_8000_69445_941,gz,none,train,9.517556354374578,,False,False,,poor NUV image (no detection),False,False
+gz_8000_70034_3209,gz,none,train,8.136318899105891,,False,False,,,False,True
+gz_8000_70097_3474,gz,strong,test,10.187431471851946,,False,False,,,False,True
+gz_8000_70125_3090,gz,none,train,9.05831541241729,,False,False,,,False,True
+gz_8000_70131_3116,gz,none,test,12.78745989072863,,False,False,,,False,True
+gz_8000_70215_1764,gz,weak,test,15.091875326338702,,False,False,,,False,True
+gz_8000_70862_4366,gz,strong,test,8.327253658480902,,False,False,,,False,True
+gz_8000_70899_866,gz,none,train,8.847486194731998,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_70919_1092,gz,strong,test,17.482580535871442,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_71008_4428,gz,strong,train,8.096064481316102,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_71097_2509,gz,weak,train,8.659713261350252,,False,False,,,False,True
+gz_8000_71231_513,gz,none,train,7.697170433332067,,False,False,,no GALEX NUV image,False,False
+gz_8000_71762_1848,gz,none,train,10.449711924979038,,False,False,,no GALEX NUV image,False,False
+gz_8000_71905_3111,gz,weak,test,7.8416912863026225,,False,False,,,False,True
+gz_8000_73016_45,gz,strong,train,9.734545738937763,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_73789_773,gz,weak,test,10.159468520484099,,False,False,,,False,True
+gz_8000_73825_119,gz,none,train,9.960267383919234,,False,False,,,False,True
+gz_8000_73858_2988,gz,none,train,8.403880018373943,,False,False,,,False,True
+gz_8000_74462_3281,gz,none,train,9.33761643177321,,False,False,,,False,True
+gz_8000_74551_1181,gz,weak,train,9.246062956953054,,False,False,,no GALEX NUV image,False,False
+gz_8000_74571_4573,gz,none,test,25.896677745629724,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8000_74622_3204,gz,weak,test,12.0624138111137,,False,False,,,False,True
+gz_8000_74624_5072,gz,weak,train,10.803218560911612,,False,False,,,False,True
+gz_8000_75376_3696,gz,none,train,17.428997598507557,,False,False,,,False,True
+gz_8000_75545_564,gz,none,train,9.308282811084478,,False,False,,,False,True
+gz_8000_75579_285,gz,none,train,8.750355014615259,,False,False,,,False,True
+gz_8000_75670_2111,gz,strong,train,9.46835266330994,,False,False,,,False,True
+gz_8000_76351_362,gz,weak,train,7.6492091273985565,,False,False,,,False,True
+gz_8000_76536_518,gz,none,train,8.623761122733516,,False,False,,,False,True
+gz_8000_77244_3256,gz,strong,train,19.703715987427735,,False,False,,,False,True
+gz_8000_77396_221,gz,weak,train,8.329685746626398,,False,False,,,False,True
+gz_8000_77434_1997,gz,none,train,9.007569764270295,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_77524_4234,gz,none,train,14.106524242026751,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_77606_5184,gz,none,train,7.758713231602293,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_78272_499,gz,weak,train,8.025359440293448,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_78312_3564,gz,weak,test,7.827129244349175,,False,False,,,False,True
+gz_8000_79120_2999,gz,strong,train,11.45131361495647,,False,False,,,False,True
+gz_8000_79176_2175,gz,none,train,7.995569617207863,,False,False,,,False,True
+gz_8000_79225_63,gz,none,train,21.918847343293994,,False,False,,,False,True
+gz_8000_79395_316,gz,strong,train,9.51766971740391,,False,False,,,False,True
+gz_8000_79402_4096,gz,strong,train,9.684224965896354,,False,False,,,False,True
+gz_8000_80105_4684,gz,strong,train,7.835187836001982,,False,False,,,False,True
+gz_8000_80160_516,gz,none,train,8.850298424704189,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_80215_1450,gz,none,train,15.760253542679596,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_80271_2212,gz,none,train,12.685920789256393,,False,False,,,False,True
+gz_8000_80968_2977,gz,none,test,11.963073244221897,,False,False,,,False,True
+gz_8000_81040_682,gz,none,train,8.541236331931087,,False,False,,,False,True
+gz_8000_81048_3554,gz,weak,train,26.294052050536678,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_81129_2247,gz,none,train,8.477285380004215,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_81235_5040,gz,strong,train,7.940295800753411,,False,False,,,False,True
+gz_8000_81280_1107,gz,weak,train,9.019654644593336,,False,False,,,False,True
+gz_8000_81343_1237,gz,none,test,7.97125574069299,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_82003_4171,gz,none,train,11.256433761469465,,False,False,,,False,True
+gz_8000_82065_2275,gz,strong,test,10.22409882743265,,False,False,,,False,True
+gz_8000_82111_3369,gz,strong,train,7.574335224167001,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_82251_3854,gz,strong,train,16.358573736676018,,False,False,,,False,True
+gz_8000_82997_4441,gz,weak,train,8.174596825463375,,False,False,,,False,True
+gz_8000_83047_4054,gz,strong,train,16.318332554950402,,False,False,,,False,True
+gz_8000_83881_2260,gz,none,test,8.46897547609562,,False,False,,,False,True
+gz_8000_83997_2543,gz,weak,train,9.094303562770941,,False,False,,,False,True
+gz_8000_84183_2105,gz,none,train,7.560026158745447,,False,False,,,False,True
+gz_8000_84191_1265,gz,weak,train,7.822593981059393,,False,False,,,False,True
+gz_8000_84191_466,gz,strong,train,8.405086945314622,,False,False,,,False,True
+gz_8000_85148_933,gz,none,train,12.388615129313497,,False,False,,,False,True
+gz_8000_85761_2980,gz,weak,test,10.486019129438656,,False,False,,,False,True
+gz_8000_85828_2039,gz,strong,train,10.222420664128414,,False,False,,,False,True
+gz_8000_85961_2659,gz,none,train,8.140994246644775,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_86975_3034,gz,none,train,18.837118211481503,,False,False,,,False,True
+gz_8000_86983_4302,gz,strong,train,8.626641939018562,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_87065_2919,gz,none,train,7.741663152435082,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_88067_2785,gz,none,train,7.647593805386652,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_88075_3938,gz,strong,train,22.3072098719928,,False,False,,,False,True
+gz_8000_88731_5233,gz,none,train,11.588186334060826,,False,False,,,False,True
+gz_8000_88745_2559,gz,weak,train,9.146281324407935,,False,False,,,False,True
+gz_8000_88759_5690,gz,strong,train,11.098629657379204,,False,False,,,False,True
+gz_8000_88837_991,gz,weak,test,15.108087397633259,,False,False,,,False,True
+gz_8000_88878_815,gz,none,test,9.164358434029026,,False,False,,,False,True
+gz_8000_89747_942,gz,none,train,7.826184796828562,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_89940_2764,gz,none,train,9.589338336872526,,False,False,,,False,True
+gz_8000_90678_4118,gz,none,train,12.763772303669963,,False,False,,,False,True
+gz_8000_90833_1994,gz,strong,test,12.974150699152109,,False,False,,,False,True
+gz_8000_90918_374,gz,weak,train,8.34597463423271,,False,False,,,False,True
+gz_8000_91683_4442,gz,strong,train,16.483839835317543,,False,False,,,False,True
+gz_8000_91703_904,gz,none,train,8.073809039372437,,False,False,,,False,True
+gz_8000_91839_5133,gz,weak,train,9.50816117659837,,False,False,,,False,True
+gz_8000_91890_1154,gz,strong,train,8.104820003260686,,False,False,,poor NUV image (no detection),False,False
+gz_8000_91948_2817,gz,none,train,11.133354819832013,,False,False,,,False,True
+gz_8000_91950_4272,gz,none,train,7.653399941018372,,False,False,,,False,True
+gz_8000_91976_2327,gz,none,test,8.301770165815984,,False,False,,noise: peak < 10 sigma,False,False
+gz_8000_92737_2956,gz,weak,train,7.86556147218789,,False,False,,,False,True
+gz_8000_92740_4231,gz,none,train,8.893496043623626,,False,False,,,False,True
+gz_8000_92919_198,gz,weak,train,9.013072317568215,,False,False,,,False,True
+gz_8000_93026_4549,gz,none,train,13.137456219570936,,False,False,,no GALEX NUV image,False,False
+gz_8000_93646_481,gz,weak,train,7.772360389000424,,False,False,,interacting: bright companion inside the crop,False,False
+gz_8000_93734_6100,gz,none,train,8.170295374819116,,False,False,,,False,True
+gz_8000_93973_4764,gz,weak,train,7.955728845993436,,False,False,,,False,True
+gz_8000_94734_481,gz,strong,train,8.374328779102905,,False,False,,,False,True
+gz_8000_94847_3708,gz,strong,train,8.429307672422148,,False,False,,,False,True
+gz_8000_96008_4007,gz,none,train,9.112599857986996,,False,False,,,False,True
+gz_8000_96023_3063,gz,none,train,15.321883499563935,,False,False,,,False,True
+gz_8000_97100_5787,gz,strong,train,12.08190249841339,,False,False,,no GALEX NUV image,False,False
+gz_8000_97974_1038,gz,weak,train,8.43500325479994,,False,False,,,False,True
+gz_8000_98096_5243,gz,none,test,15.19138490532175,,False,False,,no GALEX NUV image,False,False
+gz_8000_98763_380,gz,weak,train,8.119278306693658,,False,False,,,False,True
+gz_8000_98965_2326,gz,strong,train,7.713505560889651,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_99120_2645,gz,weak,test,10.935772727307482,,False,False,,,False,True
+gz_8000_99806_4881,gz,weak,test,7.7646186733905385,,False,False,,,False,True
+gz_8000_99891_3511,gz,strong,train,13.821643120862635,,False,False,,,False,True
+gz_8001_509606_2771,gz,none,train,8.347274213991087,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8001_518067_2669,gz,weak,test,8.79641443588879,0.9256158471107483,False,False,,,False,True
+gz_8001_518196_1904,gz,weak,train,8.271611251223119,0.8166402578353882,False,False,,,False,True
+gz_8001_519552_2301,gz,weak,test,15.695582454408752,0.513990044593811,False,False,,no GALEX NUV image,False,False
+gz_8001_521654_713,gz,weak,train,9.373241078468617,0.7068982124328613,False,False,,,False,True
+gz_8001_521974_3654,gz,strong,train,14.410973833451301,0.680252730846405,False,False,,,False,True
+gz_8001_525116_4483,gz,strong,train,14.721948572567534,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8001_525320_4242,gz,none,test,8.265315607327153,0.7425613403320312,False,False,,,False,True
+gz_8001_525440_168,gz,none,train,9.978668732881392,0.9404977560043335,False,False,,,False,True
+gz_8001_525587_154,gz,weak,train,8.571300924560015,0.7087574005126953,False,False,,,False,True
+gz_8001_526475_1474,gz,none,train,8.731149809787297,0.7948743104934692,False,False,,,False,True
+gz_8001_526559_2769,gz,weak,train,20.57014896452769,,False,False,,,False,True
+gz_8001_528598_726,gz,none,train,9.554105207165911,,False,False,,no GALEX NUV image,False,False
+gz_8001_529827_1533,gz,weak,train,8.64775673833392,0.7561221122741699,False,False,,,False,True
+gz_8001_540078_3170,gz,none,train,11.179768784353634,0.5082166790962219,False,False,,,False,True
+gz_8001_542374_1948,gz,none,test,7.762862593151652,0.29244109988212585,False,False,,"edge-on (b/a < 0.39, i > 70 deg)",False,False
+gz_8001_543468_148,gz,weak,train,7.765727759557643,0.8693845868110657,False,False,,,False,True
+gz_8001_544693_3467,gz,none,test,9.449293768672792,0.9178410768508911,False,False,,,False,True
+gz_8001_545565_743,gz,strong,train,15.254241312082545,0.6009144186973572,False,False,,,False,True
+gz_8001_549024_1818,gz,none,test,9.673270794597947,0.5602750182151794,False,False,,,False,True
+gz_8001_549127_1194,gz,weak,train,8.699075102890404,,False,False,,,False,True
+gz_8001_550068_3169,gz,strong,test,8.01887078711166,0.6796635389328003,False,False,,,False,True
+gz_8001_551287_882,gz,weak,train,10.724672068738519,0.5497228503227234,False,False,,no GALEX NUV image,False,False
+gz_8001_554667_718,gz,strong,train,20.19743048177181,,False,False,,,False,True
+gz_8001_556675_429,gz,strong,train,19.283988099919753,,False,False,,,False,True
+gz_8001_557862_305,gz,none,test,11.93561957319661,,False,False,,,False,True
+gz_8001_558905_1776,gz,none,train,8.56327062318051,,False,False,,,False,True
+gz_8001_559913_4904,gz,strong,train,9.49656629070628,0.6986059546470642,False,False,,,False,True
+gz_8001_560563_1073,gz,none,train,7.534580102997756,0.5957964062690735,False,False,,,False,True
+gz_8001_560779_343,gz,none,train,11.181302665307463,0.6795037984848022,False,False,,,False,True
+gz_8001_562858_580,gz,none,train,11.997116675128032,0.680402934551239,False,False,,,False,True
+gz_8001_564885_1465,gz,weak,train,7.650126817046229,0.8407540321350098,False,False,,,False,True
+gz_8001_565084_2227,gz,none,train,10.249454514682183,,False,False,,,False,True
+gz_8001_566750_1913,gz,weak,train,7.653054603413956,,False,False,,,False,True
+gz_8001_567876_3576,gz,weak,test,7.687303806685169,0.8205698132514954,False,False,,,False,True
+gz_8001_571996_68,gz,weak,train,10.145371593162935,0.6850113272666931,False,False,,,False,True
+gz_8001_572129_2963,gz,none,train,8.687322589190478,,False,False,,noise: peak < 10 sigma,False,False
+gz_8001_573088_3008,gz,none,train,8.154544706009865,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8001_574019_2818,gz,weak,train,11.3428550643427,,False,False,,no GALEX NUV image,False,False
+gz_8001_578688_40,gz,none,train,7.8441052331792935,0.8587385416030884,False,False,,,False,True
+gz_8001_579456_14,gz,weak,train,25.498932313423914,,False,False,,,False,True
+gz_8001_583425_1239,gz,strong,test,8.471191350974504,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8001_584557_2487,gz,weak,train,8.671902744357483,,False,False,,no GALEX NUV image,False,False
+gz_8001_585106_1691,gz,strong,train,9.198751638409176,,False,False,,poor NUV image (no detection),False,False
+gz_8001_586232_3293,gz,none,train,9.50115597679329,0.8102672696113586,False,False,,,False,True
+gz_8001_588241_1121,gz,none,train,11.326327948704552,,False,False,,,False,True
+gz_8001_590909_349,gz,none,train,24.983341175554663,,False,False,,,False,True
+gz_8001_590923_3077,gz,weak,train,10.400023966478447,,False,False,,,False,True
+gz_8001_593281_2495,gz,weak,test,8.127563609608025,,False,False,,,False,True
+gz_8001_593639_3453,gz,none,train,19.749456261172355,,False,False,,no GALEX NUV image,False,False
+gz_8001_595259_3155,gz,none,train,9.130590587875933,0.7351393699645996,False,False,,,False,True
+gz_8001_598476_2390,gz,none,train,13.974960839809254,0.7362274527549744,False,False,,,False,True
+gz_8001_599238_877,gz,weak,train,11.813792923112185,,False,False,,,False,True
+gz_8001_602586_3879,gz,weak,train,9.740854609468103,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8001_603582_2359,gz,weak,train,12.784429144861253,0.7631447911262512,False,False,,,False,True
+gz_8001_605341_1802,gz,none,train,9.702410877912683,0.9095842838287354,False,False,,,False,True
+gz_8001_605978_1631,gz,strong,test,8.403667576197728,0.6446990966796875,False,False,,,False,True
+gz_8001_607496_1959,gz,weak,train,9.982314877897068,,False,False,,,False,True
+gz_8001_607540_3277,gz,strong,train,10.403482278831648,,False,False,,,False,True
+gz_8001_610022_1987,gz,none,train,7.97984253100614,,False,False,,,False,True
+gz_8001_612346_1544,gz,strong,train,8.702153784984722,0.7574014663696289,False,False,,,False,True
+gz_8001_616703_2905,gz,weak,train,7.539957018530466,,False,False,,poor NUV image (no detection),False,False
+gz_8001_616924_2511,gz,weak,test,8.208302220067964,0.5213990211486816,False,False,,,False,True
+gz_8001_618188_1529,gz,weak,test,10.26376819294326,0.731742799282074,False,False,,,False,True
+gz_8001_623169_1816,gz,none,train,8.272632757328774,,False,False,,noise: peak < 10 sigma,False,False
+gz_8001_624360_846,gz,weak,test,8.679119984356241,,False,False,,,False,True
+gz_8001_625163_1149,gz,weak,train,8.450501959554884,,False,False,,,False,True
+gz_8001_627854_37,gz,strong,train,7.909074752112668,,False,False,,,False,True
+gz_8001_632033_2570,gz,none,train,9.086368260313387,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8001_632103_2258,gz,weak,test,7.535812997179524,0.7338827252388,False,False,,no GALEX NUV image,False,False
+gz_8001_634472_3624,gz,none,train,7.533123448281206,,False,False,,,False,True
+gz_8001_635038_768,gz,strong,train,9.689057243260029,0.5539453029632568,False,False,,,False,True
+gz_8001_635689_2792,gz,strong,train,11.051094892522785,,False,False,,,False,True
+gz_8001_637245_1849,gz,strong,train,8.471428446477358,0.6429976224899292,False,False,,interacting: bright companion inside the crop,False,False
+gz_8001_638868_2219,gz,none,test,7.885521209366127,,False,False,,,False,True
+gz_8001_641080_2457,gz,none,train,24.866604476821554,,False,False,,edge-on (NUV disc axis ratio < 0.39),False,False
+gz_8001_641957_2864,gz,none,train,8.026391459471947,,False,False,,,False,True
+gz_8001_642104_2946,gz,weak,train,8.587143159424489,,False,False,,poor NUV image (no detection),False,False
+gz_8001_642576_1619,gz,none,train,9.721579482005588,,False,False,,,False,True
+gz_8001_642603_3738,gz,strong,train,25.896677745629724,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8001_646604_2029,gz,weak,test,15.790806087700576,,False,False,,,False,True
+gz_8001_647178_300,gz,none,test,7.930801221013455,,False,False,,,False,True
+gz_8001_648726_1951,gz,strong,train,8.723542029514519,,False,False,,,False,True
+gz_8001_652181_2236,gz,weak,train,8.165297400495943,,False,False,,,False,True
+gz_8001_656948_900,gz,weak,train,8.894365794748708,,False,False,,,False,True
+gz_8000_142213_1689,gz,strong,train,7.757882067710718,,False,False,,,False,True
+gz_8000_212174_18,gz,weak,train,12.433565811901586,,False,False,,,False,True
+gz_8000_263304_521,gz,none,train,7.848973122344254,,False,False,,,False,True
+gz_8000_274727_1127,gz,none,train,7.720286302043561,,False,False,,no GALEX NUV image,False,False
+gz_8000_317549_214,gz,none,train,10.640754928607521,,False,False,,,False,True
+gz_8000_118331_3264,gz,none,train,7.583849512594999,,False,False,,,False,True
+gz_8000_127093_6163,gz,weak,train,8.033713467739775,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_144544_4761,gz,strong,train,8.895480011595629,,False,False,,,False,True
+gz_8000_174067_2963,gz,weak,train,7.833564452765735,,False,False,,,False,True
+gz_8000_175559_2675,gz,none,train,8.035574089630552,,False,False,,,False,True
+gz_8000_206911_1726,gz,none,train,10.958277670924211,,False,False,,,False,True
+gz_8000_247565_3142,gz,none,train,7.869259124582562,,False,False,,,False,True
+gz_8000_256208_59,gz,none,train,11.081349984876958,,False,False,,,False,True
+gz_8000_270118_115,gz,weak,train,7.7099911614725,,False,False,,,False,True
+gz_8000_278512_3766,gz,strong,train,8.868294183776374,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_280369_912,gz,strong,train,16.305136128971892,,False,False,,,False,True
+gz_8000_283255_1305,gz,weak,train,10.156360334784488,,False,False,,no GALEX NUV image,False,False
+gz_8000_293237_3000,gz,weak,test,7.804909413220585,,False,False,,poor NUV image (S/N < 20),False,False
+gz_8000_293754_1334,gz,weak,train,14.450963010376734,,False,False,,,False,True
+gz_8000_302375_2550,gz,strong,train,26.294052050536678,,False,False,,no GALEX NUV image,False,False
+gz_8000_310850_961,gz,none,train,25.896677745629724,,False,False,,,False,True
+gz_8000_313074_1958,gz,weak,train,8.189137239636844,,False,False,,,False,True
+gz_8000_315827_4267,gz,strong,test,10.738794611166826,,False,False,,,False,True
+gz_8000_329039_1707,gz,none,train,9.99072113273484,,False,False,,,False,True
+gz_8000_52581_2242,gz,none,train,17.42369520756123,,False,False,,,False,True
+gz_8000_67469_4943,gz,weak,train,7.703466841899949,,False,False,,,False,True
+gz_8000_74690_1965,gz,weak,train,8.141659277405056,,False,False,,no GALEX NUV image,False,False
+gz_8000_89872_404,gz,strong,train,25.896677745629724,,False,False,,,False,True
+gz_8001_595362_2611,gz,none,train,7.972766544418973,,False,False,,,False,True

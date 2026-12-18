@@ -1,4 +1,4 @@
-"""README figures for v3: sample gallery, pipeline steps, dropped examples, results chart.
+"""README figures: sample gallery, pipeline steps, dropped examples, results chart.
 Galaxies are picked at random with a fixed seed (not hand-picked), so the figures show the data as it is.
 Usage: python tools/make_figures.py   -> figures/*.png
 """
@@ -15,7 +15,7 @@ from matplotlib.patches import Rectangle
 
 matplotlib.use("Agg")
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from galaxybars import config, prepare_v3, quality  # noqa: E402
+from galaxybars import config, prepare, quality  # noqa: E402
 from galaxybars.preprocess import background, galaxy_radius, load_raw, recentre  # noqa: E402
 
 OUT = config.ROOT / "figures"
@@ -26,7 +26,7 @@ SEED = 7
 
 
 def cutouts():
-    c = np.load(config.DATA / "cutouts_v3.npz", allow_pickle=True)
+    c = np.load(config.CUTOUTS_NPZ, allow_pickle=True)
     names, imgs = c["names"], c["images"]
     return {n: imgs[i] for i, n in enumerate(names)}
 
@@ -56,7 +56,7 @@ def gallery(q, imgs):
             ax.text(0.04, 0.95, n, transform=ax.transAxes, color="white", fontsize=8.5, va="top",
                     bbox=dict(facecolor="black", alpha=0.45, pad=1.5, lw=0))
     fig.text(0.5, 0.004, "GALEX near-UV in false colour (one brightness channel), asinh stretch. 16 galaxies per class drawn at random (seed 7) from the "
-             "1,085-galaxy v3 sample; bar class from the RC3 catalogue.", color="#9a9ab0", fontsize=10, ha="center")
+             "1,085-galaxy final sample; bar class from the RC3 catalogue.", color="#9a9ab0", fontsize=10, ha="center")
     fig.savefig(OUT / "gallery_final_sample.png", dpi=110, facecolor=BG)
     plt.close(fig)
 
@@ -68,10 +68,10 @@ def pipeline(q, imgs):
     fig, axes = plt.subplots(len(rows), 2, figsize=(8.6, 4.15 * len(rows)), facecolor=BG,
                              gridspec_kw=dict(width_ratios=[1, 1], wspace=0.05, hspace=0.18))
     for (row, (ax1, ax2)) in zip(rows.itertuples(index=False), axes):
-        path, scale = prepare_v3.image_path_and_scale(row)
+        path, scale = prepare.image_path_and_scale(row)
         raw = np.nan_to_num(load_raw(path))
         bgv, noise = background(raw)
-        b = prepare_v3.bounds_px(row, scale)
+        b = prepare.bounds_px(row, scale)
         r = galaxy_radius(raw, bgv, noise, min_r=8)
         r = int(np.clip(r, *b)) if b else r
         cy, cx = recentre(raw, bgv, r, raw.shape[0] / 2 - 0.5, raw.shape[1] / 2 - 0.5)
@@ -101,11 +101,11 @@ def dropped(q):
                              gridspec_kw=dict(wspace=0.04, hspace=0.3))
     for (key, title), row_axes in zip(groups, axes):
         sel = q[q["drop_reason"].fillna("").str.startswith(key)]
-        has_img = np.array([prepare_v3.image_path_and_scale(r)[0].exists() for r in sel.itertuples(index=False)])
+        has_img = np.array([prepare.image_path_and_scale(r)[0].exists() for r in sel.itertuples(index=False)])
         pick = sel[has_img].sample(min(ncol, int(has_img.sum())), random_state=SEED)
         row_axes[0].set_title(f"{title}   ({len(sel)} dropped)", color="#ff8c8c", fontsize=11, loc="left", x=0)
         for ax, row in zip(row_axes, pick.itertuples(index=False)):
-            path, scale = prepare_v3.image_path_and_scale(row)
+            path, scale = prepare.image_path_and_scale(row)
             if path.exists():
                 raw = np.nan_to_num(load_raw(path))
                 bgv, noise = background(raw)
@@ -127,32 +127,33 @@ def dropped(q):
 
 
 def results():
-    v3 = json.loads((config.REPORTS_DIR / "eval_v3_clean.json").read_text())
-    old = json.loads((config.REPORTS_DIR / "eval_bar_first_run.json").read_text())
-    rows = [
-        ("Original V5 forest, as published\n(unknown types counted as unbarred;\nbest of 5 versions picked on the test set)", 0.77, None, "#888899"),
-        ("Original V5 features, honest rerun\n(clean SA/SAB/SB labels, 107-galaxy test)", old["v5_rf"]["test"]["auc"], old["v5_rf"]["test_ci95"]["auc"], "#b0b0c0"),
-        ("v3: bar-physics features\n(1,085 galaxies)", v3["bar|atlas+gz|v2_rf"]["atlas_test"]["auc"], v3["bar|atlas+gz|v2_rf"]["atlas_test"]["auc_ci95"], "#5ec8ff"),
-        ("v3 final: Zoobot embeddings\nbarred vs unbarred", v3["bar|atlas+gz|zoobot_lr"]["atlas_test"]["auc"], v3["bar|atlas+gz|zoobot_lr"]["atlas_test"]["auc_ci95"], "#7b5cff"),
-        ("v3 final: Zoobot embeddings\nstrong bar vs no bar", v3["strong_vs_none|atlas+gz|zoobot_raw_lr"]["atlas_test"]["auc"], v3["strong_vs_none|atlas+gz|zoobot_raw_lr"]["atlas_test"]["auc_ci95"], "#c9bbff"),
-    ]
-    fig, ax = plt.subplots(figsize=(11, 5.4), facecolor="white")
-    for i, (lab, auc, ci, col) in enumerate(rows):
+    """AUC on both test sets for the final models (trained on Atlas + Galaxy Zoo), with 95% bootstrap intervals."""
+    r = json.loads((config.REPORTS_DIR / "results.json").read_text())
+    rows = [("Bar measurements + random forest\nbarred vs unbarred", "bar|atlas+gz|bar_rf", "#5ec8ff"),
+            ("Zoobot embeddings + logistic regression\nbarred vs unbarred", "bar|atlas+gz|zoobot_lr", "#7b5cff"),
+            ("Bar measurements + random forest\nstrong bar vs no bar", "strong_vs_none|atlas+gz|bar_rf", "#5ec8ff"),
+            ("Zoobot embeddings + logistic regression\nstrong bar vs no bar", "strong_vs_none|atlas+gz|zoobot_raw_lr", "#7b5cff")]
+    fig, ax = plt.subplots(figsize=(11, 4.8), facecolor="white")
+    for i, (lab, key, col) in enumerate(rows):
         y = len(rows) - 1 - i
-        if ci:
-            ax.plot(ci, [y, y], color=col, lw=6, alpha=0.45, solid_capstyle="round")
-        ax.plot(auc, y, "o", color=col, ms=11, mec="black", mew=0.8)
-        ax.text(auc, y + 0.28, f"{auc:.2f}", ha="center", fontsize=10)
+        for dy, exam, filled in ((0.12, "atlas_test", True), (-0.12, "gz_test", False)):
+            t = r[key][exam]
+            ax.plot(t["auc_ci95"], [y + dy, y + dy], color=col, lw=5, alpha=0.35 if filled else 0.2, solid_capstyle="round")
+            ax.plot(t["auc"], y + dy, "o", ms=10, mec="black", mew=0.8, color=col if filled else "white")
+            ax.text(t["auc"] + 0.012, y + dy + 0.05, f"{t['auc']:.2f}", fontsize=9)
+    ax.plot([], [], "o", color="#7b5cff", mec="black", label="GALEX Atlas test set (catalogue labels)")
+    ax.plot([], [], "o", color="white", mec="black", label="Galaxy Zoo test set (volunteer labels)")
     ax.axvline(0.5, color="#cc3333", ls="--", lw=1)
-    ax.text(0.505, -0.6, "coin flip", color="#cc3333", fontsize=9)
+    ax.text(0.505, -0.75, "coin flip", color="#cc3333", fontsize=9)
     ax.set_yticks(range(len(rows)))
-    ax.set_yticklabels([r[0] for r in rows][::-1], fontsize=9.5)
+    ax.set_yticklabels([x[0] for x in rows][::-1], fontsize=9.5)
     ax.set_xlim(0.25, 1.0)
-    ax.set_ylim(-0.8, len(rows) - 0.4)
-    ax.set_xlabel("AUC on the held-out Atlas test set (bars = 95% bootstrap interval)")
+    ax.set_ylim(-0.9, len(rows) - 0.5)
+    ax.set_xlabel("AUC (bars = 95% bootstrap interval)")
+    ax.legend(loc="lower right", fontsize=9, frameon=False)
     ax.spines[["top", "right"]].set_visible(False)
     ax.set_title("How well can a bar be seen in GALEX near-UV?", fontsize=13, loc="left")
-    fig.subplots_adjust(left=0.33, right=0.97, top=0.9, bottom=0.12)
+    fig.subplots_adjust(left=0.3, right=0.97, top=0.9, bottom=0.13)
     fig.savefig(OUT / "results_auc.png", dpi=110)
     plt.close(fig)
 

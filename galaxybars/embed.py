@@ -48,7 +48,7 @@ def dihedral(img):
 def embed(images, name="zoobot", batch=16, imagenet_norm=True):
     """images: list of 224x224 arrays scaled 0-1. Returns (n, d) float32, averaged over 8 views.
     imagenet_norm: subtract ImageNet mean / divide std (timm default). The Zoobot hub config inherits this
-    from the timm template, so v3 tests both on training galaxies only."""
+    from the timm template, so both are compared on training galaxies only."""
     model = load(name)
     torch.set_num_threads(max(1, os.cpu_count() - 1))
     out = []

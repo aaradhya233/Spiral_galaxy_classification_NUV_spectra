@@ -1,21 +1,19 @@
-"""Sample selection + catalogue sizes for v3, applied the same way to Atlas and Galaxy Zoo, train and test.
+"""Sample selection and catalogue sizes, applied the same way to Atlas and Galaxy Zoo, training and test.
 
-Selection rules from the original ISRO report (section 4.2), now applied automatically:
-  * no edge-on discs: inclination > 70 deg  <=>  optical axis ratio b/a < 0.39
+Rules (none of them looks at the bar label):
+  * no edge-on discs: inclination > 70 deg  <=>  axis ratio b/a < 0.39
     (thick-disc relation cos^2 i = (q^2 - 0.2^2) / (1 - 0.2^2)). Catalogue b/a where it exists (RC3 for Atlas,
-    NSA for 81 GZ galaxies); otherwise the disc axis ratio measured on the NUV image (prepare_v3). GZ galaxies
+    NSA for 81 Galaxy Zoo galaxies); otherwise the disc axis ratio measured on the NUV image. Galaxy Zoo galaxies
     also passed the volunteers' "not edge-on" vote (>= 80%).
   * no interacting pairs (galaxy + separate companion); merging systems are kept
   * no irregular or dwarf galaxies
   * no poor-quality NUV images: aperture S/N < 20, or > 40% of the crop without data
-None of the rules looks at the bar label.
-
-Sizes (the report's "Method 2", NED/RC3 D25) bound the crop radius so the detector cannot pick a neighbour
-or a noise blob; galaxies bigger than the 7.5' SkyView-style field are fetched with a wider field.
+Catalogue sizes (RC3 D25) bound the crop radius so the detector cannot pick a neighbour or a noise blob;
+galaxies bigger than the default 7.5' field are fetched with a wider field.
 
 Atlas: RC3 (de Vaucouleurs et al. 1991, VizieR VII/155) D25 and R25 = log(a/b), nearest match within 60".
-Galaxy Zoo: optical half-light radius and axis ratio from the GZ DESI external catalogue, merger votes.
-Writes data/catalog/quality_v3.csv: one row per galaxy with size, b/a, keep flag and drop reason.
+Galaxy Zoo: optical half-light radius and axis ratio from the Galaxy Zoo DESI external catalogue.
+Writes data/catalog/quality.csv: one row per galaxy with size, b/a, keep flag and drop reason.
 """
 import re
 
@@ -27,10 +25,10 @@ from astropy.coordinates import SkyCoord
 from . import config, gz
 from .catalog import load_galaxies
 
-QUALITY_CSV = config.ROOT / "data" / "catalog" / "quality_v3.csv"
+QUALITY_CSV = config.ROOT / "data" / "catalog" / "quality.csv"
 RC3_TSV = config.DATA / "rc3.tsv"
 MIN_BA = 0.39  # inclination <= 70 deg
-MIN_SNR = 20.0  # S/N 10-20 cutouts were still mostly noise on visual check
+MIN_SNR = 20.0  # below S/N 20 the cutout is mostly noise
 MAX_EMPTY = 0.4
 FIELD_ARCSEC = 300 * 1.5  # default cutout field: 300 px x 1.5"
 
@@ -62,7 +60,7 @@ def atlas_table() -> pd.DataFrame:
     mt = a["morph_type"].fillna("")
     # interacting = a galaxy with a separate companion (ARP pairs, NED01/NED02 components of a pair).
     # Merging / disturbed single systems ("pec") are KEPT (user, 2026-12-18); companions inside the cutout are
-    # also caught by the bright-neighbour rule in prepare_v3.
+    # also caught by the bright-neighbour rule in prepare.
     a["interacting"] = a["name"].str.match(r"^ARP\b", case=False) | a["name"].str.contains("NED0", case=False)
     a["irregular_dwarf"] = (t >= 9) | mt.str.match(r"^\s*d", case=False) | mt.str.contains(r"\bI[mB]?\b")
     a["source"] = "atlas"
@@ -98,7 +96,7 @@ def build() -> pd.DataFrame:
     reason = np.where(q["ba"] < MIN_BA, "edge-on (b/a < 0.39, i > 70 deg)", "")
     reason = np.where((reason == "") & q["interacting"], "interacting pair (separate companion)", reason)
     reason = np.where((reason == "") & q["irregular_dwarf"], "irregular / dwarf", reason)
-    q["drop_reason"] = reason  # image-quality reasons (S/N, empty crop) are added in prepare_v3
+    q["drop_reason"] = reason  # image-quality reasons (S/N, empty crop) are added in prepare
     q["needs_wide_field"] = 3.4 * q["size_R_arcsec"] > FIELD_ARCSEC
     q.to_csv(QUALITY_CSV, index=False)
     return q
