@@ -55,7 +55,7 @@ def gallery(q, imgs):
                 s.set_color(colour), s.set_linewidth(1.6)
             ax.text(0.04, 0.95, n, transform=ax.transAxes, color="white", fontsize=8.5, va="top",
                     bbox=dict(facecolor="black", alpha=0.45, pad=1.5, lw=0))
-    fig.text(0.5, 0.004, "GALEX near-UV, asinh stretch. 16 galaxies per class drawn at random (seed 7) from the "
+    fig.text(0.5, 0.004, "GALEX near-UV in false colour (one brightness channel), asinh stretch. 16 galaxies per class drawn at random (seed 7) from the "
              "1,085-galaxy v3 sample; bar class from the RC3 catalogue.", color="#9a9ab0", fontsize=10, ha="center")
     fig.savefig(OUT / "gallery_final_sample.png", dpi=110, facecolor=BG)
     plt.close(fig)
@@ -86,7 +86,7 @@ def pipeline(q, imgs):
             ax.set_xticks([]), ax.set_yticks([])
             for s in ax.spines.values():
                 s.set_color("#333344")
-    fig.suptitle("From raw GALEX image to model input", color="white", fontsize=15, y=0.915)
+    fig.suptitle("From raw GALEX image to model input (false colour)", color="white", fontsize=15, y=0.915)
     fig.savefig(OUT / "pipeline_steps.png", dpi=100, facecolor=BG, bbox_inches="tight")
     plt.close(fig)
 
@@ -121,7 +121,7 @@ def dropped(q):
             ax.set_xticks([]), ax.set_yticks([])
             for s in ax.spines.values():
                 s.set_color("#552233")
-    fig.suptitle("What the selection rules removed (random examples, same stretch)", color="white", fontsize=14, y=0.93)
+    fig.suptitle("What the selection rules removed (random examples, false colour, same stretch)", color="white", fontsize=14, y=0.93)
     fig.savefig(OUT / "dropped_examples.png", dpi=100, facecolor=BG, bbox_inches="tight")
     plt.close(fig)
 

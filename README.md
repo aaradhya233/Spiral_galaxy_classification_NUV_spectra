@@ -4,6 +4,8 @@ Barred vs unbarred spiral galaxies from GALEX near-UV images. The project starte
 
 ![Final sample: strong bar, weak bar and no bar galaxies in GALEX near-UV](figures/gallery_final_sample.png)
 
+*GALEX near-UV images have a single brightness channel; the violet is false colour for display. The models see only brightness.*
+
 ## In one minute
 
 - **Question:** bars are made of old stars, which are faint in the ultraviolet. Can a model still tell barred from unbarred spirals using GALEX near-UV images alone?
