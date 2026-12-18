@@ -80,6 +80,18 @@ Full table: [`reports/eval_v3_clean.md`](reports/eval_v3_clean.md). Main rows (A
 - **Galaxy Zoo galaxies are small** (median half-light radius 2.5″ vs GALEX's 5.3″ resolution) and mostly have shallow all-sky exposures.
 - **The S0 / S0a rule also removes a few early types that do show a ring in the UV,** and one galaxy with a touching neighbour (UGC 00910) passes the companion rule.
 
+## Notebooks: the whole work, step by step
+
+Four notebooks in [`notebooks/v3/`](notebooks/v3) walk through v3 with all outputs saved. Each runs top to bottom, calls the
+`galaxybars` package and reads the files the pipeline saved, so nothing is recomputed for hours:
+
+| Notebook | What it shows |
+|---|---|
+| [`v3_01_data`](notebooks/v3/v3_01_data.ipynb) | the two catalogues, galaxy sizes vs GALEX resolution, the image source and its check against SkyView |
+| [`v3_02_preprocessing`](notebooks/v3/v3_02_preprocessing.ipynb) | one galaxy from raw image to cutout, why the stretch changed, the selection rules, the split |
+| [`v3_03_features_embeddings`](notebooks/v3/v3_03_features_embeddings.ipynb) | a bar in the Fourier profile, bar measurements per class, the Zoobot embedding map |
+| [`v3_04_evaluation`](notebooks/v3/v3_04_evaluation.ipynb) | results table, ROC curves of the final model, the galaxy-type check, the gallery |
+
 ## How to run
 
 ```powershell
@@ -96,6 +108,7 @@ python -m galaxybars.prepare_v3 resplit  # stratified 80/20 split after cleaning
 python -m galaxybars.prepare_v3 embed    # Zoobot embeddings
 python -m galaxybars.evaluate_v3         # results -> reports/eval_v3_clean.md
 python tools\make_figures.py             # figures in this README
+python tools\build_notebooks.py --run    # the four v3 notebooks
 ```
 
 The RC3 catalogue (VizieR VII/155) is read from `GALAXYBARS_DATA/rc3.tsv`. A full run takes about an hour on a laptop CPU.
@@ -104,10 +117,11 @@ The RC3 catalogue (VizieR VII/155) is read from `GALAXYBARS_DATA/rc3.tsv`. A ful
 
 ```
 galaxybars/          package: catalogue, image fetching, preprocessing, features, embeddings, selection, evaluation
-tools/               SkyView check, rerun of the original pipeline, README figures
+tools/               SkyView check, rerun of the original pipeline, README figures, notebook builder
 data/catalog/        GALEX Atlas table, Galaxy Zoo sample, selection log (quality_v3.csv)
 reports/             evaluation tables
 figures/             README figures
+notebooks/v3/        the four v3 notebooks (data, preprocessing, features and embeddings, evaluation)
 notebooks/           the original 2025 internship notebooks (baseline, unchanged)
 results/             the original 2025 results and galaxy grids
 PROGRESS_v2.md       working notes: every check, finding and decision
