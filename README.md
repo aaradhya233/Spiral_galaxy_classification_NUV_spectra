@@ -1,158 +1,132 @@
-# Galaxy Bar Classification from GALEX NUV Images — ISRO Space Astronomy Group
+# Can a galactic bar be seen in ultraviolet light?
 
-Research project completed during an internship at the Space Astronomy Group (SAG), URSC-ISRO (Oct–Nov 2025).
+Barred vs unbarred spiral galaxies from GALEX near-UV images. The project started during an internship at the Space Astronomy Group, URSC-ISRO (Oct–Nov 2025) and was rebuilt in December 2026 with a cleaner sample, a bigger training set and an honest evaluation.
 
-**Task:** decide whether a spiral galaxy is **barred** or **unbarred** from its GALEX near-ultraviolet (NUV) image, using automatic galaxy detection, morphological feature extraction and classical machine-learning classifiers.
-
----
+![Final sample: strong bar, weak bar and no bar galaxies in GALEX near-UV](figures/gallery_final_sample.png)
 
 ## In one minute
 
-- **Data:** 584 spiral galaxies imaged by NASA's GALEX satellite in the near-ultraviolet. Labels (barred / unbarred) come from the NED / HyperLEDA morphological types.
-- **Pipeline:** download images → find and crop each galaxy automatically (works on 96.4% of images) → measure 22 numbers describing its shape and light → train classifiers.
-- **Best result:** Random Forest V5, **70.1% accuracy, AUC ≈ 0.77** on 117 held-out test galaxies.
-- **Main finding:** features measured only in the **centre** of the galaxy, where bars live, matter more than whole-galaxy measures. They raised the recall for unbarred galaxies from 43.8% to 68.8% (+25 percentage points).
+- **Question:** bars are made of old stars, which are faint in the ultraviolet. Can a model still tell barred from unbarred spirals using GALEX near-UV images alone?
+- **Data:** 1,085 galaxies: 308 from the GALEX Ultraviolet Atlas of Nearby Galaxies (bar class from the RC3 catalogue: SB / SAB / SA) and 777 from Galaxy Zoo DESI (bar class from volunteer votes). Every image is GALEX NUV.
+- **Answer:** yes, partly. Pretrained galaxy-morphology embeddings (Zoobot) separate barred from unbarred Atlas galaxies with **AUC 0.70** [0.53–0.84] and strong bars from no bars with **AUC 0.86** [0.74–0.96]. Hand-made bar measurements (Fourier amplitudes, ellipticity profiles) stay close to chance in the UV.
+- **The signal transfers:** a model trained only on Galaxy Zoo volunteer labels scores AUC 0.80 on the Atlas test set, whose labels come from a different catalogue.
+- **Limit:** most Galaxy Zoo galaxies are only a few arcseconds across, close to GALEX's 5″ resolution. Their bars are hard to detect in the UV (AUC 0.54 on the Galaxy Zoo test set).
 
-### What the classifier gets right and wrong (best model, V5)
+![Results](figures/results_auc.png)
 
-Each grid shows four real test galaxies with the true label, the prediction and the model's confidence.
+## What changed since the 2025 version
 
-| Correct: unbarred (true negative) | Correct: barred (true positive) |
-|---|---|
-| ![V5 true negatives](results/RF_version5_results/rf_v5_true_negative.png) | ![V5 true positives](results/RF_version5_results/rf_v5_true_positive.png) |
-| **Mistake: unbarred called barred (false positive)** | **Mistake: barred called unbarred (false negative)** |
-| ![V5 false positives](results/RF_version5_results/rf_v5_false_positive.png) | ![V5 false negatives](results/RF_version5_results/rf_v5_false_negative.png) |
+The original pipeline reproduces from the public images (70.9% test accuracy vs 70.1% published). Re-checking it showed that the 70% was optimistic:
 
-Several mistakes are edge-on or very compact galaxies, where a bar is hard to see even by eye.
+1. **Labels.** 154 of the 261 "unbarred" galaxies had no bar information in their catalogue type at all (types like Sb, Scd). The classifier mostly learned galaxy type: on galaxies with explicit SA / SAB / SB types its features score AUC 0.51.
+2. **Test set used for choices.** Five model versions and the decision threshold were compared on the same 117 test galaxies.
+3. **Image stretch.** The 1st–99th percentile normalisation flattened the brightest 1% of pixels, which is about 8% of the central bar region.
 
----
+The rebuild fixes these and adds a second, independent label source.
 
-## Repository Structure
+## Pipeline
+
+![From raw GALEX image to model input](figures/pipeline_steps.png)
+
+1. **Images:** GALEX GR6/7 NUV cutouts from the CDS hips2fits service, 300 × 300 pixels at 1.5″ (the same grid NASA SkyView gives, about 2 s per galaxy instead of 1 min). Checked against SkyView on all 690 Atlas galaxies: same flux (ratio 0.99–1.04), feature agreement Spearman 0.85–0.97. Galaxies larger than the 7.5′ field get a wider field.
+2. **Crop:** background from sigma-clipped image corners, galaxy found by the original detection method, crop radius bounded by the catalogue size (RC3 D25 for Atlas, optical half-light radius for Galaxy Zoo), re-centred on the galaxy's light, resized to 224 × 224.
+3. **Stretch:** background-subtracted with no top clip for the bar measurements; asinh stretch for Zoobot.
+4. **Model inputs:** Zoobot ConvNeXt-nano embeddings (averaged over 8 rotations and flips) and 22 deprojected bar measurements (Fourier A2 and phase ring by ring, ellipticity and position-angle profile).
+5. **Classifier:** logistic regression on the embeddings, random forest on the measurements. Training galaxies are weighted so each survey contributes equal barred and unbarred weight, so the model gains nothing from recognising which survey an image came from.
+
+## Sample selection
+
+Every rule is fixed in advance, ignores the bar label, and treats training and test galaxies the same. Each dropped galaxy is listed with its reason in [`data/catalog/quality_v3.csv`](data/catalog/quality_v3.csv). The rules follow the original internship report (section 4.2):
+
+| Rule | Atlas | Galaxy Zoo |
+|---|---|---|
+| Start: explicit SA / SAB / SB type; confident volunteer bar vote (≥ 10 votes), half-light radius ≥ 3″ | 534 | 1,215 |
+| No GALEX NUV image | – | −117 |
+| Edge-on, inclination > 70° (axis ratio < 0.39) | −96 | −21 |
+| Interacting pair: a separate companion galaxy (merging systems are kept) | −30 | −41 |
+| Irregular or dwarf | −24 | – |
+| Poor UV image: S/N < 20, no detection or empty crop | – | −175 |
+| Galaxy not clearly there: smoothed peak < 10σ | −1 | −84 |
+| S0 / S0a: old-star discs appear as a smooth haze in the UV | −75 | – |
+| **Final sample** | **308** | **777** |
+
+There is no size cut: small galaxies stay in.
+
+![What the selection rules removed](figures/dropped_examples.png)
+
+## Evaluation
+
+- **Split:** 80 / 20, stratified by survey and bar class (seed 42), made after cleaning so both sets keep the same class balance. Atlas: 246 train / 62 test. Galaxy Zoo: 622 / 155.
+- **Two exams:** the Atlas test set (catalogue labels) and the Galaxy Zoo test set (volunteer labels). No choice was made on either.
+- **Choices made on training data only:** cross-validation (5-fold × 2), decision thresholds from out-of-fold predictions of the same survey, Zoobot input variant chosen by cross-validation.
+- **Scores:** AUC with 95% bootstrap intervals. Plain accuracy is not used as a headline, because the classes are unbalanced: on the Atlas test set, "always barred" would already score 77%.
+
+Full table: [`reports/eval_v3_clean.md`](reports/eval_v3_clean.md). Main rows (AUC on the Atlas test set; Galaxy Zoo test in brackets):
+
+| Model | Barred vs unbarred | Strong bar vs no bar |
+|---|---|---|
+| Original V5 features + random forest | 0.56 (0.54) | 0.68 (0.57) |
+| Deprojected bar measurements + random forest | 0.52 (0.50) | 0.73 (0.61) |
+| **Zoobot embeddings + logistic regression** | **0.70 (0.54)** | **0.86 (0.67)** |
+
+**Galaxy type check.** Catalogue galaxy type alone predicts "barred" with AUC 0.62 on the Atlas test set, so part of any score can come from type. Within galaxies of similar type, Zoobot still scores 0.66–0.89, so it picks up more than type.
+
+## Limitations
+
+- **Small Atlas test set:** 62 galaxies, 14 unbarred. The intervals are wide; cross-validation on the 246 training galaxies (Zoobot AUC 0.74–0.76) is the steadier number.
+- **Zoobot was pretrained on Galaxy Zoo DESI volunteer answers** for optical images, so its Galaxy Zoo test score may be slightly optimistic. The Atlas test set is the fair exam.
+- **Galaxy Zoo galaxies are small** (median half-light radius 2.5″ vs GALEX's 5.3″ resolution) and mostly have shallow all-sky exposures.
+- **The S0 / S0a rule also removes a few early types that do show a ring in the UV,** and one galaxy with a touching neighbour (UGC 00910) passes the companion rule.
+
+## How to run
+
+```powershell
+python -m venv .venv
+.venv\Scripts\pip install -r requirements.txt
+$env:GALAXYBARS_DATA = "D:\galaxybars_data"   # where images and intermediate files go
+
+python -m galaxybars.gz select           # Galaxy Zoo DESI sample (needs the GZD-8 catalogues from Zenodo 8360385)
+python -m galaxybars.gz fetch            # GALEX NUV cutouts for Galaxy Zoo galaxies
+python tools\check_hips.py               # Atlas cutouts + check against SkyView
+python -m galaxybars.prepare_v3          # selection rules, crops, features
+python -m galaxybars.prepare_v3 rules    # image-based rules (noise, companions, S0)
+python -m galaxybars.prepare_v3 resplit  # stratified 80/20 split after cleaning
+python -m galaxybars.prepare_v3 embed    # Zoobot embeddings
+python -m galaxybars.evaluate_v3         # results -> reports/eval_v3_clean.md
+python tools\make_figures.py             # figures in this README
+```
+
+The RC3 catalogue (VizieR VII/155) is read from `GALAXYBARS_DATA/rc3.tsv`. A full run takes about an hour on a laptop CPU.
+
+## Repository
 
 ```
-├── notebooks/
-│   ├── 00_download_galex_images.ipynb     — download GALEX NUV FITS images from NASA SkyView
-│   ├── 01_testtrainsplit.ipynb            — stratified 80/20 split of 584 FITS files
-│   ├── 02_testtrainlabel.ipynb            — morphological type string → binary label
-│   ├── 03_preprocess.ipynb                — normalisation + 8× augmentation
-│   ├── 04_cropped.ipynb                   — adaptive galaxy cutout + resize to 224×224
-│   ├── 05_FeatureExtraction.ipynb         — 22 morphological features (train + test)
-│   ├── 06_SVM.ipynb                       — RBF-SVM classifier (Track A)
-│   ├── 06b_centre_focused_features.ipynb  — centre-focused bar features (Track B, V5 only)
-│   ├── 07_ForestClassify.ipynb            — Random Forest V1–V5
-│   └── 08_confusionmatriximages.ipynb     — visual TP/TN/FP/FN galaxy grids
-│
-├── results/
-│   ├── automatic_galaxy_detection_&_cropping/   — examples of automatic cropping
-│   ├── normalization_techniques_comparison/     — normalisation methods compared
-│   ├── RF_version1_results/ … RF_version5_results/
-│   │     rf_vN_true_positive.png, rf_vN_true_negative.png,
-│   │     rf_vN_false_positive.png, rf_vN_false_negative.png, predictions CSV
-│   └── SVM_results/
-│
-├── README.md
-├── requirements.txt
-└── LICENSE
+galaxybars/          package: catalogue, image fetching, preprocessing, features, embeddings, selection, evaluation
+tools/               SkyView check, rerun of the original pipeline, README figures
+data/catalog/        GALEX Atlas table, Galaxy Zoo sample, selection log (quality_v3.csv)
+reports/             evaluation tables
+figures/             README figures
+notebooks/           the original 2025 internship notebooks (baseline, unchanged)
+results/             the original 2025 results and galaxy grids
+PROGRESS_v2.md       working notes: every check, finding and decision
 ```
 
-The label and feature CSV files (`trainlabel.csv`, `testlabel.csv`, `galaxy_features_*.csv`, `*_galaxy_features_improved.csv`) are **generated** by the notebooks; they are not stored in the repository. The FITS images are not included because of their size (see *Data* below).
+## The original 2025 version (baseline)
 
-Every notebook starts with a short note saying what it does, what it reads and what it writes.
+The internship pipeline is kept unchanged in `notebooks/` (download, split, labels, preprocessing, cropping, 22 features, SVM and random forest V1–V5, confusion-matrix galaxy grids). Results as published on its 117-galaxy test set:
 
----
+| Model | Accuracy | Unbarred recall | Barred recall | AUC |
+|---|---|---|---|---|
+| SVM (RBF) | 56.4% | 39.6% | 68.1% | 0.58 |
+| Random forest V1 | 60.7% | 43.8% | 72.5% | ~0.65 |
+| Random forest V5, centre-focused features | 70.1% | 68.8% | 71.0% | ~0.77 |
 
-## How to Run
+See *What changed since the 2025 version* for why these numbers are optimistic.
 
-> Steps 0–4 are shared. After that the pipeline splits into two tracks. Run **Track A** for RF V1–V4 and SVM, **Track B** for RF V5 (best model).
+## Data and credits
 
-### Shared Steps (run first, always)
-
-| Step | Notebook | What it does |
-|------|----------|-------------|
-| 0 | `00_download_galex_images` | Automates GALEX NUV FITS downloads from NASA SkyView using a coordinates CSV. Requires ChromeDriver. Produces a `fits/` folder. |
-| 1 | `01_testtrainsplit` | Splits 584 FITS files 80/20 stratified (random_state=42). Produces `train/`, `test/`, `train.csv`, `test.csv`. |
-| 2 | `02_testtrainlabel` | Parses NED morphological type strings (SB/SAB → 1, SA → 0). Produces `trainlabel.csv`, `testlabel.csv`. |
-| 3 | `03_preprocess` | Min-max normalisation (1–99th percentile clip), then 8× augmentation per image (4 rotations × horizontal flip). |
-| 4 | `04_cropped` | Detects galaxy extent via radial flux profile + background sigma-clipping, cuts out the galaxy and resizes to 224×224 with OpenCV. 96.4% success rate on the full dataset. |
-
-### Track A — RF V1 to V4 and SVM
-
-| Step | Notebook | What it does |
-|------|----------|-------------|
-| 5 | `05_FeatureExtraction` | Extracts 22 morphological features per galaxy. **Cell 1** on `train/` → `galaxy_features_train.csv`; **Cell 2** on `test/` → `galaxy_features_test.csv`. |
-| 6 | `06_SVM` | RBF-SVM with GridSearchCV over C and gamma, plus permutation feature importance. |
-| 7 | `07_ForestClassify` | Random Forest V1–V4, one per cell: **Cell 1** = V1 (baseline), **Cell 2** = V2 (reweighted features), **Cell 3** = V3 (enhanced RF), **Cell 4** = V4 (32 features including engineered combinations, tuned hyperparameters). |
-
-### Track B — RF V5 ★ Best Model
-
-| Step | Notebook | What it does |
-|------|----------|-------------|
-| 5 | `05_FeatureExtraction` | Same as Track A, if not already done. |
-| 6 | `06b_centre_focused_features` | Extracts centre-focused bar features from the inner 30–40% of the galactic radius, where bars actually exist. **Run Cell 2 only** (Cell 1 is an earlier, superseded attempt). |
-| 7 | `07_ForestClassify` | **Run Cell 0 only** ("CENTER-FOCUSED BAR DETECTION"). |
-
-### After either track
-
-| Step | Notebook | What it does |
-|------|----------|-------------|
-| 8 | `08_confusionmatriximages` | Loads the FITS files for each prediction category (TP/TN/FP/FN) and makes the 2×2 galaxy grids shown above. Point it at the predictions CSV from the model you ran. |
-
----
-
-## Features Extracted (22 base features)
-
-**Standard morphology:** DA, DV, Asymmetry (90°/180°), Clumpiness, Concentration, R50, R90, Gini, Ellipticity, Petrosian Radius
-
-**Bar-specific:** Bar-Bulge Ratio (central elongation), Bar Fourier Strength (m=2 azimuthal mode), Central Concentration, Spiral Arm Strength, Angular Momentum Proxy
-
-**Unbarred-specific:** Nuclear Concentration Ratio, Spiral Symmetry Score, Bar Ansae Test, Edge-On Indicator
-
-**Derived:** Radial Profile Ratio (R90/R50), Effective Radius
-
-RF V4 adds engineered combinations of these (32 features in total). RF V5 uses the centre-focused features from `06b`.
-
----
-
-## Results Summary
-
-| Model | Accuracy | Unbarred Recall | Barred Recall | AUC-ROC |
-|-------|----------|-----------------|---------------|---------|
-| SVM (RBF) | 56.41% | 39.58% | 68.12% | 0.583 |
-| RF Version 1 — Baseline | 60.68% | 43.75% | 72.46% | ~0.648 |
-| RF Version 2 — Reweighted features | 64.96% | 45.83% | 78.26% | ~0.677 |
-| RF Version 3 — Enhanced RF | 64.10% | 47.92% | 75.36% | ~0.663 |
-| RF Version 4 — 32 engineered features | 68.38% | 54.17% | 78.26% | ~0.681 |
-| **RF Version 5 — Centre-focused ★** | **70.09%** | **68.75%** | **71.01%** | **~0.77** |
-
-**Key finding:** adding unbarred-specific features (Nuclear Concentration Ratio, Bar Ansae Test, Spiral Symmetry Score) that target the central region improved minority-class (unbarred) recall by **25 percentage points** from baseline to final model, while barred recall stayed similar.
-
-**Top 3 discriminative features (permutation importance, V5):**
-1. Nuclear Concentration Ratio — 9.32%
-2. Gini Coefficient — 8.88%
-3. Bar Ansae Test — 8.59%
-
-**How the models were evaluated:** hyperparameters were tuned with stratified k-fold cross-validation on the training set only. All scores above are on the same held-out test set of 117 galaxies. Because the five Random Forest versions were developed one after another and compared on that test set, the V5 score may be slightly optimistic; a fresh test sample would confirm it.
-
----
-
-## Data
-
-- **Images:** 584 GALEX NUV FITS images from NASA SkyView / MAST (not included due to file size)
-- **Download:** use `00_download_galex_images.ipynb` with your own `coordinates.csv`, or fetch directly from [mast.stsci.edu](https://mast.stsci.edu)
-- **Labels:** derived from NED / HyperLEDA morphological type strings
-- **Split:** 467 training / 117 test (stratified, random_state=42)
-- **Class distribution:** Barred 53.9% / Unbarred 45.7% / Unknown type string 0.4%
-
----
-
-## Stack
-
-Python 3.11, Astropy, Scikit-learn, Scikit-image, OpenCV, SciPy, NumPy, Matplotlib, Seaborn, Pandas, Selenium
-
----
+GALEX data from NASA MAST and the CDS hips2fits service. GALEX Ultraviolet Atlas of Nearby Galaxies (Gil de Paz et al. 2007). RC3 (de Vaucouleurs et al. 1991) via VizieR. Galaxy Zoo DESI (Walmsley et al. 2023). Zoobot (Walmsley et al. 2023).
 
 ## Author
 
-**Aaradhya Sahu**
-Internship: Space Astronomy Group, URSC-ISRO
-GitHub: [github.com/aaradhya233](https://github.com/aaradhya233)
+**Aaradhya Sahu** · internship at the Space Astronomy Group, URSC-ISRO · [github.com/aaradhya233](https://github.com/aaradhya233)
