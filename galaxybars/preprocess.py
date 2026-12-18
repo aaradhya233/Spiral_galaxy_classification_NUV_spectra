@@ -9,7 +9,7 @@ import cv2
 import numpy as np
 from astropy.io import fits
 from astropy.stats import sigma_clipped_stats
-from scipy.ndimage import binary_dilation, label, median_filter
+from scipy.ndimage import binary_dilation, gaussian_filter, label, median_filter
 
 from . import config
 
@@ -22,7 +22,7 @@ def background(img):
     return median, std
 
 
-def galaxy_radius(img, bg, noise):
+def galaxy_radius(img, bg, noise, min_r=30):
     """Radius in pixels of the central object (same scoring as the original notebook)."""
     cy, cx = img.shape[0] // 2, img.shape[1] // 2
     clean = np.clip(img - bg, 0, None)
@@ -45,7 +45,7 @@ def galaxy_radius(img, bg, noise):
         return 50
     ys, xs = np.nonzero(labels == best)
     radius = int(np.percentile(np.hypot(xs - cx, ys - cy), 90))
-    return max(30, min(radius, min(img.shape) // 2 - 10))
+    return max(min_r, min(radius, min(img.shape) // 2 - 10))
 
 
 def normalise(img):
@@ -80,21 +80,56 @@ def make_cutout_v3(img, size=config.CUTOUT_SIZE):
     Upsampling uses linear interpolation (cubic can overshoot and invent ring structure).
     Returns (linear, asinh, radius_px, crop_px).
     """
+    lin, ash, r, crop, _ = cutout_v3(img, size, min_r=30, recentre_on=False)
+    return lin, ash, r, crop
+
+
+def recentre(img, bg, r, cy, cx, iters=5):
+    """Light-weighted centroid inside radius r of a lightly smoothed, background-subtracted image.
+    Bar features are measured around the cutout centre, so an off-centre galaxy fakes m=1/m=2 signal."""
+    sm = gaussian_filter(np.clip(img - bg, 0, None), 1.5)
+    yy, xx = np.mgrid[0:img.shape[0], 0:img.shape[1]]
+    y0, x0 = cy, cx
+    for _ in range(iters):
+        w = sm * (np.hypot(yy - cy, xx - cx) < max(0.5 * r, 4))
+        if w.sum() <= 0:
+            break
+        cy, cx = (w * yy).sum() / w.sum(), (w * xx).sum() / w.sum()
+    if np.hypot(cy - y0, cx - x0) > 0.5 * r:  # ran off to a neighbour: keep the catalogue position
+        return y0, x0
+    return cy, cx
+
+
+def cutout_v3(img, size=config.CUTOUT_SIZE, min_r=8, r_bounds=None, recentre_on=True):
+    """v3 cutout. Fixes found in the pipeline audit (2026-12-18):
+      * min_r 8 px instead of 30: the 30 px floor made small galaxies a dot in a mostly empty crop
+        (Galaxy Zoo: crop radius was a median 14x the optical half-light radius)
+      * r_bounds=(lo, hi) px from a catalogue size, when known: stops the detector from grabbing a neighbour
+        (20% of Galaxy Zoo crops had hit the 140 px maximum = whole image)
+      * re-centred on the galaxy light (26% Atlas / 43% GZ were off-centre by > 10% of the radius)
+    Returns (linear, asinh, radius_px, crop_px, snr)."""
     img = np.nan_to_num(img.astype(np.float32), nan=0.0)
     bg, noise = background(img)
-    r = galaxy_radius(img, bg, noise)
+    r = galaxy_radius(img, bg, noise, min_r=min_r)
+    if r_bounds is not None:
+        r = int(np.clip(r, *r_bounds))
+    cy, cx = img.shape[0] / 2 - 0.5, img.shape[1] / 2 - 0.5
+    if recentre_on:
+        cy, cx = recentre(img, bg, r, cy, cx)
     crop = int(r * 2 * 1.4)
     crop += crop % 2
-    crop = min(crop, min(img.shape))
-    cy, cx = img.shape[0] // 2, img.shape[1] // 2
-    half = crop // 2
-    cut = img[cy - half: cy - half + crop, cx - half: cx - half + crop] - bg
+    crop = max(min(crop, min(img.shape)), 8)
+    # sub-pixel crop around (cx, cy); pixels outside the image are filled with the background
+    cut = cv2.getRectSubPix(img - bg, (crop, crop), (float(cx), float(cy)), patchType=cv2.CV_32F)
     interp = cv2.INTER_AREA if cut.shape[0] > size else cv2.INTER_LINEAR
     resized = np.clip(cv2.resize(cut, (size, size), interpolation=interp), 0, None)
     linear = resized / (resized.max() + 1e-12)
     st = np.arcsinh(resized / (3 * max(noise, 1e-6)))
     asinh = st / (st.max() + 1e-12)
-    return linear.astype(np.float32), asinh.astype(np.float32), r, crop
+    yy, xx = np.mgrid[0:img.shape[0], 0:img.shape[1]]
+    ap = np.hypot(yy - cy, xx - cx) < r
+    snr = float((img[ap] - bg).sum() / (max(noise, 1e-9) * np.sqrt(ap.sum())))
+    return linear.astype(np.float32), asinh.astype(np.float32), r, crop, snr
 
 
 def load_raw(path):

@@ -26,7 +26,7 @@ from sklearn.model_selection import train_test_split
 
 from . import config, features, features_v1, hips
 from .catalog import load_galaxies
-from .preprocess import load_raw, make_cutout, make_cutout_v3
+from .preprocess import cutout_v3, load_raw, make_cutout
 
 GZ_DIR = config.DATA / "gz_desi"
 GZ_CSV = config.ROOT / "data" / "catalog" / "gz_galaxies.csv"
@@ -100,17 +100,26 @@ def fetch():
     return status
 
 
-def _cutouts_and_features(names, paths, out_stem):
-    """v1 (original features) on the original 1-99% stretch = baseline; v2 bar features on the
-    unclipped linear cutout; asinh cutouts saved for Zoobot."""
+def radius_bounds(th50_arcsec):
+    """Crop-radius limits in pixels from the optical half-light radius: 2-5x, at least 8 px."""
+    th = th50_arcsec / 1.5
+    lo = max(8, int(round(2 * th)))
+    return lo, max(lo, int(round(5 * th)))
+
+
+def _cutouts_and_features(names, paths, out_stem, sizes=None):
+    """v1 (original features) on the original 1-99% stretch + crop = baseline; v2 bar features on the
+    fixed v3 cutout (unclipped, re-centred, size-bounded); asinh cutouts saved for Zoobot."""
     rows, imgs, keep = [], [], []
-    for n, p in zip(names, paths):
+    sizes = [None] * len(names) if sizes is None else list(sizes)
+    for n, p, size in zip(names, paths, sizes):
         if not p.exists():
             continue
         try:
             raw = load_raw(p)
             old, _, _ = make_cutout(raw)
-            lin, ash, r, c = make_cutout_v3(raw)
+            bounds = radius_bounds(size) if size is not None and np.isfinite(size) else None
+            lin, ash, r, c, snr = cutout_v3(raw, r_bounds=bounds)
             if (lin > 0).sum() < 50:  # nothing above background: galaxy not detected in NUV
                 print("blank cutout (no NUV detection)", n)
                 continue
@@ -119,7 +128,7 @@ def _cutouts_and_features(names, paths, out_stem):
         except Exception as e:  # failed centre detection etc.: flag, don't crash
             print("crop/feature failed", n, e)
             continue
-        rows.append({"name": n, "radius_px": float(r), "crop_px": int(c), **v1, **v2})
+        rows.append({"name": n, "radius_px": float(r), "crop_px": int(c), "snr": snr, **v1, **v2})
         imgs.append(ash)
         keep.append(n)
     df = pd.DataFrame(rows)
@@ -133,7 +142,7 @@ def _cutouts_and_features(names, paths, out_stem):
 def prepare():
     from .catalog import file_stem
     d = pd.read_csv(GZ_CSV)
-    _cutouts_and_features(d["name"], [HIPS_GZ / f"{n}.fits" for n in d["name"]], "hips_gz")
+    _cutouts_and_features(d["name"], [HIPS_GZ / f"{n}.fits" for n in d["name"]], "hips_gz", d[SIZE_COL])
     a = load_galaxies()
     _cutouts_and_features(a["name"], [HIPS_ATLAS / f"{file_stem(n)}.fits" for n in a["name"]], "hips_atlas_clean")
 

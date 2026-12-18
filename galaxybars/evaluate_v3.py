@@ -38,12 +38,12 @@ def models():
     rf = make_pipeline(StandardScaler(), RandomForestClassifier(**RF))
     lr = make_pipeline(StandardScaler(), LogisticRegressionCV(Cs=np.logspace(-4, 1, 12), cv=5, scoring="roc_auc",
                                                               class_weight="balanced", max_iter=5000))
-    return {"v5_rf": ("v1_", rf), "v2_rf": ("v2_", rf), "zoobot_lr": ("z", lr)}
+    return {"v5_rf": ("v1_", rf), "v2_rf": ("v2_", rf), "zoobot_lr": ("z", lr), "zoobot_raw_lr": ("r", lr)}
 
 
-def _emb(stem):
-    e = np.load(config.DATA / f"embeddings_zoobot_{stem}.npz", allow_pickle=True)
-    z = pd.DataFrame(e["X"], columns=[f"z{i}" for i in range(e["X"].shape[1])])
+def _emb(stem, variant="", prefix="z"):
+    e = np.load(config.DATA / f"embeddings_zoobot{variant}_{stem}.npz", allow_pickle=True)
+    z = pd.DataFrame(e["X"], columns=[f"{prefix}{i}" for i in range(e["X"].shape[1])])
     z.insert(0, "name", e["names"])
     return z
 
@@ -51,11 +51,11 @@ def _emb(stem):
 def load():
     a = load_galaxies()
     a = a[a["family"].isin(["strong", "weak", "none"])].assign(source="atlas", size=np.nan)
-    a = a.merge(pd.read_csv(config.DATA / "features_hips_atlas_clean.csv"), on="name").merge(_emb("hips_atlas_clean"), on="name")
+    a = a.merge(pd.read_csv(config.DATA / "features_hips_atlas_clean.csv"), on="name").merge(_emb("hips_atlas_clean"), on="name").merge(_emb("hips_atlas_clean", "_raw", "r"), on="name")
     g = pd.read_csv(gz.GZ_CSV).assign(source="gz").rename(columns={gz.SIZE_COL: "size"})
-    g = g.merge(pd.read_csv(config.DATA / "features_hips_gz.csv"), on="name").merge(_emb("hips_gz"), on="name")
+    g = g.merge(pd.read_csv(config.DATA / "features_hips_gz.csv"), on="name").merge(_emb("hips_gz"), on="name").merge(_emb("hips_gz", "_raw", "r"), on="name")
     keep = ["name", "source", "family", "split", "size"]
-    feats = [c for c in a.columns if c.startswith(("v1_", "v2_")) or (c[0] == "z" and c[1:].isdigit())]
+    feats = ["snr"] + [c for c in a.columns if c.startswith(("v1_", "v2_")) or (c[0] in "zr" and c[1:].isdigit())]
     return pd.concat([a[keep + feats], g[keep + feats]], ignore_index=True)
 
 
@@ -82,16 +82,19 @@ def oof_threshold(model, X, y):
 
 def run():
     df = load()
-    report, lines = {}, ["| task | train set | n train | model | CV AUC | Atlas test AUC [95% CI] | Atlas bal.acc | GZ test AUC [95% CI] | GZ bal.acc |",
-                         "|---|---|---|---|---|---|---|---|---|"]
+    report, lines = {}, ["| task | train set | n train | model | CV AUC | Atlas test AUC [95% CI] | Atlas bal.acc | Atlas not edge-on AUC (n) | GZ test AUC [95% CI] | GZ bal.acc |",
+                         "|---|---|---|---|---|---|---|---|---|---|"]
     for task, fams in TASKS.items():
         d = df[df["family"].isin(fams)].copy()
         d["y"] = (d["family"] != "none").astype(int)
-        exams = {"atlas_test": d[(d.source == "atlas") & (d.split == "test")],
+        at = d[(d.source == "atlas") & (d.split == "test")]
+        exams = {"atlas_test": at,
+                 # rule fixed in advance, label-blind: drop discs measured edge-on in NUV (outer axis ratio < 0.35)
+                 "atlas_test_not_edge_on": at[at["v2_outer_q"] >= 0.35],
                  "gz_test": d[(d.source == "gz") & (d.split == "test") & (d["size"] >= 3)]}
         for ts_name, tr in train_sets(d).items():
             for m_name, (prefix, model) in models().items():
-                cols = [c for c in d.columns if c.startswith(prefix) and (prefix != "z" or c[1:].isdigit())]
+                cols = [c for c in d.columns if c.startswith(prefix) and (prefix not in ("z", "r") or c[1:].isdigit())]
                 Xtr, ytr = tr[cols].to_numpy(float), tr["y"].to_numpy()
                 med = np.nanmedian(Xtr, axis=0)
                 fill = lambda X: np.where(np.isnan(X), med, X)  # noqa: E731  NaNs -> train medians
@@ -103,9 +106,9 @@ def run():
                     y, p = ex["y"].to_numpy(), fit.predict_proba(fill(ex[cols].to_numpy(float)))[:, 1]
                     res[ex_name] = {"n": len(ex), **scores(y, p, thr), "auc_ci95": bootstrap_ci(y, p, n=1000)["auc"]}
                 report[f"{task}|{ts_name}|{m_name}"] = res
-                at, gt = res["atlas_test"], res["gz_test"]
+                at, gt, ae = res["atlas_test"], res["gz_test"], res["atlas_test_not_edge_on"]
                 line = (f"| {task} | {ts_name} | {len(tr)} | {m_name} | {cv_auc:.3f} | {at['auc']:.3f} "
-                        f"[{at['auc_ci95'][0]:.2f}-{at['auc_ci95'][1]:.2f}] | {at['balanced_accuracy']:.3f} | {gt['auc']:.3f} "
+                        f"[{at['auc_ci95'][0]:.2f}-{at['auc_ci95'][1]:.2f}] | {at['balanced_accuracy']:.3f} | {ae['auc']:.3f} ({ae['n']}) | {gt['auc']:.3f} "
                         f"[{gt['auc_ci95'][0]:.2f}-{gt['auc_ci95'][1]:.2f}] | {gt['balanced_accuracy']:.3f} |")
                 lines.append(line)
                 print(line, flush=True)

@@ -100,6 +100,37 @@ Scope set by the user: UV track only, stop if > 2-3 h. Took ~1.25 h.
   5. Caveat: Zoobot was pretrained on GZ DESI volunteer answers (optical), so its GZ-test number may be optimistic;
      the Atlas test is the fair exam.
 
+## v3 pipeline audit + fixes (2026-12-18, reports/eval_v3.md now holds the FIXED run)
+Checked every step for silent signal loss:
+- OK: image resolution (GALEX HiPS stored at 0.8"/px, finer than native 1.5"); labels; split; no Atlas/GZ overlap;
+  thresholds from training OOF only; NaN fill from train medians.
+- OK (data limit, not a bug): GZ galaxies mostly have shallow AIS exposures (~100 s) -> many zero-count pixels;
+  median aperture S/N 64 (p10 17), stored as `snr`.
+- FIXED crop floor: radius minimum 30 px made small galaxies a dot (GZ crop radius = median 14x optical half-light
+  radius, 53% at the floor). Now min 8 px.
+- FIXED crop cap: 20% of GZ crops hit the 140 px maximum (detector grabbed a neighbour). GZ radius now bounded to
+  2-5x the catalogue half-light radius (galaxybars.gz.radius_bounds). Result: median 4.9x.
+- FIXED centring: 26% Atlas / 43% GZ had light centroid > 10% of the radius off the cutout centre (fakes m=1/m=2).
+  Now re-centred on the light centroid (preprocess.recentre), sub-pixel crop.
+- TESTED Zoobot input: ImageNet mean/std (timm default; the hub config is the timm template) vs raw 0-1.
+  Rule set BEFORE the test run: pick by training CV.
+- Atlas test without edge-on discs (outer q >= 0.35, label-blind): only 7 of 107 dropped; no change.
+1071 GZ galaxies after fixes (26 more undetected in NUV with tight crops).
+
+Effect (bar task; before -> after fixes). Training CV (the stable measure) improved for the bar-feature model:
+v2_rf CV 0.584->0.624 (atlas), 0.506->0.537 (gz3), 0.610->0.629 (atlas+gz3); Zoobot CV +0.0-0.02.
+Atlas test moved within noise (CI +/-0.1): zoobot atlas 0.653->0.654, gz3 0.665->0.695, gz4 0.618->0.736,
+atlas+gz3 0.677->0.686; strong_vs_none atlas+gz3 0.672->0.599 (GZ test 0.655->0.715).
+Zoobot input by the pre-set CV rule: raw wins CV in 6 of 8 configs (atlas+gz3 bar: 0.661 vs 0.656, a tie), but the
+ImageNet version scores higher on the Atlas test in most rows. Not switched on the test result.
+
+FINAL (fixed before looking: all training data = atlas+gz3, Zoobot + logistic regression, input by CV = raw):
+  bar: Atlas test AUC 0.636 [0.53-0.74], GZ test 0.614 [0.54-0.68]
+  (ImageNet-normalised twin: 0.686 [0.58-0.78] / 0.629, reported, not selected).
+Across all 16 Zoobot rows Atlas test AUC is 0.55-0.74 (most 0.60-0.70); hand-made features 0.37-0.61.
+Honest headline: a real but modest bar signal in GALEX NUV, AUC ~0.65 +/- 0.1, limited by resolution and test size.
+Stopped here: ~2.5 h used of the user's 2-3 h v3 budget.
+
 ## Next steps (after v3)
 1. README with honest numbers (V5 test-set threshold, galaxy-type finding, NUV bar limit, Zoobot transfer); CLI;
    move notebooks to legacy/.
