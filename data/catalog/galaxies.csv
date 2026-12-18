@@ -1,0 +1,691 @@
+name,atlas_id,ra,dec,distance_mpc,morph_type,t_type,family,label,label_original,in_original,split
+ARP 256 NED01,arp256ned01,00 18 50.900,-10 22 36.60,115.000,SB(s)b pec?,3.000,strong,1,1.0,False,train
+ARP 256 NED02,arp256ned02,00 18 50.100,-10 21 41.80,116.000,SB(s)c pec,4.500,strong,1,1.0,False,train
+ARP 314 NED01,arp314ned01,22 58 02.198,-03 46 10.90,52.000,(R')SA(s)bc:pec,4.000,none,0,0.0,True,train
+ARP 314 NED02,arp314ned02,22 58 07.500,-03 47 19.60,52.000,SB(rs)cd: pec,6.000,strong,1,1.0,True,train
+ARP 314 NED03,arp314ned03,22 58 07.303,-03 48 38.40,53.000,(R')SB(s)dm pec,8.000,strong,1,1.0,False,train
+CGCG 014-032,cgcg014-032,12 25 40.898,-02 57 02.70,108.000,(R')SB(r)ab?,2.200,strong,1,1.0,False,train
+CGCG 023-019,cgcg023-019,16 10 14.602,+01 03 20.50,121.000,SAB(s)dm:,8.000,weak,1,1.0,True,train
+CGCG 097-068,cgcg097-068,11 42 24.499,+20 07 09.90,87.000,Sbc,,unknown,,0.0,True,unlabelled
+CGCG 377-039,cgcg377-039,22 11 52.903,+00 06 31.40,143.000,SB(rs)bc,3.500,strong,1,1.0,True,train
+Centaurus A,centaurusa,13 25 27.602,-43 01 08.80,3.800,S0 pec,,unknown,,0.0,True,unlabelled
+ESO 034-G013,eso034-g013,06 43 47.400,-73 40 31.41,86.000,SA(rs)c,4.500,none,0,0.0,True,train
+ESO 059-G007,eso059-g007,07 36 12.300,-69 47 46.61,14.000,SAB(rs)0/a,-0.300,weak,1,1.0,False,train
+ESO 059-G010,eso059-g010,07 37 36.701,-69 45 13.21,14.000,SA(rs)cd,6.000,none,0,0.0,False,train
+ESO 059-G011,eso059-g011,07 38 12.000,-69 28 31.50,18.000,SB(s)0/a,-0.500,strong,1,1.0,False,train
+ESO 204-G006,eso204-g006,05 24 50.400,-48 27 16.40,190.000,(R)SA(r)a,1.000,none,0,0.0,True,train
+ESO 204-G007,eso204-g007,05 25 06.000,-48 35 12.20,102.000,SB(s)b? sp,3.000,strong,1,1.0,False,train
+ESO 243-G051,eso243-g051,01 11 19.300,-45 55 55.60,89.000,Sb,1.000,unknown,,0.0,True,unlabelled
+ESO 263-G033,eso263-g033,10 24 47.501,-43 57 51.60,38.000,(R')SA(s)0-:,-3.000,none,0,0.0,False,train
+ESO 285-G009,eso285-g009,20 25 11.902,-43 15 24.60,42.000,SB(s)d,7.000,strong,1,1.0,False,train
+ESO 291-G005,eso291-g005,23 11 56.698,-43 43 17.19,146.000,(R-1)SB(l)0/a,1.000,strong,1,1.0,False,test
+ESO 291-G006,eso291-g006,23 12 22.697,-43 52 23.20,354.000,SA0-:,-3.000,none,0,0.0,False,train
+ESO 291-G009,eso291-g009,23 13 58.601,-42 43 39.19,239.000,SA0*-,-4.000,none,0,0.0,True,test
+ESO 296-G002,eso296-g002,01 09 02.600,-37 17 19.99,91.000,(R'-1)SB(r)ab,1.100,strong,1,1.0,True,train
+ESO 317-G019,eso317-g019,10 23 02.299,-39 09 59.61,38.000,(R'-1)SAB(rl)a,1.000,weak,1,1.0,True,train
+ESO 317-G023,eso317-g023,10 24 42.499,-39 18 21.20,38.000,(R'-1)SB(rs)a,1.000,strong,1,1.0,True,train
+ESO 341-G013,eso341-g013,20 47 08.796,-38 05 18.70,97.000,S0?,,unknown,,0.0,True,unlabelled
+ESO 343-G018,eso343-g018,21 41 28.104,-39 45 53.69,67.000,Sc: sp,5.000,unknown,,0.0,True,unlabelled
+ESO 346-G006,eso346-g006,22 52 39.302,-40 19 49.30,137.000,Sc: pec,5.000,unknown,,0.0,True,unlabelled
+ESO 349-G014,eso349-g014,23 58 27.898,-32 56 39.29,174.000,Sc,,unknown,,0.0,True,unlabelled
+ESO 351-G028,eso351-g028,00 59 29.400,-36 11 11.80,47.000,SB(s)c: pec,4.700,strong,1,1.0,True,train
+ESO 352-G002,eso352-g002,01 04 30.400,-33 39 16.10,140.000,Sc,,unknown,,0.0,True,unlabelled
+ESO 352-G007,eso352-g007,01 07 36.000,-33 38 16.40,142.000,(R')SB(rs)a,1.000,strong,1,1.0,True,train
+ESO 352-G050,eso352-g050,01 21 07.300,-35 12 07.10,81.000,Sbc? sp,4.000,unknown,,0.0,True,unlabelled
+ESO 352-G057,eso352-g057,01 22 02.400,-34 11 48.40,76.000,SB(s)0*0* pec,-2.000,strong,1,1.0,True,test
+ESO 352-G062,eso352-g062,01 23 06.900,-34 44 03.80,134.000,Sbc,4.700,unknown,,0.0,True,unlabelled
+ESO 352-G064,eso352-g064,01 23 34.900,-34 56 09.10,83.000,S0-: sp,-3.000,unknown,,0.0,True,unlabelled
+ESO 352-G069,eso352-g069,01 24 14.100,-34 43 34.71,84.000,SB(s)ab? pec,2.200,strong,1,1.0,True,train
+ESO 357-G025,eso357-g025,03 23 37.300,-35 46 42.20,23.000,SAB0*0*:,-2.500,weak,1,1.0,True,train
+ESO 358-G042,eso358-g042,03 38 09.200,-34 31 06.70,13.000,SB0*0*:,-2.000,strong,1,1.0,False,train
+ESO 380-G029,eso380-g029,12 26 54.401,-36 25 27.20,56.000,SB(s)m:,9.000,strong,1,1.0,True,train
+ESO 404-G023,eso404-g023,22 02 41.602,-33 48 18.19,62.000,SB(rs)bc,4.000,strong,1,1.0,True,train
+ESO 406-G042,eso406-g042,23 02 14.201,-37 05 01.40,17.000,SAB(s)m:,8.700,weak,1,1.0,False,test
+ESO 407-G007,eso407-g007,23 09 39.396,-36 25 12.30,21.000,SAb? sp,3.000,none,0,0.0,True,train
+ESO 407-G009,eso407-g009,23 12 44.897,-37 12 28.50,20.000,SB(s)d:,7.000,strong,1,1.0,True,train
+ESO 407-G014,eso407-g014,23 17 39.499,-34 47 26.90,37.000,SB(s)c?,5.000,strong,1,1.0,True,train
+ESO 415-G011,eso415-g011,02 14 15.600,-32 03 12.10,47.000,SB(s)b pec?,3.000,strong,1,1.0,True,train
+ESO 418-G008,eso418-g008,03 31 30.700,-30 12 48.00,14.000,SB(r)d,8.000,strong,1,1.0,True,train
+ESO 422-G027,eso422-g027,05 05 07.101,-31 47 03.10,53.000,SAB(r)c,5.000,weak,1,1.0,True,train
+ESO 435-G014,eso435-g014,09 57 48.398,-28 30 23.60,36.000,Sc: sp,5.000,unknown,,0.0,True,unlabelled
+ESO 440-G004,eso440-g004,11 45 41.899,-28 21 59.50,23.000,SB(s)dm,8.000,strong,1,1.0,True,train
+ESO 444-G087,eso444-g087,13 38 12.000,-31 25 01.10,61.000,(R')SB(r)ab,1.000,strong,1,1.0,True,train
+ESO 466-G005,eso466-g005,21 45 32.299,-29 04 24.40,83.000,Sb,,unknown,,0.0,True,unlabelled
+ESO 467-G058,eso467-g058,22 26 05.801,-30 52 04.60,119.000,SA0/a: pec,,none,0,0.0,False,train
+ESO 468-G006,eso468-g006,22 31 18.202,-28 23 59.30,36.000,SB(s)d pec,7.000,strong,1,1.0,True,train
+ESO 469-G015,eso469-g015,23 08 55.598,-30 51 28.50,21.000,Sb: sp,3.000,unknown,,0.0,True,unlabelled
+ESO 534-G032,eso534-g032,22 56 44.897,-24 57 09.10,129.000,SAB(s)c:,5.000,weak,1,1.0,True,test
+ESO 540-G025,eso540-g025,00 47 37.900,-20 31 10.20,89.000,SB(s)c pec:,4.500,strong,1,1.0,True,train
+ESO 548-G068,eso548-g068,03 40 19.200,-18 55 53.40,22.000,SB(s)0-: sp,-2.500,strong,1,1.0,True,train
+ESO 556-G012,eso556-g012,06 17 49.200,-21 03 38.00,34.000,SB(s)m,8.700,strong,1,1.0,False,train
+IC 0159,ic0159,01 46 25.100,-08 38 11.90,55.000,SB(rs)b pec:,3.000,strong,1,1.0,True,train
+IC 0243,ic0243,02 38 32.200,-06 54 07.70,102.000,(R')SB(rs)0/a,,strong,1,1.0,True,train
+IC 0343,ic0343,03 40 07.100,-18 26 36.50,24.000,SB(rs)0+:,-1.000,strong,1,1.0,True,test
+IC 0522,ic0522,08 54 34.901,+57 10 00.20,76.000,S0,-2.000,unknown,,0.0,True,unlabelled
+IC 0531,ic0531,09 17 50.801,-00 16 42.50,74.000,(R')SB(rs)ab?,1.700,strong,1,1.0,True,train
+IC 0671,ic0671,11 07 31.601,+00 46 59.20,169.000,SAB(r)bc:,4.200,weak,1,1.0,True,test
+IC 0673,ic0673,11 09 25.301,-00 05 51.80,55.000,(R')SAB(rs)c,5.000,weak,1,1.0,True,train
+IC 0783,ic0783,12 21 38.801,+15 44 42.70,17.000,SAB(rs)0/a?,,weak,1,1.0,False,train
+IC 0796,ic0796,12 29 26.302,+16 24 17.20,17.000,S0/a,,unknown,,0.0,True,unlabelled
+IC 0842,ic0842,13 00 39.701,+29 01 10.00,107.000,Sb,,unknown,,0.0,True,unlabelled
+IC 0843,ic0843,13 01 33.600,+29 07 50.00,108.000,S0,-2.000,unknown,,0.0,True,unlabelled
+IC 0952,ic0952,13 53 41.899,+03 22 38.60,67.000,SBbc,4.000,strong,1,1.0,True,train
+IC 1063,ic1063,14 52 11.002,+04 40 55.40,201.000,SBb,3.000,strong,1,1.0,True,train
+IC 1071,ic1071,14 54 12.499,+04 45 00.10,120.000,S0,-2.000,unknown,,0.0,True,unlabelled
+IC 1222,ic1222,16 35 09.101,+46 12 51.01,136.000,SAB(s)c,5.000,weak,1,1.0,True,test
+IC 1248,ic1248,17 11 40.202,+59 59 44.19,76.000,SB(r)c,5.000,strong,1,1.0,True,train
+IC 1251,ic1251,17 10 13.198,+72 24 38.51,21.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+IC 1554,ic1554,00 33 07.400,-32 15 30.10,22.000,SB:(r:)0/a,-0.500,strong,1,1.0,False,train
+IC 1616,ic1616,01 04 56.200,-27 25 45.70,78.000,SB(rs)bc,4.300,strong,1,1.0,True,train
+IC 1698,ic1698,01 25 22.100,+14 50 18.90,93.000,S0,-2.000,unknown,,0.0,True,unlabelled
+IC 1755,ic1755,01 57 09.800,+14 32 59.60,114.000,Sa,1.000,unknown,,0.0,True,unlabelled
+IC 2163,ic2163,06 16 28.001,-21 22 33.10,36.000,SB(rs)c pec,5.000,strong,1,1.0,False,train
+IC 2537,ic2537,10 03 51.900,-27 34 15.10,38.000,SAB(rs)c,5.000,weak,1,1.0,True,train
+IC 2574,ic2574,10 28 23.501,+68 24 43.70,4.000,SAB(s)m,9.000,weak,1,1.0,True,train
+IC 3311,ic3311,12 25 33.101,+12 15 37.20,17.000,Sc (on edge),8.000,unknown,,0.0,True,unlabelled
+IC 3330,ic3330,12 25 56.302,+30 50 36.80,100.000,SAB(r)ab:,2.000,weak,1,1.0,True,train
+IC 3467,ic3467,12 32 24.598,+11 47 16.30,17.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+IC 3598,ic3598,12 37 21.101,+28 12 29.60,112.000,SA(r)ab:,1.500,none,0,0.0,True,train
+IC 3949,ic3949,12 58 55.800,+27 49 59.50,111.000,SA0 pec sp,-2.000,none,0,0.0,True,test
+IC 4088,ic4088,13 01 43.399,+29 02 40.30,104.000,Sab,2.000,unknown,,0.0,True,unlabelled
+IC 4218,ic4218,13 17 03.398,-02 15 40.60,84.000,Sa,,unknown,,0.0,True,unlabelled
+IC 4229,ic4229,13 22 26.100,-02 25 05.80,100.000,(R')SB(r)b pec:,3.000,strong,1,1.0,True,train
+IC 4263,ic4263,13 28 33.300,+46 55 36.20,38.000,SB(s)d: sp,6.700,strong,1,1.0,True,test
+IC 4595,ic4595,16 20 44.400,-70 08 33.39,45.000,Sc: sp,5.000,unknown,,0.0,True,unlabelled
+IC 4836,ic4836,19 16 17.899,-60 12 01.20,56.000,SA(s)c,4.300,none,0,0.0,True,train
+IC 4845,ic4845,19 20 22.500,-60 23 21.00,53.000,SAB(rs)ab,2.900,weak,1,1.0,True,train
+IC 4946,ic4946,20 23 58.104,-43 59 43.00,39.000,SB(rl)0*0,-0.100,strong,1,1.0,True,train
+IC 5156,ic5156,22 03 14.897,-33 50 18.40,37.000,SB(rs)ab,1.600,strong,1,1.0,True,train
+IC 5264,ic5264,22 56 52.999,-36 33 14.99,26.000,Sab pec sp,2.300,unknown,,0.0,True,unlabelled
+IC 5287,ic5287,23 09 20.302,+00 45 23.30,139.000,(R')SB(r)b,3.000,strong,1,1.0,True,train
+IC 5304,ic5304,23 18 52.603,-10 15 33.40,137.000,SAB0- pec:,-3.000,weak,1,1.0,False,train
+IC 5325,ic5325,23 28 43.404,-41 20 00.50,19.000,SAB(rs)bc,4.000,weak,1,1.0,True,train
+KUG 0156-084,kug0156-084,01 58 51.900,-08 09 44.80,67.000,SB(r)c pec,4.600,strong,1,1.0,True,train
+KUG 0210-078,kug0210-078,02 13 15.800,-07 39 42.80,67.000,(R')SB(rs)a,1.000,strong,1,1.0,True,train
+KUG 0214-057,kug0214-057,02 17 19.400,-05 28 50.40,75.000,SB?,,strong,1,1.0,True,train
+KUG 0232-079,kug0232-079,02 34 48.400,-07 41 00.90,93.000,SB(s)c,5.000,strong,1,1.0,True,train
+KUG 0319-072,kug0319-072,03 22 17.500,-07 05 26.50,37.000,SA(r)ab pec:,2.000,none,0,0.0,True,train
+MESSIER 031,messier031,00 42 44.300,+41 16 08.50,0.780,SA(s)b,3.000,none,0,0.0,True,train
+MESSIER 033,messier033,01 33 50.900,+30 39 35.80,0.840,SA(s)cd,6.000,none,0,0.0,True,test
+MESSIER 051a,messier051a,13 29 52.702,+47 11 42.60,8.400,SA(s)bc pec;HII,4.000,none,0,0.0,True,train
+MESSIER 051b,messier051b,13 29 59.602,+47 15 58.10,8.400,SB0-1 pec,90.000,strong,1,1.0,False,train
+MESSIER 058,messier058,12 37 43.601,+11 49 05.10,17.000,SAB(rs)b;LINER,3.000,weak,1,1.0,True,train
+MESSIER 064,messier064,12 56 43.800,+21 40 51.90,17.000,(R)SA(rs)ab,2.000,none,0,0.0,True,test
+MESSIER 081,messier081,09 55 33.202,+69 03 55.11,3.600,SA(s)ab;LINER,2.000,none,0,0.0,True,train
+MESSIER 083,messier083,13 37 00.900,-29 51 56.70,4.500,SAB(s)c;HII,5.000,weak,1,1.0,True,train
+MESSIER 086,messier086,12 26 11.700,+12 56 46.40,17.000,S0(3)/E3,-5.000,unknown,,0.0,True,unlabelled
+MESSIER 095,messier095,10 43 57.701,+11 42 13.00,12.000,SB(r)b;HII,3.000,strong,1,1.0,True,test
+MESSIER 096,messier096,10 46 45.698,+11 49 11.80,14.000,SAB(rs)ab;Sy,2.000,weak,1,1.0,True,train
+MESSIER 098,messier098,12 13 48.300,+14 54 01.20,17.000,SAB(s)ab;HII,2.000,weak,1,1.0,True,train
+MESSIER 099,messier099,12 18 49.601,+14 24 59.40,17.000,SA(s)c,5.000,none,0,0.0,True,train
+MESSIER 101,messier101,14 03 12.602,+54 20 56.70,7.500,SAB(rs)cd,6.000,weak,1,1.0,True,test
+MESSIER 106,messier106,12 18 57.499,+47 18 14.20,7.200,SAB(s)bc;LINER,4.000,weak,1,1.0,True,train
+NGC 0024,ngc0024,00 09 56.500,-24 57 47.30,8.200,SA(s)c,5.000,none,0,0.0,True,test
+NGC 0055,ngc0055,00 14 53.600,-39 11 47.90,2.000,SB(s)m: sp,9.000,strong,1,1.0,True,train
+NGC 0099,ngc0099,00 23 59.400,+15 46 13.50,77.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+NGC 0115,ngc0115,00 26 46.600,-33 40 36.09,23.000,SB(s)bc:,4.000,strong,1,1.0,True,test
+NGC 0131,ngc0131,00 29 38.500,-33 15 35.10,18.000,SB(s)b: sp,3.000,strong,1,1.0,True,train
+NGC 0151,ngc0151,00 34 02.800,-09 42 19.20,52.000,SB(r)bc,4.000,strong,1,1.0,True,train
+NGC 0165,ngc0165,00 36 28.900,-10 06 22.20,83.000,SB(rs)bc,4.000,strong,1,1.0,True,train
+NGC 0195,ngc0195,00 39 35.800,-09 11 40.30,69.000,(R)SB(r)a:,1.000,strong,1,1.0,True,train
+NGC 0213,ngc0213,00 41 10.000,+16 28 09.80,79.000,SB(rs)a,1.000,strong,1,1.0,True,train
+NGC 0223,ngc0223,00 42 15.900,+00 50 43.70,76.000,(R')SB(r)0/a:,,strong,1,1.0,True,test
+NGC 0247,ngc0247,00 47 08.600,-20 45 37.40,3.100,SAB(s)d,7.000,weak,1,1.0,True,train
+NGC 0247B,ngc0247b,00 47 35.100,-20 25 43.30,86.000,SB(s)b pec?,3.000,strong,1,1.0,True,test
+NGC 0253,ngc0253,00 47 33.100,-25 17 17.60,3.900,SAB(s)c;HII,5.000,weak,1,1.0,True,train
+NGC 0262,ngc0262,00 48 47.100,+31 57 25.10,66.000,SA(s)0/a:,,none,0,0.0,True,train
+NGC 0266,ngc0266,00 49 47.800,+32 16 39.80,68.000,SB(rs)ab,2.000,strong,1,1.0,True,train
+NGC 0291,ngc0291,00 53 29.900,-08 46 04.10,80.000,(R')SB(r)a:,1.000,strong,1,1.0,True,train
+NGC 0300,ngc0300,00 54 53.500,-37 41 03.79,2.000,SA(s)d,7.000,none,0,0.0,True,train
+NGC 0337,ngc0337,00 59 50.100,-07 34 40.70,25.000,SB(s)d,7.000,strong,1,1.0,True,train
+NGC 0337A,ngc0337a,01 01 33.900,-07 35 17.70,14.000,SAB(s)dm,8.000,weak,1,1.0,True,train
+NGC 0467,ngc0467,01 19 10.100,+03 18 03.00,78.000,SA(s)0*0* pec?,-2.000,none,0,0.0,True,train
+NGC 0470,ngc0470,01 19 44.800,+03 24 35.80,34.000,SA(rs)b,3.000,none,0,0.0,True,train
+NGC 0474,ngc0474,01 20 06.700,+03 24 55.00,33.000,(R')SA(s)0*0*,-2.000,none,0,0.0,False,train
+NGC 0479,ngc0479,01 21 15.700,+03 51 44.20,74.000,SB(rs)bc:,3.700,strong,1,1.0,True,test
+NGC 0491,ngc0491,01 21 20.400,-34 03 47.80,52.000,SB(rs)b:,3.000,strong,1,1.0,False,test
+NGC 0514,ngc0514,01 24 03.900,+12 55 02.60,36.000,SAB(rs)c,5.000,weak,1,1.0,True,train
+NGC 0527,ngc0527,01 23 58.100,-35 06 54.40,80.000,SB(r)0/a?,,strong,1,1.0,True,train
+NGC 0530,ngc0530,01 24 41.700,-01 35 13.50,71.000,SB0+,-0.700,strong,1,1.0,True,train
+NGC 0535,ngc0535,01 25 31.100,-01 24 29.30,69.000,S0+,-0.800,unknown,,0.0,True,unlabelled
+NGC 0538,ngc0538,01 25 26.000,-01 33 02.30,77.000,SB(s)ab:,1.600,strong,1,1.0,False,train
+NGC 0545,ngc0545,01 25 59.100,-01 20 24.80,76.000,SA0-,-3.000,none,0,0.0,False,train
+NGC 0557,ngc0557,01 26 25.100,-01 38 19.40,78.000,SB(rs)0+ pec:,-0.800,strong,1,1.0,True,train
+NGC 0568,ngc0568,01 27 57.000,-35 43 03.69,78.000,SA0- pec:,-3.000,none,0,0.0,False,train
+NGC 0574,ngc0574,01 29 03.100,-35 35 56.09,79.000,(R'-1)SB(rl)b,2.500,strong,1,1.0,True,test
+NGC 0586,ngc0586,01 31 36.900,-06 53 37.50,27.000,SA(s)a:?,1.000,none,0,0.0,True,train
+NGC 0628,ngc0628,01 36 41.800,+15 47 00.50,11.000,SA(s)c,5.000,none,0,0.0,True,train
+NGC 0660,ngc0660,01 43 02.400,+13 38 42.20,12.000,SB(s)a pec;HII,1.000,strong,1,1.0,True,train
+NGC 0676,ngc0676,01 48 57.300,+05 54 27.10,21.000,S0/a: sp,,unknown,,0.0,True,unlabelled
+NGC 0693,ngc0693,01 50 30.900,+06 08 42.80,22.000,S0/a?,,unknown,,0.0,True,unlabelled
+NGC 0706,ngc0706,01 51 50.500,+06 17 48.80,71.000,Sbc?,4.000,unknown,,0.0,True,unlabelled
+NGC 0707,ngc0707,01 51 27.100,-08 30 19.40,77.000,(R')SAB(s)0-:,-3.400,weak,1,1.0,False,train
+NGC 0772,ngc0772,01 59 19.600,+19 00 27.10,36.000,SA(s)b,3.000,none,0,0.0,True,train
+NGC 0774,ngc0774,01 59 34.700,+14 00 29.60,66.000,S0,-2.000,unknown,,0.0,True,unlabelled
+NGC 0778,ngc0778,02 00 19.400,+31 18 46.90,79.000,S0:,-2.000,unknown,,0.0,True,unlabelled
+NGC 0783,ngc0783,02 01 06.600,+31 52 56.90,76.000,SBc,5.000,strong,1,1.0,True,test
+NGC 0787,ngc0787,02 00 48.600,-09 00 09.30,67.000,(R)SA(rs)b:,3.000,none,0,0.0,True,train
+NGC 0809,ngc0809,02 04 19.000,-08 44 07.10,75.000,(R)S0+:,-1.000,unknown,,,True,unlabelled
+NGC 0814,ngc0814,02 10 37.600,-15 46 24.90,21.000,SB0*0* pec:,-2.000,strong,1,1.0,True,train
+NGC 0830,ngc0830,02 08 58.700,-07 46 00.50,54.000,SB0-?,-3.000,strong,1,1.0,True,test
+NGC 0842,ngc0842,02 09 50.800,-07 45 44.80,54.000,SB?(r:)0*0*,,strong,1,1.0,True,train
+NGC 0871,ngc0871,02 17 10.700,+14 32 52.20,54.000,SB(s)c:,5.000,strong,1,1.0,True,train
+NGC 0881,ngc0881,02 18 45.300,-06 38 20.70,74.000,SAB(r)c,5.000,weak,1,1.0,True,train
+NGC 0891,ngc0891,02 22 33.400,+42 20 56.90,9.600,SA(s)b? sp,3.000,none,0,0.0,False,test
+NGC 0895,ngc0895,02 21 36.500,-05 31 17.00,31.000,SA(s)cd,6.000,none,0,0.0,True,train
+NGC 0898,ngc0898,02 23 20.400,+41 57 05.10,81.000,Sab,2.000,unknown,,0.0,True,unlabelled
+NGC 0906,ngc0906,02 25 16.300,+42 05 23.60,69.000,SBab,2.000,strong,1,1.0,True,test
+NGC 0925,ngc0925,02 27 16.900,+33 34 45.00,9.300,SAB(s)d,7.000,weak,1,1.0,True,train
+NGC 0934,ngc0934,02 27 32.900,-00 14 40.30,90.000,SAB0-,-2.500,weak,1,1.0,True,train
+NGC 0955,ngc0955,02 30 33.100,-01 06 30.50,20.000,Sab: sp,1.800,unknown,,0.0,True,unlabelled
+NGC 0959,ngc0959,02 32 23.900,+35 29 40.70,11.000,Sdm:,8.000,unknown,,0.0,True,unlabelled
+NGC 0961,ngc0961,02 41 02.500,-06 56 09.10,17.000,SB(rs)m pec,8.500,strong,1,1.0,True,train
+NGC 0986,ngc0986,02 33 34.300,-39 02 42.20,25.000,(R'-1)SB(rs)b,2.000,strong,1,1.0,True,train
+NGC 0986A,ngc0986a,02 32 41.500,-39 17 46.40,17.000,SB(s)dm,9.700,strong,1,1.0,True,train
+NGC 0991,ngc0991,02 35 32.700,-07 09 16.00,20.000,SAB(rs)c,5.000,weak,1,1.0,True,train
+NGC 1022,ngc1022,02 38 32.700,-06 40 38.70,19.000,(R')SB(s)a;HII,1.000,strong,1,1.0,True,train
+NGC 1023,ngc1023,02 40 24.000,+39 03 47.70,11.000,SB(rs)0-,-3.000,strong,1,1.0,False,train
+NGC 1033,ngc1033,02 40 16.099,-08 46 37.10,103.000,SA(s)c:,5.000,none,0,0.0,True,train
+NGC 1035,ngc1035,02 39 29.100,-08 07 58.60,16.000,SA(s)c?,5.000,none,0,0.0,True,test
+NGC 1042,ngc1042,02 40 24.000,-08 26 00.80,18.000,SAB(rs)cd,6.000,weak,1,1.0,True,test
+NGC 1047,ngc1047,02 40 32.800,-08 08 51.60,18.000,S0+: sp,-0.500,unknown,,0.0,True,unlabelled
+NGC 1055,ngc1055,02 41 45.200,+00 26 35.40,13.000,SBb: sp,3.000,strong,1,1.0,True,test
+NGC 1067,ngc1067,02 43 50.500,+32 30 42.80,66.000,SAB(s)c,5.000,weak,1,1.0,True,train
+NGC 1068,ngc1068,02 42 40.700,-00 00 47.80,14.000,(R)SA(rs)b;Sy1,3.000,none,0,0.0,True,test
+NGC 1069,ngc1069,02 42 59.800,-08 17 22.20,134.000,SAB(s)c,5.000,weak,1,1.0,True,train
+NGC 1072,ngc1072,02 43 31.300,+00 18 24.60,114.000,SB(rs)b:,2.700,strong,1,1.0,True,train
+NGC 1084,ngc1084,02 45 59.900,-07 34 43.10,19.000,SA(s)c,5.000,none,0,0.0,True,train
+NGC 1097,ngc1097,02 46 19.100,-30 16 29.70,15.000,(R'-1:)SB(r'l)b,3.000,strong,1,1.0,True,train
+NGC 1148,ngc1148,02 57 04.400,-07 41 08.40,73.000,SB(rs)d pec?,7.000,strong,1,1.0,True,test
+NGC 1241,ngc1241,03 11 14.600,-08 55 19.70,56.000,SB(rs)b,3.000,strong,1,1.0,True,train
+NGC 1242,ngc1242,03 11 19.300,-08 54 08.70,55.000,SB(rs)c:,5.400,strong,1,1.0,True,train
+NGC 1266,ngc1266,03 16 00.800,-02 25 38.50,31.000,(R')SB(rs)0 pec,-2.000,strong,1,1.0,True,train
+NGC 1285,ngc1285,03 17 53.400,-07 17 52.10,73.000,(R')SB(r)b pec,3.000,strong,1,1.0,True,train
+NGC 1291,ngc1291,03 17 18.600,-41 06 29.10,9.700,(R-1)SB(l)0/a,,strong,1,1.0,True,test
+NGC 1299,ngc1299,03 20 09.700,-06 15 43.00,32.000,SB(rs)b?,3.000,strong,1,1.0,True,train
+NGC 1310,ngc1310,03 21 03.400,-37 06 06.11,22.000,SB(rs)cd,5.000,strong,1,1.0,True,train
+NGC 1316,ngc1316,03 22 41.700,-37 12 29.60,19.000,(R')SAB(s)0*0,-2.000,weak,1,1.0,True,train
+NGC 1317,ngc1317,03 22 44.300,-37 06 13.60,19.000,(R')SAB(rl)0/a,1.000,weak,1,1.0,True,train
+NGC 1326,ngc1326,03 23 56.400,-36 27 52.80,16.000,(R-1)SB(rl)0/a,-1.000,strong,1,1.0,True,train
+NGC 1346,ngc1346,03 30 13.300,-05 32 35.90,56.000,Sb pec?,3.000,unknown,,0.0,True,unlabelled
+NGC 1365,ngc1365,03 33 36.401,-36 08 25.49,20.000,(R')SBb(s)b,3.000,strong,1,1.0,True,train
+NGC 1375,ngc1375,03 35 16.800,-35 15 56.40,7.300,SAB0*0*: sp,-2.000,weak,1,1.0,True,train
+NGC 1380,ngc1380,03 36 27.600,-34 58 33.61,24.000,SA0,-2.000,none,0,0.0,False,train
+NGC 1380A,ngc1380a,03 36 47.500,-34 44 22.61,19.000,S0*0*: sp,-2.000,unknown,,0.0,True,unlabelled
+NGC 1380B,ngc1380b,03 37 09.000,-35 11 42.09,22.000,SAB(s)0-:,-2.700,weak,1,1.0,False,test
+NGC 1381,ngc1381,03 36 31.700,-35 17 42.69,19.000,SA0: sp,-1.600,none,0,0.0,False,train
+NGC 1383,ngc1383,03 37 39.200,-18 20 22.10,25.000,SAB(s)0*0*,-2.000,weak,1,1.0,False,train
+NGC 1385,ngc1385,03 37 28.300,-24 30 04.70,19.000,SB(s)cd,6.000,strong,1,1.0,True,train
+NGC 1386,ngc1386,03 36 46.200,-35 59 57.30,9.100,SB(s)0+,-0.600,strong,1,1.0,True,train
+NGC 1387,ngc1387,03 36 57.100,-35 30 23.90,19.000,SAB(s)0-,-3.000,weak,1,1.0,False,train
+NGC 1389,ngc1389,03 37 11.700,-35 44 46.01,19.000,SAB(s)0-:,-3.300,weak,1,1.0,False,train
+NGC 1391,ngc1391,03 38 53.000,-18 21 14.80,59.000,SB(s)0*0*,-1.500,strong,1,1.0,False,train
+NGC 1393,ngc1393,03 38 38.599,-18 25 40.70,28.000,SA(rl)0*0,-1.900,none,0,0.0,True,train
+NGC 1394,ngc1394,03 39 06.900,-18 17 32.20,58.000,S0*0*: sp,-2.000,unknown,,0.0,True,unlabelled
+NGC 1396,ngc1396,03 38 06.500,-35 26 24.39,8.300,SAB0-:,-3.000,weak,1,1.0,False,train
+NGC 1400,ngc1400,03 39 30.800,-18 41 17.40,25.000,SA0-,-3.000,none,0,0.0,True,train
+NGC 1481,ngc1481,03 54 29.000,-20 25 37.80,22.000,SA0-:,-3.300,none,0,0.0,True,test
+NGC 1482,ngc1482,03 54 38.900,-20 30 08.80,25.000,SA0+ pec sp,-0.800,none,0,0.0,False,train
+NGC 1510,ngc1510,04 03 32.600,-43 24 00.40,10.000,SA0*0* pec?;HII,-2.300,none,0,0.0,False,train
+NGC 1512,ngc1512,04 03 54.300,-43 20 55.90,10.000,SB(r)ab,1.000,strong,1,1.0,True,test
+NGC 1546,ngc1546,04 14 36.500,-56 03 38.90,17.000,SA0+?,-1.300,none,0,0.0,True,train
+NGC 1553,ngc1553,04 16 10.499,-55 46 48.50,17.000,SA(rl)0*0,-2.000,none,0,0.0,True,train
+NGC 1566,ngc1566,04 20 00.399,-54 56 16.10,17.000,(R'-1)SAB(rs)bc,4.000,weak,1,1.0,True,test
+NGC 1672,ngc1672,04 45 42.501,-59 14 50.19,15.000,(R'-1:)SB(r)bc,3.000,strong,1,1.0,True,train
+NGC 1705,ngc1705,04 54 13.500,-53 21 39.81,5.100,SA0- pec:;HII,11.000,none,0,0.0,False,test
+NGC 1808,ngc1808,05 07 42.299,-37 30 46.99,11.000,(R'-1)SAB(s:)b,1.000,weak,1,1.0,True,train
+NGC 1961,ngc1961,05 42 04.799,+69 22 43.29,60.000,SAB(rs)c,5.000,weak,1,1.0,True,train
+NGC 1964,ngc1964,05 33 21.801,-21 56 44.80,21.000,SAB(s)b,3.000,weak,1,1.0,True,train
+NGC 2090,ngc2090,05 47 01.901,-34 15 02.20,11.000,SA:(rs)b,5.000,none,0,0.0,True,train
+NGC 2146,ngc2146,06 18 37.700,+78 21 25.29,16.000,SB(s)ab pec,2.000,strong,1,1.0,True,test
+NGC 2146A,ngc2146a,06 23 55.201,+78 31 48.41,25.000,SAB(s)c:,5.300,weak,1,1.0,True,train
+NGC 2207,ngc2207,06 16 22.000,-21 22 21.60,37.000,SAB(rs)bc pec,4.000,weak,1,1.0,True,train
+NGC 2403,ngc2403,07 36 51.398,+65 36 09.19,3.200,SAB(s)cd,6.000,weak,1,1.0,True,train
+NGC 2442,ngc2442,07 36 23.801,-69 31 50.99,14.000,SAB(s)bc pec,3.700,weak,1,1.0,True,test
+NGC 2500,ngc2500,08 01 53.198,+50 44 13.60,9.900,SB(rs)d,7.000,strong,1,1.0,True,train
+NGC 2537,ngc2537,08 13 14.602,+45 59 23.31,6.900,SB(s)m pec,11.000,strong,1,1.0,True,train
+NGC 2538,ngc2538,08 11 23.100,+03 37 59.10,57.000,(R')SBa,1.000,strong,1,1.0,True,test
+NGC 2541,ngc2541,08 14 40.099,+49 03 41.19,10.000,SA(s)cd,6.000,none,0,0.0,True,train
+NGC 2543,ngc2543,08 12 57.900,+36 15 16.70,37.000,SB(s)b,3.000,strong,1,1.0,True,train
+NGC 2550A,ngc2550a,08 28 39.900,+73 44 52.80,56.000,Sc,5.000,unknown,,0.0,True,unlabelled
+NGC 2551,ngc2551,08 24 50.302,+73 24 43.29,37.000,SA(s)0/a,0.200,none,0,0.0,True,train
+NGC 2552,ngc2552,08 19 20.501,+50 00 34.70,10.000,SA(s)m?,9.000,none,0,0.0,True,train
+NGC 2639,ngc2639,08 43 38.100,+50 12 20.00,50.000,(R)SA(r)a:?,1.000,none,0,0.0,True,train
+NGC 2681,ngc2681,08 53 32.700,+51 18 49.30,13.000,(R')SAB(rs)0/a,,weak,1,1.0,True,train
+NGC 2692,ngc2692,08 56 58.001,+52 03 57.40,60.000,SBab:,1.700,strong,1,1.0,False,train
+NGC 2710,ngc2710,08 59 48.398,+55 42 23.00,39.000,SB(rs)b,3.000,strong,1,1.0,True,train
+NGC 2782,ngc2782,09 14 05.102,+40 06 49.20,39.000,SAB(rs)a;Sy1,1.000,weak,1,1.0,True,train
+NGC 2784,ngc2784,09 12 19.500,-24 10 21.40,7.700,SA(s)0*0*:,-2.000,none,0,0.0,False,train
+NGC 2798,ngc2798,09 17 22.898,+41 59 59.00,27.000,SB(s)a pec,1.000,strong,1,1.0,False,train
+NGC 2799,ngc2799,09 17 31.001,+41 59 38.70,26.000,SB(s)m?,9.000,strong,1,1.0,True,train
+NGC 2841,ngc2841,09 22 02.599,+50 58 35.50,14.000,SA(r)b:;LINER,3.000,none,0,0.0,False,train
+NGC 2854,ngc2854,09 24 03.202,+49 12 15.60,42.000,SB(s)b,3.000,strong,1,1.0,True,train
+NGC 2857,ngc2857,09 24 37.702,+49 21 25.40,73.000,SA(s)c,5.000,none,0,0.0,True,train
+NGC 2870,ngc2870,09 27 53.700,+57 22 31.80,49.000,Sbc,4.000,unknown,,0.0,True,unlabelled
+NGC 2903,ngc2903,09 32 10.099,+21 30 03.00,8.900,SB(s)d,4.000,strong,1,1.0,True,train
+NGC 2916,ngc2916,09 34 57.602,+21 42 18.90,54.000,SA(rs)b?,3.000,none,0,0.0,True,train
+NGC 2976,ngc2976,09 47 15.502,+67 54 59.00,3.600,SAc pec,5.000,none,0,0.0,True,test
+NGC 2992,ngc2992,09 45 42.101,-14 19 35.00,32.000,Sa pec;Sy1,1.000,unknown,,0.0,True,unlabelled
+NGC 2993,ngc2993,09 45 48.300,-14 22 05.90,32.000,Sa pec,1.000,unknown,,0.0,True,unlabelled
+NGC 3018,ngc3018,09 49 41.498,+00 37 16.50,26.000,SB(s)b pec?,3.000,strong,1,1.0,False,train
+NGC 3023,ngc3023,09 49 52.598,+00 37 05.40,26.000,SAB(s)c pec:,5.000,weak,1,1.0,True,train
+NGC 3049,ngc3049,09 54 49.601,+09 16 17.90,22.000,SB(rs)ab;HII,2.000,strong,1,1.0,True,train
+NGC 3073,ngc3073,10 00 52.102,+55 37 07.80,20.000,SAB0-,-2.500,weak,1,1.0,False,test
+NGC 3079,ngc3079,10 01 57.799,+55 40 47.10,19.000,SB(s)c;LINER,7.000,strong,1,1.0,True,train
+NGC 3089,ngc3089,09 59 36.701,-28 19 52.90,36.000,SAB(rs)b,3.000,weak,1,1.0,True,test
+NGC 3109,ngc3109,10 03 06.900,-26 09 34.50,1.100,SB(s)m,9.000,strong,1,1.0,True,train
+NGC 3147,ngc3147,10 16 53.700,+73 24 02.70,44.000,SA(rs)bc,4.000,none,0,0.0,True,train
+NGC 3183,ngc3183,10 21 48.998,+74 10 36.71,48.000,SB(s)bc:,3.500,strong,1,1.0,True,test
+NGC 3185,ngc3185,10 17 38.599,+21 41 17.70,17.000,(R)SB(r)a,1.000,strong,1,1.0,True,test
+NGC 3187,ngc3187,10 17 47.801,+21 52 23.80,17.000,SB(s)c pec,5.000,strong,1,1.0,False,train
+NGC 3190,ngc3190,10 18 05.599,+21 49 55.00,17.000,SA(s)a pec sp,1.000,none,0,0.0,True,train
+NGC 3198,ngc3198,10 19 54.898,+45 32 59.00,17.000,SB(rs)c,5.000,strong,1,1.0,True,train
+NGC 3225,ngc3225,10 25 09.898,+58 09 00.01,34.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+NGC 3238,ngc3238,10 26 43.001,+57 13 34.80,109.000,SA(r)0*0*:,-2.300,none,0,0.0,False,test
+NGC 3244,ngc3244,10 25 28.800,-39 49 39.21,37.000,SA(rs)cd,6.000,none,0,0.0,True,train
+NGC 3256A,ngc3256a,10 25 50.998,-43 44 53.20,38.000,SB(s)m pec:,9.000,strong,1,1.0,False,train
+NGC 3277,ngc3277,10 32 55.500,+28 30 42.20,22.000,SA(r)ab,2.000,none,0,0.0,True,train
+NGC 3288,ngc3288,10 36 25.702,+58 33 22.30,120.000,SABbc:,3.700,weak,1,1.0,True,test
+NGC 3319,ngc3319,10 39 09.499,+41 41 12.71,15.000,SB(rs)cd,6.000,strong,1,1.0,True,train
+NGC 3344,ngc3344,10 43 31.200,+24 55 20.00,6.900,(R)SAB(r)bc,4.000,weak,1,1.0,True,train
+NGC 3359,ngc3359,10 46 36.802,+63 13 25.10,18.000,SB(rs)c,5.000,strong,1,1.0,True,train
+NGC 3367,ngc3367,10 46 34.999,+13 45 02.80,44.000,SB(rs)c;LINER,5.000,strong,1,1.0,True,test
+NGC 3377A,ngc3377a,10 47 22.298,+14 04 10.00,9.100,SAB(s)m,9.000,weak,1,1.0,False,test
+NGC 3394,ngc3394,10 50 39.799,+65 43 37.99,52.000,SA(rs)c,5.000,none,0,0.0,True,train
+NGC 3412,ngc3412,10 50 53.299,+13 24 43.70,13.000,SB(s)0*0*,-2.000,strong,1,1.0,False,test
+NGC 3419,ngc3419,10 51 17.700,+13 56 45.60,44.000,(R)SAB(r)0+,-1.000,weak,1,1.0,False,train
+NGC 3440,ngc3440,10 53 49.500,+57 07 07.51,31.000,SBb? sp,3.000,strong,1,1.0,True,train
+NGC 3445,ngc3445,10 54 35.501,+56 59 26.60,32.000,SAB(s)m,9.000,weak,1,1.0,True,train
+NGC 3458,ngc3458,10 56 01.502,+57 07 01.11,29.000,SAB:,-2.000,weak,1,1.0,True,test
+NGC 3470,ngc3470,10 58 44.902,+59 30 38.49,97.000,SA(r)ab:,2.000,none,0,0.0,True,train
+NGC 3475,ngc3475,10 58 25.200,+24 13 35.00,93.000,Sa,1.000,unknown,,0.0,True,unlabelled
+NGC 3486,ngc3486,11 00 24.002,+28 58 29.30,12.000,SAB(r)c,5.000,weak,1,1.0,True,train
+NGC 3489,ngc3489,11 00 18.600,+13 54 04.40,12.000,SAB(rs)0+,-1.000,weak,1,1.0,True,train
+NGC 3521,ngc3521,11 05 48.600,-00 02 09.10,9.000,SAB(rs)bc,4.000,weak,1,1.0,True,train
+NGC 3620,ngc3620,11 16 04.699,-76 12 58.71,20.000,(R'-1)SB(s)ab,1.700,strong,1,1.0,False,test
+NGC 3621,ngc3621,11 18 16.502,-32 48 50.60,8.300,SA(s)d,7.000,none,0,0.0,True,test
+NGC 3627,ngc3627,11 20 15.000,+12 59 29.60,9.100,SAB(s)b;LINER,3.000,weak,1,1.0,True,train
+NGC 3628,ngc3628,11 20 16.999,+13 35 22.20,13.000,SAb pec sp,3.000,none,0,0.0,True,train
+NGC 3633,ngc3633,11 20 26.198,+03 35 08.20,37.000,SAa: sp,1.300,none,0,0.0,False,train
+NGC 3644,ngc3644,11 21 32.899,+02 48 37.60,102.000,(R')SBa pec:,1.000,strong,1,1.0,True,train
+NGC 3646,ngc3646,11 21 43.099,+20 10 10.40,62.000,SA:(r)bc pec,4.000,none,0,0.0,True,train
+NGC 3649,ngc3649,11 22 14.700,+20 12 30.70,73.000,SB(s)a,1.000,strong,1,1.0,False,train
+NGC 3705,ngc3705,11 30 07.500,+09 16 35.90,15.000,SAB(r)ab;LINER,2.000,weak,1,1.0,True,train
+NGC 3816,ngc3816,11 41 48.000,+20 06 13.10,84.000,S0/a,-2.000,unknown,,0.0,True,unlabelled
+NGC 3821,ngc3821,11 42 09.101,+20 18 56.60,84.000,(R)SAB(s)ab,2.000,weak,1,1.0,True,train
+NGC 3840,ngc3840,11 43 58.999,+20 04 37.30,107.000,Sa,1.000,unknown,,0.0,True,unlabelled
+NGC 3861,ngc3861,11 45 03.900,+19 58 25.10,91.000,(R')SAB(r)b,3.000,weak,1,1.0,True,train
+NGC 3885,ngc3885,11 46 46.502,-27 55 19.80,23.000,SAB(r:)0/a:,,weak,1,1.0,True,train
+NGC 3938,ngc3938,11 52 49.399,+44 07 14.61,12.000,SA(s)c,5.000,none,0,0.0,True,train
+NGC 4030,ngc4030,12 00 23.599,-01 06 00.00,21.000,SA(s)bc,4.000,none,0,0.0,True,train
+NGC 4038,ngc4038,12 01 53.002,-18 52 09.90,22.000,SB(s)m pec,9.000,strong,1,1.0,False,train
+NGC 4039,ngc4039,12 01 53.599,-18 53 10.80,22.000,SA(s)m pec,9.000,none,0,0.0,False,train
+NGC 4108,ngc4108,12 06 44.602,+67 09 47.49,40.000,(R')SAc:,5.300,none,0,0.0,True,train
+NGC 4108A,ngc4108a,12 05 49.699,+67 15 07.50,36.000,SBbc:,3.500,strong,1,1.0,True,train
+NGC 4108B,ngc4108b,12 07 11.602,+67 14 06.60,42.000,SAB(s)d pec?,6.800,weak,1,1.0,True,train
+NGC 4109,ngc4109,12 06 51.101,+42 59 44.10,104.000,Sa?,1.000,unknown,,0.0,True,unlabelled
+NGC 4111,ngc4111,12 07 03.101,+43 03 55.40,15.000,SA(r)0+: sp;HII,-1.000,none,0,0.0,True,train
+NGC 4116,ngc4116,12 07 37.102,+02 41 25.80,17.000,SB(rs)dm,8.000,strong,1,1.0,True,test
+NGC 4117,ngc4117,12 07 46.099,+43 07 35.00,16.000,S0*0*:,-2.300,unknown,,0.0,True,unlabelled
+NGC 4136,ngc4136,12 09 17.700,+29 55 39.40,11.000,SAB(r)c,5.000,weak,1,1.0,True,train
+NGC 4138,ngc4138,12 09 29.798,+43 41 07.11,16.000,SA(r)0+,-1.000,none,0,0.0,True,test
+NGC 4150,ngc4150,12 10 33.698,+30 24 05.50,14.000,SA(r)0*0*?,-2.000,none,0,0.0,True,test
+NGC 4157,ngc4157,12 11 04.399,+50 29 04.79,14.000,SAB(s)b? sp,3.000,weak,1,1.0,True,train
+NGC 4165,ngc4165,12 12 11.798,+13 14 47.30,32.000,SAB(r)a:?,1.000,weak,1,1.0,True,train
+NGC 4186,ngc4186,12 14 06.499,+14 43 32.70,105.000,SA(s)ab:,1.500,none,0,0.0,True,train
+NGC 4189,ngc4189,12 13 47.299,+13 25 29.20,32.000,SAB(rs)cd?,6.000,weak,1,1.0,True,train
+NGC 4192A,ngc4192a,12 13 26.198,+14 46 20.10,32.000,SAdm,8.000,none,0,0.0,False,train
+NGC 4193,ngc4193,12 13 53.599,+13 10 22.40,32.000,SAB(s)c:?,5.000,weak,1,1.0,True,test
+NGC 4206,ngc4206,12 15 16.901,+13 01 25.80,17.000,SA(s)bc:,4.000,none,0,0.0,True,train
+NGC 4216,ngc4216,12 15 54.401,+13 08 57.80,17.000,SAB(s)b:;HII,3.000,weak,1,1.0,True,test
+NGC 4222,ngc4222,12 16 22.500,+13 18 25.40,17.000,Sc,7.000,unknown,,0.0,True,unlabelled
+NGC 4231,ngc4231,12 16 48.900,+47 27 26.91,109.000,SA0+ pec?,-1.000,none,0,0.0,False,train
+NGC 4232,ngc4232,12 16 48.998,+47 26 19.81,107.000,SBb pec:,3.000,strong,1,1.0,False,train
+NGC 4236,ngc4236,12 16 42.101,+69 27 45.31,4.400,SB(s)dm,8.000,strong,1,1.0,True,train
+NGC 4242,ngc4242,12 17 30.098,+45 37 07.51,10.000,SAB(s)dm,8.000,weak,1,1.0,True,train
+NGC 4262,ngc4262,12 19 30.600,+14 52 39.70,17.000,SB(s)0-?,-3.000,strong,1,1.0,True,train
+NGC 4274,ngc4274,12 19 50.599,+29 36 52.10,16.000,(R)SB(r)ab,2.000,strong,1,1.0,True,train
+NGC 4286,ngc4286,12 20 42.101,+29 20 45.40,12.000,SA(r)0/a:,,none,0,0.0,True,train
+NGC 4292,ngc4292,12 21 16.502,+04 35 44.20,17.000,(R)SB(r)0*0*,-1.700,strong,1,1.0,False,test
+NGC 4298,ngc4298,12 21 32.801,+14 36 21.80,17.000,SA(rs)c,5.000,none,0,0.0,True,train
+NGC 4301,ngc4301,12 22 27.199,+04 33 58.70,17.000,SAB(s)cd,5.500,weak,1,1.0,True,train
+NGC 4303,ngc4303,12 21 54.898,+04 28 25.10,17.000,SAB(rs)bc;HII,4.000,weak,1,1.0,True,train
+NGC 4310,ngc4310,12 22 26.302,+29 12 31.20,16.000,(R')SAB(r)0+?,-1.000,weak,1,1.0,True,test
+NGC 4312,ngc4312,12 22 31.399,+15 32 16.50,17.000,SA(rs)ab: sp,1.500,none,0,0.0,True,train
+NGC 4314,ngc4314,12 22 31.999,+29 53 43.30,16.000,SB(rs)a,1.000,strong,1,1.0,True,train
+NGC 4321,ngc4321,12 22 54.898,+15 49 20.60,18.000,SAB(s)bc;LINER,4.000,weak,1,1.0,True,train
+NGC 4323,ngc4323,12 23 01.699,+15 54 19.90,17.000,SB(r)0*0*:,-2.000,strong,1,1.0,False,train
+NGC 4328,ngc4328,12 23 19.999,+15 49 13.90,17.000,SA0-:,-3.000,none,0,0.0,True,train
+NGC 4371,ngc4371,12 24 55.399,+11 42 15.40,17.000,SB(r)0+,-1.000,strong,1,1.0,False,train
+NGC 4379,ngc4379,12 25 14.700,+15 36 26.90,17.000,S0- pec:,-2.500,unknown,,0.0,True,unlabelled
+NGC 4383,ngc4383,12 25 25.500,+16 28 12.00,17.000,Sa? pec,1.000,unknown,,0.0,True,unlabelled
+NGC 4388,ngc4388,12 25 46.699,+12 39 43.50,17.000,SA(s)b: sp,3.000,none,0,0.0,True,train
+NGC 4395,ngc4395,12 25 48.900,+33 32 48.30,4.200,SA(s)m:;LINER,9.000,none,0,0.0,True,test
+NGC 4396,ngc4396,12 25 58.800,+15 40 17.30,17.000,SAd: sp,7.300,none,0,0.0,True,train
+NGC 4402,ngc4402,12 26 07.598,+13 06 46.00,17.000,Sb,3.000,unknown,,0.0,True,unlabelled
+NGC 4405,ngc4405,12 26 07.102,+16 10 51.20,17.000,SA(rs)0/a:,,none,0,0.0,True,train
+NGC 4407,ngc4407,12 26 32.201,+12 36 39.50,17.000,(R')SB(rs)ab:,2.000,strong,1,1.0,True,train
+NGC 4414,ngc4414,12 26 27.101,+31 13 24.70,19.000,SA(rs)c?,5.000,none,0,0.0,True,train
+NGC 4419,ngc4419,12 26 56.400,+15 02 50.70,17.000,SB(s)a;LINER,1.000,strong,1,1.0,True,train
+NGC 4421,ngc4421,12 27 02.599,+15 27 40.90,17.000,SB(s)0/a,,strong,1,1.0,True,train
+NGC 4425,ngc4425,12 27 13.301,+12 44 05.00,17.000,SB0+: sp,-1.000,strong,1,1.0,True,test
+NGC 4431,ngc4431,12 27 27.401,+12 17 25.20,17.000,SA(r)0,-2.000,none,0,0.0,True,train
+NGC 4435,ngc4435,12 27 40.500,+13 04 44.20,17.000,SB(s)0*0*;LINER,-2.000,strong,1,1.0,True,train
+NGC 4438,ngc4438,12 27 45.600,+13 00 31.80,17.000,SA(s)0/a pec:,,none,0,0.0,True,test
+NGC 4440,ngc4440,12 27 53.599,+12 17 35.60,17.000,SB(rs)a,1.000,strong,1,1.0,True,train
+NGC 4450,ngc4450,12 28 29.602,+17 05 05.80,17.000,SA(s)ab;LINER,2.000,none,0,0.0,True,train
+NGC 4452,ngc4452,12 28 43.601,+11 45 26.10,17.000,S0(9),-2.000,unknown,,0.0,True,unlabelled
+NGC 4454,ngc4454,12 28 50.698,-01 56 21.00,35.000,(R)SB(r)0/a,,strong,1,1.0,True,train
+NGC 4461,ngc4461,12 29 03.000,+13 11 01.50,17.000,SB(s)0+:,-1.000,strong,1,1.0,True,train
+NGC 4476,ngc4476,12 29 59.100,+12 20 55.20,17.000,SA(r)0-:,-3.000,none,0,0.0,True,train
+NGC 4477,ngc4477,12 30 02.201,+13 38 11.30,17.000,SB(s)0:?,-2.000,strong,1,1.0,False,train
+NGC 4479,ngc4479,12 30 18.398,+13 34 39.00,17.000,SB(s)0*0*:?,-2.000,strong,1,1.0,False,train
+NGC 4490,ngc4490,12 30 36.401,+41 38 37.10,11.000,SB(s)d pec,7.000,strong,1,1.0,False,train
+NGC 4491,ngc4491,12 30 57.101,+11 29 00.80,17.000,SB(s)a:,1.000,strong,1,1.0,True,train
+NGC 4497,ngc4497,12 31 32.501,+11 37 29.10,17.000,SAB(s)0+:,-1.000,weak,1,1.0,True,train
+NGC 4503,ngc4503,12 32 06.199,+11 10 35.10,17.000,SB0-:,-3.000,strong,1,1.0,True,train
+NGC 4506,ngc4506,12 32 10.500,+13 25 10.70,17.000,Sa pec?,1.000,unknown,,0.0,True,unlabelled
+NGC 4528,ngc4528,12 34 06.101,+11 19 16.50,17.000,S0*0*:,-2.300,unknown,,0.0,True,unlabelled
+NGC 4531,ngc4531,12 34 15.900,+13 04 31.80,17.000,SB0+:,-0.500,strong,1,1.0,True,test
+NGC 4536,ngc4536,12 34 27.101,+02 11 16.40,15.000,SAB(rs)bc,4.000,weak,1,1.0,True,test
+NGC 4546,ngc4546,12 35 29.498,-03 47 35.50,15.000,SB(s)0-:,-3.000,strong,1,1.0,True,test
+NGC 4550,ngc4550,12 35 30.600,+12 13 15.30,16.000,SB0*0*: sp,-1.500,strong,1,1.0,True,train
+NGC 4559,ngc4559,12 35 57.701,+27 57 35.10,17.000,SAB(rs)cd,6.000,weak,1,1.0,True,test
+NGC 4559A,ngc4559a,12 36 53.400,+27 51 43.70,110.000,Sa?,1.000,unknown,,0.0,True,unlabelled
+NGC 4567,ngc4567,12 36 32.700,+11 15 28.30,17.000,SA(rs)bc,4.000,none,0,0.0,False,train
+NGC 4569,ngc4569,12 36 49.800,+13 09 46.30,17.000,SAB(rs)ab;LINER,2.000,weak,1,1.0,True,train
+NGC 4584,ngc4584,12 38 17.899,+13 06 35.50,17.000,SAB(s)a?,1.000,weak,1,1.0,True,test
+NGC 4594,ngc4594,12 39 59.400,-11 37 23.00,9.100,SA(s)a;LINER,1.000,none,0,0.0,True,train
+NGC 4612,ngc4612,12 41 32.700,+07 18 53.40,17.000,(R)SAB0*0*,-2.000,weak,1,1.0,False,train
+NGC 4618,ngc4618,12 41 32.801,+41 08 41.20,9.500,SB(rs)m,9.000,strong,1,1.0,True,train
+NGC 4623,ngc4623,12 42 10.702,+07 40 37.00,17.000,SB0+: sp,-0.500,strong,1,1.0,True,train
+NGC 4625,ngc4625,12 41 52.702,+41 16 25.41,9.500,SAB(rs)m pec,9.000,weak,1,1.0,True,train
+NGC 4631,ngc4631,12 42 08.002,+32 32 29.40,9.000,SB(s)d,7.000,strong,1,1.0,True,train
+NGC 4665,ngc4665,12 45 05.998,+03 03 20.60,17.000,SB(s)0/a,,strong,1,1.0,True,train
+NGC 4691,ngc4691,12 48 13.601,-03 19 57.80,16.000,(R)SB(s)0/a pec,,strong,1,1.0,True,train
+NGC 4736,ngc4736,12 50 53.100,+41 07 13.60,5.200,(R)SA(r)ab;Sy2,2.000,none,0,0.0,True,train
+NGC 4771,ngc4771,12 53 21.199,+01 16 08.70,17.000,SAd? sp,7.000,none,0,0.0,True,test
+NGC 4772,ngc4772,12 53 29.201,+02 10 06.20,17.000,SA(s)a,1.000,none,0,0.0,True,train
+NGC 4787,ngc4787,12 54 05.501,+27 04 07.10,111.000,S0/a,,unknown,,0.0,True,unlabelled
+NGC 4789,ngc4789,12 54 18.998,+27 04 05.00,122.000,SA0:,-2.300,none,0,0.0,False,train
+NGC 4797,ngc4797,12 54 55.200,+27 24 45.70,115.000,S0-:,-3.000,unknown,,0.0,True,unlabelled
+NGC 4807,ngc4807,12 55 29.100,+27 31 16.90,102.000,SAB0- pec:,-3.000,weak,1,1.0,True,train
+NGC 4819,ngc4819,12 56 27.799,+26 59 14.90,95.000,(R')SAB(r)a:,1.000,weak,1,1.0,True,train
+NGC 4827,ngc4827,12 56 43.498,+27 10 43.80,111.000,S0-,-2.500,unknown,,0.0,True,unlabelled
+NGC 4861,ngc4861,12 59 02.299,+34 51 34.00,13.000,SB(s)m:,11.000,strong,1,1.0,True,test
+NGC 5004,ngc5004,13 11 01.601,+29 38 12.00,103.000,S0,-2.000,unknown,,0.0,True,unlabelled
+NGC 5004C,ngc5004c,13 11 01.699,+29 34 41.80,106.000,SBab,2.000,strong,1,1.0,False,train
+NGC 5055,ngc5055,13 15 49.298,+42 01 45.40,8.200,SA(rs)bc;HII,4.000,none,0,0.0,True,train
+NGC 5169,ngc5169,13 28 10.001,+46 40 19.60,38.000,SB(rs)b:,3.000,strong,1,1.0,True,train
+NGC 5231,ngc5231,13 35 48.202,+02 59 56.10,94.000,SBa,1.000,strong,1,1.0,True,test
+NGC 5398,ngc5398,14 01 21.600,-33 03 49.60,16.000,SB(rs)dm,8.100,strong,1,1.0,True,test
+NGC 5474,ngc5474,14 05 01.601,+53 39 44.01,6.800,SA(s)cd pec,6.000,none,0,0.0,True,test
+NGC 5477,ngc5477,14 05 33.202,+54 27 38.70,7.700,SA(s)m,9.000,none,0,0.0,False,test
+NGC 5560,ngc5560,14 20 05.402,+03 59 28.40,26.000,SB(s)b pec,3.000,strong,1,1.0,True,train
+NGC 5566,ngc5566,14 20 19.999,+03 56 00.90,23.000,SB(r)ab,2.000,strong,1,1.0,True,train
+NGC 5569,ngc5569,14 20 32.098,+03 58 59.60,27.000,SAB(rs)cd:,6.000,weak,1,1.0,True,train
+NGC 5574,ngc5574,14 20 56.002,+03 14 16.80,25.000,SB0-? sp,-3.000,strong,1,1.0,True,train
+NGC 5577,ngc5577,14 21 13.099,+03 26 08.80,22.000,SA(rs)bc:,4.000,none,0,0.0,True,train
+NGC 5619,ngc5619,14 27 18.202,+04 48 10.20,121.000,SAB(rs)b,3.000,weak,1,1.0,True,train
+NGC 5636,ngc5636,14 29 39.002,+03 15 58.70,26.000,SAB(r)0+,-1.000,weak,1,1.0,True,train
+NGC 5646,ngc5646,14 29 34.102,+35 27 42.20,126.000,SBb:,3.000,strong,1,1.0,True,train
+NGC 5656,ngc5656,14 30 25.399,+35 19 14.60,48.000,SAab,2.000,none,0,0.0,True,train
+NGC 5701,ngc5701,14 39 11.100,+05 21 48.80,23.000,(R)SB(rs)0/a,,strong,1,1.0,True,train
+NGC 5705,ngc5705,14 39 49.699,-00 43 06.40,27.000,SB(rs)d,7.300,strong,1,1.0,True,train
+NGC 5713,ngc5713,14 40 11.498,-00 17 21.20,27.000,SAB(rs)bc pec,4.000,weak,1,1.0,True,train
+NGC 5719,ngc5719,14 40 56.400,-00 19 05.40,27.000,SAB(s)ab pec,2.000,weak,1,1.0,False,train
+NGC 5727,ngc5727,14 40 26.198,+33 59 20.90,24.000,SABdm,8.000,weak,1,1.0,True,train
+NGC 5770,ngc5770,14 53 15.000,+03 57 35.00,23.000,SB0,-2.000,strong,1,1.0,True,train
+NGC 5806,ngc5806,15 00 00.398,+01 53 28.70,21.000,SAB(s)b,3.000,weak,1,1.0,True,train
+NGC 5826,ngc5826,15 06 33.802,+55 28 44.80,16.000,S0?,-2.000,unknown,,0.0,True,unlabelled
+NGC 5832,ngc5832,14 57 45.698,+71 40 56.41,11.000,SB(rs)b?,3.000,strong,1,1.0,True,train
+NGC 5866,ngc5866,15 06 29.602,+55 45 47.90,15.000,S0-3;HII,-1.000,unknown,,0.0,True,unlabelled
+NGC 5894,ngc5894,15 11 41.002,+59 48 32.10,39.000,SBdm?,8.000,strong,1,1.0,True,train
+NGC 5962,ngc5962,15 36 31.699,+16 36 28.30,30.000,SA(r)c,5.000,none,0,0.0,True,train
+NGC 5972,ngc5972,15 38 54.101,+17 01 34.40,130.000,S0/a,,unknown,,0.0,True,unlabelled
+NGC 6100,ngc6100,16 16 52.402,+00 50 28.70,71.000,(R)SAB(r)a:,0.700,weak,1,1.0,True,train
+NGC 6154,ngc6154,16 25 30.502,+49 50 24.89,90.000,SB(r)a,1.000,strong,1,1.0,True,test
+NGC 6239,ngc6239,16 50 04.999,+42 44 22.89,17.000,SB(s)b pec?,3.000,strong,1,1.0,True,train
+NGC 6255,ngc6255,16 54 48.000,+36 30 04.00,17.000,SBcd:,6.000,strong,1,1.0,True,train
+NGC 6306,ngc6306,17 07 36.900,+60 43 43.30,47.000,SB(s)ab pec:,2.000,strong,1,1.0,True,train
+NGC 6307,ngc6307,17 07 40.502,+60 45 03.00,48.000,(R')SB(s)0/a,,strong,1,1.0,False,train
+NGC 6330,ngc6330,17 15 44.400,+29 24 15.50,127.000,SBb,3.000,strong,1,1.0,True,train
+NGC 6340,ngc6340,17 10 24.902,+72 18 15.80,21.000,SA(s)0/a,,none,0,0.0,True,train
+NGC 6359,ngc6359,17 17 52.999,+61 46 50.80,46.000,SA0-:,-2.500,none,0,0.0,True,train
+NGC 6361,ngc6361,17 18 41.102,+60 36 29.20,59.000,SAb: sp,3.000,none,0,0.0,True,train
+NGC 6364,ngc6364,17 24 27.298,+29 23 24.60,101.000,S0,-2.000,unknown,,0.0,True,unlabelled
+NGC 6373,ngc6373,17 24 08.100,+58 59 42.30,52.000,SAB(s)c,5.000,weak,1,1.0,True,train
+NGC 6394,ngc6394,17 30 21.401,+59 38 23.69,125.000,SBb,3.000,strong,1,1.0,True,test
+NGC 6769,ngc6769,19 18 22.697,-60 30 03.90,51.000,(R')SA(r)b,3.000,none,0,0.0,True,test
+NGC 6770,ngc6770,19 18 37.303,-60 29 47.30,52.000,SB(rs)b,3.000,strong,1,1.0,True,train
+NGC 6782,ngc6782,19 23 57.898,-59 55 20.91,50.000,(R'-1)SB(r)0/a,0.800,strong,1,1.0,True,test
+NGC 6845A,ngc6845a,20 00 58.404,-47 04 12.90,90.000,SB(s)b: pec,3.000,strong,1,1.0,True,train
+NGC 6902,ngc6902,20 24 28.104,-43 39 12.69,38.000,SA(r)b,3.100,none,0,0.0,True,train
+NGC 6902B,ngc6902b,20 23 07.097,-43 52 07.00,40.000,SA(s)c,5.600,none,0,0.0,True,train
+NGC 6941,ngc6941,20 36 23.503,-04 37 07.50,89.000,SAB(rs)b,3.000,weak,1,1.0,True,train
+NGC 6951,ngc6951,20 37 14.100,+66 06 20.29,24.000,SAB(rs)bc;LINER,4.000,weak,1,1.0,True,test
+NGC 6962,ngc6962,20 47 19.102,+00 19 14.90,61.000,SAB(r)ab,2.000,weak,1,1.0,True,train
+NGC 7080,ngc7080,21 30 01.999,+26 43 04.10,71.000,SB(r)b,3.000,strong,1,1.0,True,test
+NGC 7152,ngc7152,21 53 58.997,-29 17 20.70,92.000,SB(rs)b? pec,3.000,strong,1,1.0,True,train
+NGC 7167,ngc7167,22 00 30.600,-24 37 57.40,35.000,SB(s)c:,5.000,strong,1,1.0,True,train
+NGC 7215,ngc7215,22 08 34.498,+00 30 42.10,58.000,S0*0*?,-2.000,unknown,,0.0,True,unlabelled
+NGC 7221,ngc7221,22 11 15.197,-30 33 47.40,60.000,SB(rs)b,3.600,strong,1,1.0,True,test
+NGC 7248,ngc7248,22 16 52.603,+40 30 16.60,65.000,SA0-:,-2.500,none,0,0.0,True,test
+NGC 7250,ngc7250,22 18 17.798,+40 33 44.60,19.000,Sdm?,8.000,unknown,,0.0,True,unlabelled
+NGC 7252,ngc7252,22 20 44.803,-24 40 41.80,66.000,(R)SA(r)0*0*:,-2.000,none,0,0.0,True,test
+NGC 7279,ngc7279,22 27 12.701,-35 08 25.61,127.000,SB(rs)c,4.900,strong,1,1.0,True,train
+NGC 7289,ngc7289,22 29 20.302,-35 28 19.10,119.000,SA(r)0*0*:,-2.400,none,0,0.0,True,train
+NGC 7320,ngc7320,22 36 03.398,+33 56 53.20,14.000,SA(s)d,7.000,none,0,0.0,True,train
+NGC 7331,ngc7331,22 37 04.102,+34 24 56.30,15.000,SA(s)b,3.000,none,0,0.0,True,train
+NGC 7335,ngc7335,22 37 19.402,+34 26 51.90,93.000,SA(rs)0+,-1.000,none,0,0.0,True,train
+NGC 7337,ngc7337,22 37 26.602,+34 22 27.50,96.000,SB(rs)b,3.000,strong,1,1.0,True,test
+NGC 7343,ngc7343,22 38 37.903,+34 04 17.20,109.000,(R')SB(s)bc:,3.500,strong,1,1.0,True,train
+NGC 7348,ngc7348,22 40 36.300,+11 54 22.40,105.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+NGC 7396,ngc7396,22 52 22.603,+01 05 33.10,71.000,Sa pec sp,0.500,unknown,,0.0,True,unlabelled
+NGC 7398,ngc7398,22 52 49.298,+01 12 04.00,67.000,SA(r)a:,0.500,none,0,0.0,True,train
+NGC 7418,ngc7418,22 56 36.204,-37 01 48.30,18.000,SAB(rs)cd,6.000,weak,1,1.0,True,train
+NGC 7418A,ngc7418a,22 56 41.198,-36 46 21.20,28.000,SA(rs)d:,7.000,none,0,0.0,True,test
+NGC 7421,ngc7421,22 56 54.302,-37 20 50.11,24.000,SB(r)bc,4.000,strong,1,1.0,True,train
+NGC 7469,ngc7469,23 03 15.600,+08 52 26.40,71.000,(R')SAB(rs)a,1.000,weak,1,1.0,True,train
+NGC 7479,ngc7479,23 04 56.698,+12 19 22.40,35.000,SB(s)c;LINER,5.000,strong,1,1.0,True,train
+NGC 7496,ngc7496,23 09 47.299,-43 25 40.60,21.000,(R':)SB(rs)bc,3.000,strong,1,1.0,True,train
+NGC 7496A,ngc7496a,23 12 23.299,-43 46 41.50,21.000,SB(s)m,9.000,strong,1,1.0,False,test
+NGC 7535,ngc7535,23 14 12.802,+13 34 54.80,67.000,Sd,7.000,unknown,,0.0,True,unlabelled
+NGC 7536,ngc7536,23 14 13.198,+13 25 35.00,68.000,SBbc,4.000,strong,1,1.0,True,train
+NGC 7552,ngc7552,23 16 10.802,-42 35 05.41,22.000,(R')SB(s)ab;HII,2.000,strong,1,1.0,True,train
+NGC 7563,ngc7563,23 15 55.898,+13 11 46.00,61.000,SBa,1.000,strong,1,1.0,True,test
+NGC 7570,ngc7570,23 16 44.700,+13 28 58.80,68.000,SBa,1.000,strong,1,1.0,True,test
+NGC 7582,ngc7582,23 18 23.503,-42 22 14.00,22.000,(R'-1)SB(s)ab,2.000,strong,1,1.0,True,train
+NGC 7589,ngc7589,23 18 15.703,+00 15 40.20,128.000,SAB(rs)a:,1.000,weak,1,1.0,True,train
+NGC 7645,ngc7645,23 23 47.299,-29 23 16.90,97.000,SB(r)c,5.000,strong,1,1.0,True,train
+NGC 7673,ngc7673,23 27 41.102,+23 35 20.20,50.000,(R')SAc?pec;HII,5.000,none,0,0.0,True,train
+NGC 7674,ngc7674,23 27 56.698,+08 46 44.50,124.000,SA(r)bc pec;HII,4.000,none,0,0.0,True,train
+NGC 7677,ngc7677,23 28 06.204,+23 31 53.20,52.000,SAB(r)bc:,3.500,weak,1,1.0,True,train
+NGC 7741,ngc7741,23 43 54.396,+26 04 32.20,12.000,SB(s)cd,6.000,strong,1,1.0,True,train
+NGC 7769,ngc7769,23 51 03.998,+20 09 01.50,61.000,(R)SA(rs)b;HII,3.000,none,0,0.0,True,train
+NGC 7771,ngc7771,23 51 24.902,+20 06 42.60,63.000,SB(s)a,1.000,strong,1,1.0,True,train
+NGC 7793,ngc7793,23 57 49.798,-32 35 27.69,2.000,SA(s)d,7.000,none,0,0.0,True,test
+NGC 7798,ngc7798,23 59 25.502,+20 44 59.50,36.000,SBc,,strong,1,1.0,True,train
+NGC 7808,ngc7808,00 03 32.100,-10 44 40.80,124.000,(R')SA0*0*:,-2.000,none,0,0.0,False,train
+PGC 00282,pgc00282,00 04 01.500,-11 10 27.30,161.000,SB(rs)c:,5.000,strong,1,1.0,False,train
+PGC 02269,pgc02269,00 37 57.500,-09 15 09.30,74.000,SAB(s)cd,6.000,weak,1,1.0,True,train
+PGC 03004,pgc03004,00 51 22.700,-08 31 06.30,59.000,SB(rs)d,7.000,strong,1,1.0,True,train
+PGC 03613,pgc03613,01 00 38.100,-07 58 51.80,82.000,SAB(rs)c,5.000,weak,1,1.0,True,train
+PGC 04663,pgc04663,01 17 48.400,-08 36 26.90,57.000,SB(s)m,9.000,strong,1,1.0,False,train
+PGC 07064,pgc07064,01 54 18.100,-09 42 48.50,222.000,SB0-:,-2.500,strong,1,1.0,True,train
+PGC 07210,pgc07210,01 55 51.300,-09 58 00.50,115.000,SB(r)c pec,4.500,strong,1,1.0,True,test
+PGC 09333,pgc09333,02 27 17.600,-03 53 58.20,186.000,SB(s)dm,8.000,strong,1,1.0,True,train
+PGC 10213,pgc10213,02 41 50.000,-07 55 30.00,18.000,SB(s)m,9.000,strong,1,1.0,True,test
+PGC 10794,pgc10794,02 50 44.200,-06 44 45.30,98.000,Sb pec?,3.000,unknown,,0.0,True,unlabelled
+PGC 10875,pgc10875,02 52 23.400,-08 30 37.50,70.000,Sb,0.500,unknown,,0.0,True,unlabelled
+PGC 11767,pgc11767,03 08 48.300,-07 02 26.20,123.000,SB(rs)cd?,6.000,strong,1,1.0,True,train
+PGC 12706,pgc12706,03 23 54.300,-37 30 24.40,17.000,SB?(r)cd? p,10.000,strong,1,1.0,False,test
+PGC 13058,pgc13058,03 31 08.300,-36 17 24.50,23.000,SA0-:,-3.000,none,0,0.0,False,train
+PGC 13230,pgc13230,03 34 29.500,-35 32 47.01,14.000,SAB(rs)0*0*,-2.000,weak,1,1.0,False,test
+PGC 13343,pgc13343,03 36 54.300,-35 22 29.00,20.000,SA0-:,-3.000,none,0,0.0,False,test
+PGC 13535,pgc13535,03 40 43.000,-06 24 54.60,73.000,SAB(r)cd,6.000,weak,1,1.0,True,train
+PGC 13600,pgc13600,03 42 10.300,-06 45 55.20,73.000,(R')SAB(rs)0/a:,,weak,1,1.0,True,train
+PGC 14100,pgc14100,03 55 04.800,-06 13 16.90,69.000,SAB(rs)dm:,8.300,weak,1,1.0,False,train
+PGC 42042,pgc42042,12 36 21.900,-03 55 18.10,102.000,SB(s)0+ pec?,-1.200,strong,1,1.0,False,train
+PGC 65328,pgc65328,20 45 41.198,-04 57 00.40,123.000,(R')Sab,2.000,unknown,,,True,unlabelled
+PGC 65420,pgc65420,20 48 13.498,-05 47 41.80,87.000,SB?,,strong,1,1.0,True,test
+PGC 66559,pgc66559,21 19 43.001,-07 33 12.50,39.000,SB(s)dm pec,8.000,strong,1,1.0,False,train
+PGC 67153,pgc67153,21 40 20.904,+12 21 17.30,86.000,Sb,,unknown,,0.0,True,unlabelled
+UGC 00344,ugc00344,00 34 51.000,+39 32 42.41,85.000,SAB(s)cd,6.000,weak,1,1.0,True,train
+UGC 00372,ugc00372,00 37 27.900,+42 54 08.09,80.000,SAm,9.000,none,0,0.0,False,test
+UGC 00394,ugc00394,00 38 43.400,+41 59 49.70,82.000,SABdm,8.000,weak,1,1.0,False,train
+UGC 00484,ugc00484,00 46 56.000,+32 40 31.21,72.000,(R')SB(s)b,3.000,strong,1,1.0,True,train
+UGC 00533,ugc00533,00 52 28.000,+14 31 05.40,79.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 00652,ugc00652,01 03 50.400,+22 01 40.00,82.000,SBcd?,6.000,strong,1,1.0,True,train
+UGC 00726,ugc00726,01 09 57.600,-01 44 58.90,54.000,SB(s)d?,7.300,strong,1,1.0,True,train
+UGC 00732,ugc00732,01 10 44.300,+33 33 30.20,79.000,SA(r)d,7.000,none,0,0.0,True,train
+UGC 00736,ugc00736,01 10 49.000,-01 45 24.10,72.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 00885,ugc00885,01 21 02.400,+02 57 36.00,76.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 00910,ugc00910,01 21 58.300,+15 47 42.50,91.000,SA(s)c,5.000,none,0,0.0,False,train
+UGC 00984,ugc00984,01 25 17.900,-01 31 02.80,69.000,S0,-2.000,unknown,,0.0,True,unlabelled
+UGC 00985,ugc00985,01 25 23.700,+14 31 11.90,159.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 00999,ugc00999,01 25 34.600,+14 58 31.70,225.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 01003,ugc01003,01 25 44.300,-01 27 24.10,74.000,S0,-2.000,unknown,,0.0,True,unlabelled
+UGC 01040,ugc01040,01 27 35.900,-01 06 18.50,63.000,S0/a,,unknown,,0.0,True,unlabelled
+UGC 01057,ugc01057,01 28 53.300,+13 47 37.70,91.000,Sbc,4.000,unknown,,0.0,True,unlabelled
+UGC 01181,ugc01181,01 40 30.000,+14 31 22.40,116.000,Sc,6.000,unknown,,0.0,True,unlabelled
+UGC 01261,ugc01261,01 48 33.500,+13 25 50.00,72.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 01264,ugc01264,01 48 37.900,+13 46 09.40,69.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 01271,ugc01271,01 49 00.000,+13 12 40.10,73.000,SB0,-2.000,strong,1,1.0,True,train
+UGC 01274,ugc01274,01 49 11.600,+12 51 11.70,113.000,Sa:,1.000,unknown,,0.0,True,unlabelled
+UGC 01278,ugc01278,01 49 21.200,+12 42 54.20,143.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 01364,ugc01364,01 54 03.700,+14 54 34.20,73.000,SBcd:,6.000,strong,1,1.0,True,train
+UGC 01408,ugc01408,01 56 15.300,+13 09 57.00,110.000,Sd,7.000,unknown,,0.0,True,unlabelled
+UGC 01448,ugc01448,01 58 08.600,+02 03 52.20,89.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 01468,ugc01468,01 59 31.000,+13 56 37.60,66.000,Sd,7.000,unknown,,0.0,True,unlabelled
+UGC 01584,ugc01584,02 05 26.800,+13 19 37.50,108.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 01593,ugc01593,02 06 06.000,+13 17 06.80,106.000,SAB(rs)c,5.000,weak,1,1.0,True,train
+UGC 01603,ugc01603,02 06 42.500,-00 51 37.70,84.000,SAdm:,8.000,none,0,0.0,True,train
+UGC 01976,ugc01976,02 30 21.500,+35 19 33.39,132.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 02010,ugc02010,02 32 07.100,-01 21 43.70,160.000,SB(rs)bc,4.000,strong,1,1.0,True,train
+UGC 02174,ugc02174,02 42 05.800,+32 22 43.99,75.000,SAB(s)c,5.000,weak,1,1.0,True,train
+UGC 02201,ugc02201,02 43 44.200,+32 29 45.30,60.000,Sc,7.000,unknown,,0.0,True,unlabelled
+UGC 02519,ugc02519,03 09 19.900,+80 07 54.80,38.000,Scd?,6.000,unknown,,0.0,True,unlabelled
+UGC 03342,ugc03342,05 44 29.700,+69 17 56.30,60.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 03344,ugc03344,05 44 56.600,+69 09 33.49,65.000,SABbc,4.000,weak,1,1.0,True,train
+UGC 03403,ugc03403,06 10 32.900,+71 22 45.00,22.000,SBcd?,6.000,strong,1,1.0,False,train
+UGC 03422,ugc03422,06 15 08.100,+71 08 12.11,61.000,SAB(rs)b,3.000,weak,1,1.0,True,train
+UGC 03942,ugc03942,07 37 47.100,+27 02 11.30,115.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 04056,ugc04056,07 51 35.599,+42 52 48.31,140.000,SAB(s)c,5.000,weak,1,1.0,True,train
+UGC 04176,ugc04176,08 02 43.200,+40 40 44.10,46.000,SBd,7.000,strong,1,1.0,True,train
+UGC 04390,ugc04390,08 27 51.600,+73 31 01.00,35.000,SBd,7.000,strong,1,1.0,True,test
+UGC 04393,ugc04393,08 26 04.399,+45 58 03.50,33.000,SBc?,,strong,1,1.0,True,train
+UGC 04499,ugc04499,08 37 41.498,+51 39 08.40,13.000,SABdm,8.000,weak,1,1.0,False,train
+UGC 04514,ugc04514,08 39 37.702,+53 27 23.40,13.000,SBcd?,6.000,strong,1,1.0,True,train
+UGC 04515,ugc04515,08 40 09.499,+52 27 21.80,74.000,SB(r)b:,3.000,strong,1,1.0,True,train
+UGC 04525,ugc04525,08 41 32.098,+51 14 46.80,75.000,SB(s)b,3.000,strong,1,1.0,True,train
+UGC 04546,ugc04546,08 43 51.300,+51 59 28.31,77.000,Sa,1.000,unknown,,0.0,True,unlabelled
+UGC 04562,ugc04562,08 44 55.200,+47 44 44.89,127.000,SB(s)c,5.000,strong,1,1.0,False,train
+UGC 04628,ugc04628,08 51 40.702,+51 07 07.30,14.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 04684,ugc04684,08 56 40.702,+00 22 29.80,35.000,SA(rs)dm:,8.000,none,0,0.0,True,train
+UGC 04690,ugc04690,08 58 10.800,+52 10 58.30,137.000,Sab,2.000,unknown,,0.0,True,unlabelled
+UGC 04800,ugc04800,09 09 19.399,+54 54 43.10,38.000,SB(s)cd?,6.000,strong,1,1.0,True,test
+UGC 04807,ugc04807,09 10 05.501,+54 34 49.11,60.000,SA(rs)cd:,6.000,none,0,0.0,True,train
+UGC 04844,ugc04844,09 13 02.201,+49 38 22.10,60.000,SABbc:,4.000,weak,1,1.0,True,train
+UGC 04851,ugc04851,09 13 25.898,+52 58 52.81,112.000,S0-:,-3.000,unknown,,0.0,True,unlabelled
+UGC 04872,ugc04872,09 15 01.502,+40 02 11.40,119.000,SBb,3.000,strong,1,1.0,False,train
+UGC 04915,ugc04915,09 17 28.999,-00 37 14.10,70.000,Sbc,4.000,unknown,,0.0,True,unlabelled
+UGC 05013,ugc05013,09 26 16.802,+61 22 54.20,164.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 05077,ugc05077,09 32 50.698,+59 44 41.29,174.000,SBb,3.000,strong,1,1.0,True,train
+UGC 05107,ugc05107,09 35 07.500,+05 07 12.30,28.000,SBd,7.000,strong,1,1.0,True,train
+UGC 05201,ugc05201,09 44 34.999,+55 45 46.10,112.000,SAB(s)c,5.000,weak,1,1.0,True,test
+UGC 05237,ugc05237,09 47 20.201,+46 36 36.19,70.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 05493,ugc05493,10 11 17.899,+00 26 32.60,52.000,SAB(rs)c,4.500,weak,1,1.0,True,test
+UGC 05528,ugc05528,10 14 39.598,-00 49 51.20,210.000,SAB(r)a pec:,1.000,weak,1,1.0,False,train
+UGC 05715,ugc05715,10 31 35.201,+00 28 31.40,122.000,Sbc,4.000,unknown,,0.0,True,unlabelled
+UGC 05772,ugc05772,10 36 57.401,+00 13 47.00,126.000,Scd,,unknown,,0.0,True,unlabelled
+UGC 05869,ugc05869,10 45 42.701,+11 20 39.00,95.000,SAB(rs)b:,3.000,weak,1,1.0,True,test
+UGC 05876,ugc05876,10 46 36.401,+52 08 58.40,97.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 05886,ugc05886,10 46 51.499,-01 23 29.40,162.000,SBc,,strong,1,1.0,True,test
+UGC 05896,ugc05896,10 47 30.502,-01 29 33.50,163.000,Sab,2.000,unknown,,0.0,True,unlabelled
+UGC 05943,ugc05943,10 50 13.498,-01 17 24.70,65.000,SAB(r)c,4.500,weak,1,1.0,False,test
+UGC 05974,ugc05974,10 51 35.201,+04 34 59.00,15.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 06011,ugc06011,10 53 20.801,-00 36 23.00,79.000,Sdm:,8.000,unknown,,0.0,True,unlabelled
+UGC 06039,ugc06039,10 56 20.899,+56 45 34.40,30.000,Sd:,7.000,unknown,,0.0,True,unlabelled
+UGC 06329,ugc06329,11 18 56.198,+00 10 34.00,107.000,SAB(rs)c:,5.300,weak,1,1.0,True,train
+UGC 06359,ugc06359,11 20 35.698,-01 29 33.90,104.000,SAB pec,-2.000,weak,1,1.0,False,train
+UGC 06683,ugc06683,11 43 16.200,+19 44 55.50,109.000,S0/a,,unknown,,0.0,True,unlabelled
+UGC 06719,ugc06719,11 44 47.098,+20 07 30.20,95.000,Sab,,unknown,,0.0,True,unlabelled
+UGC 06725,ugc06725,11 45 05.998,+20 26 17.90,100.000,S0,-2.000,unknown,,0.0,True,unlabelled
+UGC 06736,ugc06736,11 45 46.200,+03 01 47.00,86.000,SBcd? sp,5.500,strong,1,1.0,False,train
+UGC 06879,ugc06879,11 54 25.001,-02 19 10.40,34.000,SAB(r)d? sp,6.800,weak,1,1.0,True,train
+UGC 06934,ugc06934,11 57 31.802,-01 15 10.60,79.000,SA(r)cd: sp,5.800,none,0,0.0,False,train
+UGC 06970,ugc06970,11 58 45.698,-01 27 41.20,21.000,SB(s)m,9.200,strong,1,1.0,True,train
+UGC 07011,ugc07011,12 01 55.601,-01 04 09.50,88.000,SA(r)bc: sp,3.700,none,0,0.0,False,test
+UGC 07089,ugc07089,12 05 58.099,+43 08 43.00,14.000,Sdm:,8.000,unknown,,0.0,True,unlabelled
+UGC 07148,ugc07148,12 09 53.899,+00 55 42.80,84.000,(R)SB(r)a? sp,1.000,strong,1,1.0,True,train
+UGC 07184,ugc07184,12 11 19.901,+01 29 32.10,31.000,SB(rs)d pec,7.400,strong,1,1.0,False,train
+UGC 07387,ugc07387,12 20 17.398,+04 12 06.00,17.000,Sd,6.500,unknown,,0.0,True,unlabelled
+UGC 07411,ugc07411,12 21 34.102,+04 46 46.10,17.000,SA(r)0/a: sp,-0.300,none,0,0.0,True,train
+UGC 07748,ugc07748,12 34 38.400,+68 20 25.11,10.000,Sdm:,8.000,unknown,,0.0,True,unlabelled
+UGC 08013,ugc08013,12 52 36.300,+26 44 59.50,115.000,Sb,,unknown,,0.0,True,unlabelled
+UGC 08313,ugc08313,13 13 53.899,+42 12 31.00,12.000,SB(s)c? sp,5.000,strong,1,1.0,True,train
+UGC 08340,ugc08340,13 16 35.501,-02 05 28.80,81.000,Scd?,6.000,unknown,,0.0,True,unlabelled
+UGC 08365,ugc08365,13 18 45.202,+41 56 59.00,21.000,SB(s)d,7.000,strong,1,1.0,True,train
+UGC 08650,ugc08650,13 40 12.602,+02 28 48.40,100.000,Sb pec sp,3.000,unknown,,0.0,True,unlabelled
+UGC 08787,ugc08787,13 52 50.102,+02 15 49.20,63.000,Sbc: sp,4.000,unknown,,0.0,True,unlabelled
+UGC 08816,ugc08816,13 54 03.802,+03 57 04.90,67.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 08986,ugc08986,14 04 15.900,+04 06 43.30,19.000,S0?,-2.000,unknown,,0.0,True,unlabelled
+UGC 09120,ugc09120,14 15 12.300,+04 49 26.90,83.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 09140,ugc09140,14 17 21.101,+01 07 52.40,231.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 09215,ugc09215,14 23 27.101,+01 43 34.70,21.000,SB(s)d,6.500,strong,1,1.0,True,train
+UGC 09277,ugc09277,14 28 33.300,+03 15 43.20,124.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 09285,ugc09285,14 29 03.900,+03 08 56.50,28.000,Scd?,6.000,unknown,,0.0,True,unlabelled
+UGC 09305,ugc09305,14 29 40.500,+04 03 44.50,35.000,Sdm:,8.000,unknown,,0.0,True,unlabelled
+UGC 09310,ugc09310,14 30 01.099,+03 13 14.00,28.000,SBdm,8.000,strong,1,1.0,True,train
+UGC 09338,ugc09338,14 31 11.700,+05 18 26.40,119.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 09382,ugc09382,14 35 05.402,+03 33 06.30,126.000,Sab,2.000,unknown,,0.0,True,unlabelled
+UGC 09463,ugc09463,14 40 59.302,+03 08 13.50,115.000,S0/a,,unknown,,0.0,True,unlabelled
+UGC 09479,ugc09479,14 42 32.599,+04 25 49.60,118.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 09584,ugc09584,14 54 15.300,+04 30 51.30,122.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 09661,ugc09661,15 02 03.502,+01 50 28.20,19.000,SB(rs)dm,8.000,strong,1,1.0,False,train
+UGC 09912,ugc09912,15 35 10.500,+16 32 58.00,17.000,SBdm,8.000,strong,1,1.0,False,train
+UGC 09925,ugc09925,15 36 31.999,+16 26 23.00,30.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 09953,ugc09953,15 39 39.401,+03 11 56.50,146.000,SBcd:,6.000,strong,1,1.0,True,test
+UGC 10043,ugc10043,15 48 41.198,+21 52 09.80,33.000,Sbc,4.000,unknown,,0.0,True,unlabelled
+UGC 10109,ugc10109,15 57 20.998,+47 09 59.30,86.000,SAB(r)b,3.000,weak,1,1.0,True,train
+UGC 10153,ugc10153,16 03 19.500,+20 38 12.80,178.000,SB(r)b,3.000,strong,1,1.0,True,train
+UGC 10197,ugc10197,16 06 04.399,+20 48 05.40,71.000,SAd,7.000,none,0,0.0,False,train
+UGC 10198,ugc10198,16 06 05.899,+20 47 03.30,69.000,Sdm,8.000,unknown,,0.0,True,unlabelled
+UGC 10278,ugc10278,16 12 18.900,+49 23 53.49,59.000,Sab,2.000,unknown,,0.0,True,unlabelled
+UGC 10404,ugc10404,16 28 11.602,+39 49 18.80,119.000,SB?,,strong,1,1.0,True,train
+UGC 10420,ugc10420,16 29 50.998,+39 45 59.40,138.000,SB(r)b,3.000,strong,1,1.0,True,train
+UGC 10445,ugc10445,16 33 47.599,+28 59 05.70,17.000,SBc,6.000,strong,1,1.0,True,train
+UGC 10468,ugc10468,16 36 06.802,+44 36 09.90,134.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 10687,ugc10687,17 03 27.401,+59 43 32.00,79.000,SBd,7.000,strong,1,1.0,False,train
+UGC 10713,ugc10713,17 04 33.898,+72 26 47.49,20.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 10729,ugc10729,17 09 16.999,+31 36 59.40,134.000,Sdm:,8.000,unknown,,0.0,True,unlabelled
+UGC 10796,ugc10796,17 16 47.702,+61 55 12.41,48.000,SB(s)b,3.000,strong,1,1.0,False,test
+UGC 10811,ugc10811,17 18 43.704,+58 08 06.50,129.000,SBab?,2.000,strong,1,1.0,True,test
+UGC 10842,ugc10842,17 24 52.097,+28 04 41.80,208.000,SBb,3.000,strong,1,1.0,True,train
+UGC 10888,ugc10888,17 29 59.297,+60 21 01.00,92.000,(R')SB(r)b,3.000,strong,1,1.0,True,train
+UGC 10895,ugc10895,17 32 02.299,+59 27 05.70,126.000,SBbc:,4.000,strong,1,1.0,True,train
+UGC 10935,ugc10935,17 38 43.301,+57 14 21.09,130.000,S0,-2.000,unknown,,0.0,True,unlabelled
+UGC 10971,ugc10971,17 44 49.498,+55 20 58.80,129.000,Sa,1.000,unknown,,0.0,True,unlabelled
+UGC 11612,ugc11612,20 40 52.097,+00 39 10.00,116.000,Sbc,4.500,unknown,,0.0,True,unlabelled
+UGC 11646,ugc11646,20 54 04.402,+00 46 38.80,125.000,Sbc pec?,4.000,unknown,,0.0,True,unlabelled
+UGC 11789,ugc11789,21 41 00.103,+01 20 06.20,128.000,Sb,3.000,unknown,,0.0,True,unlabelled
+UGC 11790,ugc11790,21 41 30.000,+00 53 40.70,65.000,SA(rs)d:,6.500,none,0,0.0,True,train
+UGC 11794,ugc11794,21 42 22.903,+12 29 53.70,85.000,Sab,2.000,unknown,,0.0,True,unlabelled
+UGC 11816,ugc11816,21 49 07.303,+00 26 50.40,68.000,SB(rs)c:,4.700,strong,1,1.0,True,test
+UGC 12134,ugc12134,22 39 37.500,+11 46 11.60,106.000,Sbc,4.000,unknown,,0.0,True,unlabelled
+UGC 12250,ugc12250,22 55 35.904,+12 47 25.10,105.000,SBb,3.000,strong,1,1.0,True,train
+UGC 12253,ugc12253,22 56 01.802,+12 45 59.90,112.000,Sbc,3.000,unknown,,0.0,True,unlabelled
+UGC 12346,ugc12346,23 05 12.598,+00 50 03.90,108.000,(R')SB(rs)bc?,4.300,strong,1,1.0,False,train
+UGC 12354,ugc12354,23 05 56.498,+14 21 27.60,57.000,Scd:,6.000,unknown,,0.0,True,unlabelled
+UGC 12434,ugc12434,23 14 05.398,+13 10 40.20,39.000,Sa?,1.000,unknown,,0.0,True,unlabelled
+UGC 12479,ugc12479,23 17 25.702,-01 35 10.20,60.000,Sa,1.000,unknown,,0.0,True,unlabelled
+UGC 12578,ugc12578,23 24 23.100,-00 06 29.00,39.000,SB(s)m pec,9.000,strong,1,1.0,True,train
+UGC 12635,ugc12635,23 30 25.702,+00 09 24.10,74.000,SA(rs)d:,6.500,none,0,0.0,True,train
+UGC 12685,ugc12685,23 35 13.800,+00 02 32.80,75.000,SB(s)d pec:,7.000,strong,1,1.0,True,train
+UGC4278,ugc4278,08 13 58.898,+45 44 31.70,14.000,SB(s)d: sp,7.000,strong,1,1.0,False,train
+UGCA 080,ugca080,03 36 21.300,-06 42 53.70,42.000,SB(s)m,9.000,strong,1,1.0,True,train
+UGCA 196,ugca196,10 03 41.798,-27 01 40.10,12.000,(R')SA(s)b,7.000,none,0,0.0,True,train
+UGCA 247,ugca247,11 48 45.799,-28 17 40.90,23.000,SB(s)d:,7.000,strong,1,1.0,True,train
+VCC 0132,vcc0132,12 15 03.900,+13 01 55.30,17.000,SB?,,strong,1,1.0,False,train
+VV 548,vv548,00 36 02.000,-09 53 18.70,69.000,SB(s)c pec:,5.000,strong,1,1.0,False,train

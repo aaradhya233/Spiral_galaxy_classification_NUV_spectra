@@ -28,3 +28,8 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# v2 pipeline: downloaded images and generated files (rebuild with galaxybars)
+data/*
+!data/catalog/
+models/
