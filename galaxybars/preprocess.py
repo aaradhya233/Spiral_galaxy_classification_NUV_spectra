@@ -95,7 +95,7 @@ def recentre(img, bg, r, cy, cx, iters=5):
         if w.sum() <= 0:
             break
         cy, cx = (w * yy).sum() / w.sum(), (w * xx).sum() / w.sum()
-    if np.hypot(cy - y0, cx - x0) > 0.5 * r:  # ran off to a neighbour: keep the catalogue position
+    if np.hypot(cy - y0, cx - x0) > max(0.25 * r, 4):  # > 6" and > r/4: ran off towards a neighbour, keep catalogue position
         return y0, x0
     return cy, cx
 

@@ -131,6 +131,40 @@ Across all 16 Zoobot rows Atlas test AUC is 0.55-0.74 (most 0.60-0.70); hand-mad
 Honest headline: a real but modest bar signal in GALEX NUV, AUC ~0.65 +/- 0.1, limited by resolution and test size.
 Stopped here: ~2.5 h used of the user's 2-3 h v3 budget.
 
+## v3 FINAL sample + evaluation (2026-12-18, reports/eval_v3_clean.md) -- supersedes the v3 numbers above
+Selection (galaxybars/quality.py + prepare_v3.py, every drop logged in data/catalog/quality_v3.csv, all label-blind,
+same for train and test). Rules from the original ISRO report (sec. 4.2) + user decisions:
+- edge-on i > 70 deg (RC3 b/a < 0.39; NUV-measured disc q when no catalogue b/a); interacting PAIRS dropped
+  (ARP / NED0x components, or a companion inside the crop with >= 50% of the galaxy's NUV flux); MERGING systems kept
+  (user); irregular/dwarf (T >= 9); S0/S0a (T < 1, smooth in NUV); no NUV image; aperture S/N < 20; smoothed peak
+  < 10 sigma; crop > 40% empty. NO size cut (user rejected radius and area cuts; also removed an "overflow" rule that
+  was a size cut in disguise). An AI eye check of picture sheets was tried and REJECTED by the user (subjective).
+- Crops: catalogue size bounds (RC3 D25 for Atlas, report's "Method 2"; 2-5 x r50 for GZ), re-centred on the light,
+  wider field for 62 Atlas galaxies bigger than 7.5'.
+- Result: 1085 galaxies = Atlas 308 + Galaxy Zoo 777.
+Audit fixes before evaluating: (1) RE-SPLIT after cleaning, 80/20 stratified by source+family, seed 42 (old split
+kept as split_v2; cleaning had left the Atlas test 15% unbarred vs 24% train); (2) per-(source,class) sample weights
+so the model gains nothing from recognising the survey (Atlas 78% barred, GZ 56%); (3) decision threshold per exam
+from out-of-fold training predictions of the SAME source; (4) checked: no duplicate galaxies within 30".
+
+AUC [95% CI] on the two exams (Atlas test 62, GZ test 155):
+| task | train | model | CV AUC | Atlas test | GZ test |
+|---|---|---|---|---|---|
+| bar | atlas (246) | zoobot_lr | 0.756 | 0.625 [0.47-0.77] | 0.511 |
+| bar | atlas (246) | zoobot_raw_lr | 0.735 | 0.765 [0.64-0.89] | 0.561 |
+| bar | gz (622) | zoobot_raw_lr | 0.603 | 0.804 [0.68-0.91] | 0.544 |
+| bar | atlas+gz (868) | zoobot_lr | 0.660 | 0.702 [0.53-0.84] | 0.537 |
+| bar | atlas+gz (868) | zoobot_raw_lr | 0.658 | 0.759 [0.63-0.88] | 0.546 |
+| strong_vs_none | atlas+gz (584) | zoobot_raw_lr | 0.743 | 0.859 [0.74-0.96] | 0.671 |
+Hand-made features (v5_rf, v2_rf): 0.46-0.73 on Atlas, CIs include 0.5 for the bar task.
+FINAL by the rule fixed earlier (all training data, Zoobot, input chosen by CV): bar = zoobot_lr (CV 0.660 vs 0.658):
+Atlas test AUC 0.70 [0.53-0.84], GZ test 0.54; strong_vs_none = zoobot_raw_lr: Atlas 0.86 [0.74-0.96], GZ 0.67.
+Type check: catalogue T-type alone gives Atlas test AUC 0.62 (bar) / 0.67 (strong vs none); Zoobot within T bins
+1-3.5 and 3.5-10 still 0.66-0.89 (small bins) -> Zoobot sees more than galaxy type, but part of the score is type.
+Findings: cleaning raised Atlas CV AUC for Zoobot from ~0.65 to 0.74-0.76; Galaxy Zoo galaxies (median r50 2.5" vs
+GALEX 5" FWHM) give near-chance bar detection in NUV (GZ test 0.51-0.58 for bar), yet a model trained ONLY on GZ
+labels scores 0.80 on the Atlas test -> the signal transfers across label sources. Caveat: Zoobot pretrained on GZ.
+
 ## Next steps (after v3)
 1. README with honest numbers (V5 test-set threshold, galaxy-type finding, NUV bar limit, Zoobot transfer); CLI;
    move notebooks to legacy/.
