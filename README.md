@@ -13,16 +13,16 @@ Barred vs unbarred spiral galaxies from GALEX near-UV images. Bars are made of o
 ```
 ├── galaxybars/                       the pipeline as a Python package
 │   ├── config.py                     paths and constants (data folder from GALAXYBARS_DATA)
-│   ├── catalog.py                    GALEX Atlas table and bar class from the RC3 morphological type
-│   ├── gz.py                         Galaxy Zoo DESI sample (volunteer votes); GALEX image fetching for both samples
+│   ├── catalog.py                    GALEX Atlas table and bar class from the RC3 type
+│   ├── gz.py                         Galaxy Zoo DESI sample; image fetching for both samples
 │   ├── hips.py                       GALEX NUV cutouts from the CDS hips2fits service
-│   ├── quality.py                    catalogue selection rules (edge-on, interacting pairs, irregular) and sizes
-│   ├── preprocess.py                 background, galaxy detection, crop, re-centring, linear and asinh stretch
+│   ├── quality.py                    selection rules (edge-on, interacting, irregular), sizes
+│   ├── preprocess.py                 background, detection, crop, re-centring, stretch
 │   ├── visibility.py                 image measurements for the noise and companion rules
-│   ├── features.py                   22 deprojected bar measurements (Fourier A1–A4, phase, ellipticity profile)
-│   ├── embed.py                      Zoobot ConvNeXt-nano embeddings, averaged over 8 rotations and flips
+│   ├── features.py                   22 bar measurements (Fourier A1–A4, phase, ellipticity)
+│   ├── embed.py                      Zoobot embeddings, averaged over 8 rotations and flips
 │   ├── prepare.py                    selection, cutouts, measurements, split, embeddings
-│   └── evaluate.py                   training and evaluation: weights, thresholds, cross-validation, bootstrap intervals
+│   └── evaluate.py                   training, cross-validation, bootstrap intervals
 │
 ├── data/catalog/
 │   ├── galex_atlas.csv               GALEX Atlas table from MAST (1,034 galaxies)
